@@ -1,0 +1,16 @@
+{
+  "originals_preserved": true,
+  "zip_crc_verified": true,
+  "selected_rar_members_verified": true,
+  "files": [
+    {"from":"schematics/NuMaker-IoT-M2354_V1.1.zip","to":"source/NuMaker-IoT-M2354_V1.1.zip","sha256":"af7b09177dcb3babf90b571722d01d82d1a19f22f8b32796ff3a912bb85d9b3d"},
+    {"from":"source/NuMaker-IoT-M2354_V1.1.zip!NuMaker-IoT-M2354_V1.1/NUMAKER-IOT-M2354_V1.1-VX.asc","to":"source/NUMAKER-IOT-M2354_V1.1-VX.asc","sha256":"b2f6c978b47f31f99dbe8c7bc8fddc321821481b7e2b2564ed69c95f0f0ac428"},
+    {"from":"source/NuMaker-IoT-M2354_V1.1.zip!NuMaker-IoT-M2354_V1.1/NUMAKER-IOT-M2354_V1.1_BOM.xlsx","to":"source/NUMAKER-IOT-M2354_V1.1_BOM.xlsx","sha256":"773edcead58019a8fa1b46e0b510064f89227e3035ca2fedeaeef67ba21f1f68"},
+    {"from":"source/NuMaker-IoT-M2354_V1.1.zip!NuMaker-IoT-M2354_V1.1/NUMAKER-IOT-M2354_V1.1-GBR.rar","to":"source/NUMAKER-IOT-M2354_V1.1-GBR.rar","sha256":"04dc06679983fe4a156255e5743333d028e141f26548f51e0771890fa463853f"},
+    {"from":"source/NuMaker-IoT-M2354_V1.1.zip!NuMaker-IoT-M2354_V1.1/Sch_NuMaker-IoT-M2354_V1.1.pdf","to":"source/Sch_NuMaker-IoT-M2354_V1.1.pdf","sha256":"f2b8d98a1733df77825c5fb8d6fa2bc1aef27a5e8444bcc6bc79398360feb14b"},
+    {"from":"source/NUMAKER-IOT-M2354_V1.1-GBR.rar!sm001021.pho","to":"source/Gerber/sm001021.pho","sha256":"b1749b4f111e26854f914b9830fffe7b718a17563982b058a839c0d64b979e6f"},
+    {"from":"source/NUMAKER-IOT-M2354_V1.1-GBR.rar!sm002028.pho","to":"source/Gerber/sm002028.pho","sha256":"b6ba0a66e62b833ea96c8f28fd9cc20b9c7a45c2bb8b7f061038e8020986a436"},
+    {"from":"source/NUMAKER-IOT-M2354_V1.1-GBR.rar!sst001026.pho","to":"source/Gerber/sst001026.pho","sha256":"69970a806c964039bb5ba76689d3a6615b335361cd27d7b5ca00727151b30bfb"},
+    {"from":"source/NUMAKER-IOT-M2354_V1.1-GBR.rar!ssb002029.pho","to":"source/Gerber/ssb002029.pho","sha256":"190c1a502c4fd01dcc7c25d5008c91b92bb08b89ca4e8e184325d4ae37c79ad7"}
+  ]
+}

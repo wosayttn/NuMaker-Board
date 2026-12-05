@@ -1,0 +1,101 @@
+{
+  "archivesCrcVerified": 2,
+  "files": [
+    {
+      "file": "source/en-us--NuMaker-M3351KJ_V1.0.zip",
+      "origin": "schematics/NK-M3351KJ/hardware/en-us--NuMaker-M3351KJ_V1.0.zip",
+      "sha256": "595907c2af1240240e91cb1c5c7fdc0f1f79665f865713842ffbade71fa20784",
+      "bytes": 3174155
+    },
+    {
+      "file": "source/NuMaker-M3351KJ_V1.0-BOM.xlsx",
+      "origin": "en-us--NuMaker-M3351KJ_V1.0.zip!NuMaker-M3351KJ_V1.0-BOM.xlsx",
+      "sha256": "9ef36d4892626513b34caceead8524e9b85e1357fcd84adc368cec78416e8b28",
+      "bytes": 12661
+    },
+    {
+      "file": "source/NuMaker-M3351KJ_V1.0_GBR.zip",
+      "origin": "en-us--NuMaker-M3351KJ_V1.0.zip!NuMaker-M3351KJ_V1.0_GBR.zip",
+      "sha256": "b783e7c3b0fcb9e5c9ac24636c35a52b78f93af7dec5d044b53631535b45349a",
+      "bytes": 2132808
+    },
+    {
+      "file": "source/Gerber/NuMaker-M3351KJ_V1.0_GBR/art001.pho",
+      "origin": "NuMaker-M3351KJ_V1.0_GBR.zip!NuMaker-M3351KJ_V1.0_GBR/art001.pho",
+      "sha256": "faad0dbea23e77c3ad6a92117a916a53d5946f3558f794049d21ba2c985a6911",
+      "bytes": 1165694
+    },
+    {
+      "file": "source/Gerber/NuMaker-M3351KJ_V1.0_GBR/art002.pho",
+      "origin": "NuMaker-M3351KJ_V1.0_GBR.zip!NuMaker-M3351KJ_V1.0_GBR/art002.pho",
+      "sha256": "591e5abb071c443dc2b917102c4d2ce5ff046bccc88873255b27cc40cbdb1c71",
+      "bytes": 927142
+    },
+    {
+      "file": "source/Gerber/NuMaker-M3351KJ_V1.0_GBR/dd001024.pho",
+      "origin": "NuMaker-M3351KJ_V1.0_GBR.zip!NuMaker-M3351KJ_V1.0_GBR/dd001024.pho",
+      "sha256": "7474687ac840e7fae8cdb37320cfae0f2e92f74394d8ac0b48336aae75194a70",
+      "bytes": 642367
+    },
+    {
+      "file": "source/Gerber/NuMaker-M3351KJ_V1.0_GBR/sm001021.pho",
+      "origin": "NuMaker-M3351KJ_V1.0_GBR.zip!NuMaker-M3351KJ_V1.0_GBR/sm001021.pho",
+      "sha256": "6765745db2aa3a302516056460ba51e656ed98bcd69afb0dd13dc3ba72a99b32",
+      "bytes": 639403
+    },
+    {
+      "file": "source/Gerber/NuMaker-M3351KJ_V1.0_GBR/sm002028.pho",
+      "origin": "NuMaker-M3351KJ_V1.0_GBR.zip!NuMaker-M3351KJ_V1.0_GBR/sm002028.pho",
+      "sha256": "da7401a9bfdd1c44a705e75fcb2072d9060b7ec309b42cc78a993925a1f042d6",
+      "bytes": 533631
+    },
+    {
+      "file": "source/Gerber/NuMaker-M3351KJ_V1.0_GBR/smd001023.pho",
+      "origin": "NuMaker-M3351KJ_V1.0_GBR.zip!NuMaker-M3351KJ_V1.0_GBR/smd001023.pho",
+      "sha256": "071e87488a055dcc6c6d7b3578f1c51c4e0db98246cf7453a77efe42dff594a9",
+      "bytes": 618511
+    },
+    {
+      "file": "source/Gerber/NuMaker-M3351KJ_V1.0_GBR/smd002022.pho",
+      "origin": "NuMaker-M3351KJ_V1.0_GBR.zip!NuMaker-M3351KJ_V1.0_GBR/smd002022.pho",
+      "sha256": "fc288ee63a0707f4b89632f9aae6001d14a25f35d6865a9d7e7d12826368d44f",
+      "bytes": 524759
+    },
+    {
+      "file": "source/Gerber/NuMaker-M3351KJ_V1.0_GBR/ssb002029.pho",
+      "origin": "NuMaker-M3351KJ_V1.0_GBR.zip!NuMaker-M3351KJ_V1.0_GBR/ssb002029.pho",
+      "sha256": "b5302ceb922a638a9af8e4d3cf2d23db61b02462140d995742ac12f081236bb5",
+      "bytes": 2538105
+    },
+    {
+      "file": "source/Gerber/NuMaker-M3351KJ_V1.0_GBR/sst001026.pho",
+      "origin": "NuMaker-M3351KJ_V1.0_GBR.zip!NuMaker-M3351KJ_V1.0_GBR/sst001026.pho",
+      "sha256": "b5ea8116a238bb9cac11b47bb7feab95d64e575f6a667664d29ba39990246247",
+      "bytes": 2279600
+    },
+    {
+      "file": "source/NuMaker-M3351KJ_V1.0_Layout.asc",
+      "origin": "en-us--NuMaker-M3351KJ_V1.0.zip!NuMaker-M3351KJ_V1.0_Layout.asc",
+      "sha256": "baf0b8c2a5628dda7c284e9326751e8070a89a1dd3be0f561fd0f142fd86932a",
+      "bytes": 1199954
+    },
+    {
+      "file": "source/NuMaker-M3351KJ_V1.0_Schematic.pdf",
+      "origin": "en-us--NuMaker-M3351KJ_V1.0.zip!NuMaker-M3351KJ_V1.0_Schematic.pdf",
+      "sha256": "e83aa8d3a24114103761c377f6674f75e3c46c7d492934025a058bcc54875183",
+      "bytes": 242106
+    },
+    {
+      "file": "source/NuMaker-M3351KJ_V1.0-Assembly.xlsx",
+      "origin": "en-us--NuMaker-M3351KJ_V1.0.zip!NuMaker-M3351KJ_V1.0-Assembly.xlsx",
+      "sha256": "cecb03a77fafeab5233777ebec8382cf0ed1ee8124ee019a78399ba64a0ebe99",
+      "bytes": 17786
+    },
+    {
+      "file": "en-us--UM_NuMaker-M3351KJ_Rev1.00.pdf",
+      "origin": "schematics/NK-M3351KJ/manual/en-us--UM_NuMaker-M3351KJ_Rev1.00.pdf",
+      "sha256": "03d288a749b86a1ab3398c31654ef820d38bf112fdae8f5130a546b357a286b6",
+      "bytes": 4031713
+    }
+  ]
+}

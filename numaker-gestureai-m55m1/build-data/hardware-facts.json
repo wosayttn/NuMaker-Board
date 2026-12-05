@@ -1,0 +1,304 @@
+{
+  "U3": {
+    "side": "F",
+    "decal": "QFP64_12X12MM-EP",
+    "partType": "QFP64_12X12MM-EP",
+    "pins": {
+      "1": "SDHC_CLK",
+      "2": "UART5_TXD",
+      "3": "UART5_RXD",
+      "4": "DMIC1_DAT",
+      "5": "DMIC1_CLK",
+      "6": "I2C1_SCL",
+      "7": "I2C1_SDA",
+      "8": "SDHC_DAT3",
+      "9": "SDHC_DAT2",
+      "10": "SDHC_DAT1",
+      "11": "SDHC_DAT0",
+      "12": "CMOS_PWDN",
+      "13": "VBAT",
+      "14": "",
+      "15": "",
+      "16": "HXT_IN",
+      "17": "HXT_OUT",
+      "18": "",
+      "19": "",
+      "20": "LED",
+      "21": "SDHC_NCD",
+      "22": "GND",
+      "23": "HSUSB_VDD33",
+      "24": "",
+      "25": "SDHC_CMD",
+      "26": "BTN",
+      "27": "CCAP_DATA3",
+      "28": "CCAP_DATA2",
+      "29": "CCAP_DATA7",
+      "30": "CCAP_DATA6",
+      "31": "VDDIO",
+      "32": "TICERST",
+      "33": "TICEDAT",
+      "34": "TICECLK",
+      "35": "CCAP_DATA5",
+      "36": "CCAP_DATA4",
+      "37": "I2C0_SCL",
+      "38": "I2C0_SDA",
+      "39": "VDDIO1",
+      "40": "VDDIO1",
+      "41": "HSUSB_VRES",
+      "42": "HSUSB_VDD33",
+      "43": "HSUSB_DET",
+      "44": "HSUSB_D-",
+      "45": "HSUSB_VSS",
+      "46": "HSUSB_D+",
+      "47": "HSUSB_VDD12_CAP",
+      "48": "",
+      "49": "GND",
+      "50": "GND",
+      "51": "",
+      "52": "HSUSB_VDD33",
+      "53": "HSUSB_VDD33",
+      "54": "DCDC_CAP",
+      "55": "CCAP_PIXCLK",
+      "56": "CCAP_SCLK",
+      "57": "AVDD",
+      "58": "VREF",
+      "59": "AVSS",
+      "60": "CMOS_RST",
+      "61": "CCAP_VSYNC",
+      "62": "CCAP_HSYNC",
+      "63": "CCAP_DATA1",
+      "64": "CCAP_DATA0",
+      "65": "GND",
+      "66": "",
+      "67": "",
+      "68": "",
+      "69": ""
+    }
+  },
+  "J4": {
+    "side": "F",
+    "decal": "HEADER-2",
+    "partType": "HEADER-2",
+    "pins": {
+      "1": "I2C1_SCL",
+      "2": "I2C1_SDA"
+    }
+  },
+  "L6": {
+    "side": "B",
+    "decal": "L0402",
+    "partType": "L0402",
+    "pins": {
+      "1": "N193192",
+      "2": "GND"
+    }
+  },
+  "BTN1": {
+    "side": "F",
+    "decal": "KEY0.8X1.6PITCH4.2MM",
+    "partType": "KEY0.8X1.6PITCH4.2MM",
+    "pins": {
+      "1": "TICERST",
+      "2": "GND"
+    }
+  },
+  "BTN2": {
+    "side": "F",
+    "decal": "KEY0.8X1.6PITCH4.2MM",
+    "partType": "KEY0.8X1.6PITCH4.2MM",
+    "pins": {
+      "1": "BTN",
+      "2": "GND"
+    }
+  },
+  "J3": {
+    "side": "F",
+    "decal": "HEADER-2",
+    "partType": "HEADER-2",
+    "pins": {
+      "1": "UART5_TXD",
+      "2": "UART5_RXD"
+    }
+  },
+  "J2": {
+    "side": "F",
+    "decal": "HEADER-5",
+    "partType": "HEADER-5",
+    "pins": {
+      "1": "HSUSB_VDD33",
+      "2": "TICEDAT",
+      "3": "TICECLK",
+      "4": "TICERST",
+      "5": "GND"
+    }
+  },
+  "L8": {
+    "side": "B",
+    "decal": "L0402",
+    "partType": "L0402",
+    "pins": {
+      "1": "HSUSB_VDD33",
+      "2": "N17222644"
+    }
+  },
+  "J1": {
+    "side": "B",
+    "decal": "FTPC16-FBR-XS-A21",
+    "partType": "FTPC16-FBR-XS-A21",
+    "pins": {
+      "1": "GND",
+      "2": "HSUSB_VBUS",
+      "3": "",
+      "4": "CC1",
+      "5": "DM1",
+      "6": "DP1",
+      "7": "DM1",
+      "8": "DP1",
+      "9": "",
+      "10": "CC2",
+      "11": "HSUSB_VBUS",
+      "12": "GND",
+      "13": "N193192",
+      "14": "N193192",
+      "15": "N193192",
+      "16": "N193192",
+      "17": "",
+      "18": ""
+    }
+  },
+  "L2": {
+    "side": "F",
+    "decal": "SMTDR43",
+    "partType": "SMTDR43",
+    "pins": {
+      "1": "N19",
+      "2": "VDD18"
+    }
+  },
+  "U4": {
+    "side": "B",
+    "decal": "MICROPHONE8P/3X4/0.85X1.35",
+    "partType": "HCLGA-5-3X4X1.06MM-4LD",
+    "pins": {
+      "1": "HSUSB_VDD33",
+      "2": "L/R_SELECT",
+      "3": "DMIC1_CLK",
+      "4": "DMIC1_DAT",
+      "5": "GND",
+      "6": "",
+      "7": "",
+      "8": ""
+    }
+  },
+  "X1": {
+    "side": "F",
+    "decal": "CRYSTAL_SMD",
+    "partType": "CRYSTAL_SMD",
+    "pins": {
+      "1": "HXT_IN",
+      "2": "GND",
+      "3": "HXT_OUT",
+      "4": "GND"
+    }
+  },
+  "L7": {
+    "side": "F",
+    "decal": "L0402",
+    "partType": "L0402",
+    "pins": {
+      "1": "HSUSB_VSS",
+      "2": "GND"
+    }
+  },
+  "L5": {
+    "side": "B",
+    "decal": "L0402",
+    "partType": "L0402",
+    "pins": {
+      "1": "GND",
+      "2": "AVSS"
+    }
+  },
+  "U5": {
+    "side": "B",
+    "decal": "B8502A-13SB-HPA",
+    "partType": "B8502A-13SB-HPA",
+    "pins": {
+      "1": "SDHC_DAT2",
+      "2": "SDHC_DAT3",
+      "3": "SDHC_CMD",
+      "4": "N17222644",
+      "5": "SDHC_CLK",
+      "6": "GND",
+      "7": "SDHC_DAT0",
+      "8": "SDHC_DAT1",
+      "9": "SDHC_NCD",
+      "10": "GND",
+      "11": "GND",
+      "12": "GND",
+      "13": "GND",
+      "14": "",
+      "15": ""
+    }
+  },
+  "U2": {
+    "side": "F",
+    "decal": "TSOT-25",
+    "partType": "TSOT-25",
+    "pins": {
+      "1": "N18",
+      "2": "GND",
+      "3": "N19",
+      "4": "HSUSB_VBUS",
+      "5": "N20"
+    }
+  },
+  "L3": {
+    "side": "F",
+    "decal": "L0402",
+    "partType": "L0402",
+    "pins": {
+      "1": "AVDD",
+      "2": "VREF"
+    }
+  },
+  "L4": {
+    "side": "F",
+    "decal": "L0402",
+    "partType": "L0402",
+    "pins": {
+      "1": "HSUSB_VDD33",
+      "2": "AVDD"
+    }
+  },
+  "LED_Y": {
+    "side": "F",
+    "decal": "LED0805",
+    "partType": "LED0805",
+    "pins": {
+      "1": "N16848964",
+      "2": "LED"
+    }
+  },
+  "L1": {
+    "side": "F",
+    "decal": "SMTDR43",
+    "partType": "SMTDR43",
+    "pins": {
+      "1": "N16",
+      "2": "HSUSB_VDD33"
+    }
+  },
+  "U1": {
+    "side": "F",
+    "decal": "TSOT-25",
+    "partType": "TSOT-25",
+    "pins": {
+      "1": "N15",
+      "2": "GND",
+      "3": "N16",
+      "4": "HSUSB_VBUS",
+      "5": "N17"
+    }
+  }
+}

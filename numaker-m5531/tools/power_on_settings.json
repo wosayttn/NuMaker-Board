@@ -1,0 +1,470 @@
+{
+  "board": "numaker-m5531",
+  "manual": {
+    "file": "en-us--UM_NuMaker-M5531_EN_Rev1.01.pdf",
+    "revision": "Rev 1.01",
+    "date": "2025-10-08",
+    "sha256": "86f497cb5b2cb6b8d6323cd566190e6c2ded01ba82bbd482164b511cbca00251"
+  },
+  "bootSwitch": "ICESW2",
+  "switchCount": 4,
+  "unspecifiedSwitches": [
+    2,
+    3
+  ],
+  "presets": {
+    "flash": {
+      "program": [
+        true,
+        true,
+        null,
+        null
+      ]
+    }
+  },
+  "components": {
+    "U33": {
+      "name": "VIN 電源穩壓",
+      "function": "manual",
+      "type": "SOT-223-1",
+      "manualPages": [
+        21
+      ],
+      "description": "手冊 p.21：VIN 電源穩壓。用途依本板手冊對應章節；接線採下列已驗證 PCB 網路。供電、裝配與多功能衝突仍須依實板確認，不從封裝外觀推定狀態。 PCB 背面；網路：GND / UNO_VIN。"
+    },
+    "RESET": {
+      "name": "目標 MCU Reset",
+      "function": "reset",
+      "type": "TICERST",
+      "manualPages": [
+        14,
+        19,
+        20
+      ],
+      "description": "手冊 p.14、19、20：目標 MCU Reset。目標重置按鍵，與 Nu-Link 離線 ICP 按鍵不同；實際 Reset 網路以本板檔核對。 PCB 正面；網路：TICERST / GND。"
+    },
+    "BTN1": {
+      "name": "按鍵／電源控制",
+      "function": "manual",
+      "type": "SW-2P-SMD",
+      "manualPages": [
+        27
+      ],
+      "description": "手冊 p.27：按鍵／電源控制。依手冊對應的按鍵或供電控制用途使用，不把它當作 ROM 開機選擇；實際功能由接線、電源模式與韌體共同決定。 PCB 正面；網路：GND / BTN_1。"
+    },
+    "BTN0": {
+      "name": "按鍵／電源控制",
+      "function": "manual",
+      "type": "SW-2P-SMD",
+      "manualPages": [
+        27
+      ],
+      "description": "手冊 p.27：按鍵／電源控制。依手冊對應的按鍵或供電控制用途使用，不把它當作 ROM 開機選擇；實際功能由接線、電源模式與韌體共同決定。 PCB 正面；網路：GND / BTN_0。"
+    },
+    "U1": {
+      "name": "M5531 target MCU",
+      "function": "target",
+      "type": "M5531H2LJAE / LQFP-176",
+      "manualPages": [
+        9
+      ],
+      "description": "手冊 p.9：M5531 target MCU。目標 MCU；透過 Nu-Link 的 SWD／ICP 開發，周邊與供電限制依這份手冊及實際板檔。 PCB 正面；網路：UNO_D7 / UNO_D6 / UNO_D1 / UNO_D0 / UNO_D5 / UNO_D4 / UNO_D3 / UNO_D2。"
+    },
+    "NU4": {
+      "name": "UNO 相容擴充",
+      "function": "manual",
+      "type": "SIP-8P",
+      "manualPages": [
+        9,
+        11,
+        20
+      ],
+      "description": "手冊 p.9、11、20：UNO 相容擴充。UNO 外形不表示所有 I/O 可承受 5V。腳位、電源與多功能訊號由本板手冊及下列 PCB 網路核對，不套用其他型號的排列。 PCB 正面；網路：UNO_D0 / UNO_D1 / UNO_D2 / UNO_D3 / UNO_D4 / UNO_D5 / UNO_D6 / UNO_D7。"
+    },
+    "VBAT": {
+      "name": "RTC 電源接點",
+      "function": "manual",
+      "type": "SIP\\2P",
+      "manualPages": [
+        13
+      ],
+      "description": "手冊 p.13：RTC 電源接點。RTC／備援電源相關接點，可能與主電源有預設連接；電壓、極性及隔離需核對，不推定任意電池都可直接接入。 PCB 正面；網路：VDD_MCU / VBAT。"
+    },
+    "NU1": {
+      "name": "UNO 相容擴充",
+      "function": "manual",
+      "type": "SIP-8P",
+      "manualPages": [
+        9,
+        11,
+        20,
+        21,
+        24,
+        25
+      ],
+      "description": "手冊 p.9、11、20、21、24、25：UNO 相容擴充。UNO 外形不表示所有 I/O 可承受 5V。腳位、電源與多功能訊號由本板手冊及下列 PCB 網路核對，不套用其他型號的排列。 PCB 正面；網路：HSUSB_VDD33 / TICERST / LDO_3_3V / LDO_5V / GND / UNO_VIN。"
+    },
+    "J1": {
+      "name": "主 MCU SWD 排針",
+      "function": "manual",
+      "type": "HEADER5X2",
+      "manualPages": [
+        9,
+        27
+      ],
+      "description": "手冊 p.9、27：主 MCU SWD 排針。用途依本板手冊對應章節；接線採下列已驗證 PCB 網路。供電、裝配與多功能衝突仍須依實板確認，不從封裝外觀推定狀態。 PCB 正面；網路：HSUSB_VDD33 / TICEDAT / TICECLK / MCU_TX / TICERST / MCU_RX / GND。"
+    },
+    "AMMETER": {
+      "name": "MCU 電流量測",
+      "function": "manual",
+      "type": "SIP\\2P",
+      "manualPages": [
+        9,
+        26
+      ],
+      "description": "手冊 p.9、26：MCU 電流量測。串接 MCU 電源路徑量測，不是電源與地之間的短接點。依手冊處理旁路電阻、隔離其他供電並核對量測模式。 PCB 正面；網路：HSUSB_VDD33 / VDD_MCU。"
+    },
+    "VREF": {
+      "name": "外部 ADC 參考",
+      "function": "manual",
+      "type": "SIP\\2P",
+      "manualPages": [
+        9,
+        17,
+        19,
+        20
+      ],
+      "description": "手冊 p.9、17、19、20：外部 ADC 參考。用於外部參考電壓；需依手冊處理板上參考旁路／磁珠，實際兩腳不推定為 GND/VREF，先核對下列網路。 PCB 正面；網路：AVDD / VREF。"
+    },
+    "J2": {
+      "name": "目標 USB／電源介面",
+      "function": "manual",
+      "type": "HEADER-22",
+      "manualPages": [
+        9,
+        11,
+        15,
+        16,
+        24
+      ],
+      "description": "手冊 p.9、11、15、16、24：目標 USB／電源介面。目標側 USB 或供電路徑，不等同 Nu-Link ICP／VCOM。線材角色、電源方向與實際裝配需按本板手冊核對。 PCB 正面；網路：PIN89 / PIN91 / PC1 / GND / PIN97 / PIN99 / PIN101 / LED_G。"
+    },
+    "U32": {
+      "name": "目標板電源穩壓",
+      "function": "manual",
+      "type": "SOT-223-1",
+      "manualPages": [
+        22
+      ],
+      "description": "手冊 p.22：目標板電源穩壓。用途依本板手冊對應章節；接線採下列已驗證 PCB 網路。供電、裝配與多功能衝突仍須依實板確認，不從封裝外觀推定狀態。 PCB 正面；網路：GND / LDO_3_3V / LDO_5V。"
+    },
+    "J5": {
+      "name": "功能擴充接點 J5",
+      "function": "manual",
+      "type": "HEADER-22",
+      "manualPages": [
+        9,
+        11,
+        15,
+        16
+      ],
+      "description": "手冊 p.9、11、15、16：功能擴充接點 J5。對應手冊列出的功能或擴充介面，腳位依下列實際 PCB 網路。需區分電源、地與專用訊號，多功能腳及選配條件由手冊和韌體核對。 PCB 正面；網路：PIN90 / PIN92 / PC0 / VDD_MCU / PIN98 / PIN100 / LED_Y / VDDIO1。"
+    },
+    "NU2": {
+      "name": "UNO 相容擴充",
+      "function": "manual",
+      "type": "SIP-10P",
+      "manualPages": [
+        9,
+        11,
+        20
+      ],
+      "description": "手冊 p.9、11、20：UNO 相容擴充。UNO 外形不表示所有 I/O 可承受 5V。腳位、電源與多功能訊號由本板手冊及下列 PCB 網路核對，不套用其他型號的排列。 PCB 正面；網路：UNO_D8 / UNO_D9 / UNO_D10 / UNO_D11 / UNO_D12 / UNO_D13 / GND / VREF。"
+    },
+    "NU3": {
+      "name": "UNO 相容擴充",
+      "function": "manual",
+      "type": "SIP-6P",
+      "manualPages": [
+        9,
+        11,
+        20
+      ],
+      "description": "手冊 p.9、11、20：UNO 相容擴充。UNO 外形不表示所有 I/O 可承受 5V。腳位、電源與多功能訊號由本板手冊及下列 PCB 網路核對，不套用其他型號的排列。 PCB 正面；網路：UNO_A0 / UNO_A1 / UNO_A2 / UNO_A3 / UNO_A4 / UNO_A5。"
+    },
+    "J12": {
+      "name": "目標 USB／電源介面",
+      "function": "manual",
+      "type": "FTPC16-FBR-XS-A21",
+      "manualPages": [
+        9,
+        21,
+        23,
+        24,
+        25
+      ],
+      "description": "手冊 p.9、21、23、24、25：目標 USB／電源介面。目標側 USB 或供電路徑，不等同 Nu-Link ICP／VCOM。線材角色、電源方向與實際裝配需按本板手冊核對。 PCB 正面；網路：GND / FSUSB_VBUS / FSUSB_CC1 / DM0 / DP0 / FSUSB_CC2。"
+    },
+    "JP1": {
+      "name": "電源接點",
+      "function": "manual",
+      "type": "HEADER1X4",
+      "manualPages": [
+        9,
+        22,
+        24,
+        25
+      ],
+      "description": "手冊 p.9、22、24、25：電源接點。連到下列實際電源軌；不可只按手冊中的舊排針名稱推定電壓，接入外部電源前先量測並核對供電隔離。 PCB 正面；網路：HSUSB_VDD33。"
+    },
+    "JP2": {
+      "name": "共同接地接點",
+      "function": "manual",
+      "type": "HEADER1X4",
+      "manualPages": [
+        9,
+        22,
+        24,
+        25
+      ],
+      "description": "手冊 p.9、22、24、25：共同接地接點。PCB 接共同接地，不是正電源或可任意切換的電壓輸入；外部儀器及介面依正確供電拓樸共地。 PCB 正面；網路：GND。"
+    },
+    "J13": {
+      "name": "目標 USB／電源介面",
+      "function": "manual",
+      "type": "FTPC16-FBR-XS-A21",
+      "manualPages": [
+        9,
+        21,
+        23,
+        24,
+        25
+      ],
+      "description": "手冊 p.9、21、23、24、25：目標 USB／電源介面。目標側 USB 或供電路徑，不等同 Nu-Link ICP／VCOM。線材角色、電源方向與實際裝配需按本板手冊核對。 PCB 正面；網路：GND / HSUSB_VBUS / HSUSB_CC1 / DM1 / DP1 / HSUSB_CC2。"
+    },
+    "ICEJPR1": {
+      "name": "Nu-Link 電源焊接選擇",
+      "function": "manual",
+      "type": "R0603X3",
+      "manualPages": [
+        10,
+        23,
+        24,
+        25
+      ],
+      "description": "手冊 p.10、23、24、25：Nu-Link 電源焊接選擇。使用 0-ohm 焊接電阻選擇供電，不是可撥動 DIP。更改前核對目標操作電壓及原裝配，不可任意同短多個電源域。 PCB 背面；網路：3.3V / MCUVCC / 1.8V / ICE5V。"
+    },
+    "ICEJPR2": {
+      "name": "Nu-Link 電源焊接選擇",
+      "function": "manual",
+      "type": "R0603X2",
+      "manualPages": [
+        10,
+        23,
+        24,
+        25
+      ],
+      "description": "手冊 p.10、23、24、25：Nu-Link 電源焊接選擇。使用 0-ohm 焊接電阻選擇供電，不是可撥動 DIP。更改前核對目標操作電壓及原裝配，不可任意同短多個電源域。 PCB 背面；網路：3.3V / ICEVCC / 1.8V。"
+    },
+    "ICESW1": {
+      "name": "Nu-Link 離線 ICP 按鍵",
+      "function": "manual",
+      "type": "SW-2P-SMD",
+      "manualPages": [
+        9,
+        27
+      ],
+      "description": "手冊 p.9、27：Nu-Link 離線 ICP 按鍵。啟動事先準備的離線 ICP 資料；不是目標 Reset，結果需配合工具與狀態燈確認。 PCB 正面；網路：GND / KEY1。"
+    },
+    "ICESW2": {
+      "name": "Nu-Link VCOM 開關",
+      "function": "console",
+      "type": "4-position DIP; positions 1 and 2 ON; positions 3 and 4 unspecified",
+      "manualPages": [
+        27,
+        31
+      ],
+      "description": "手冊 p.27、31：Nu-Link VCOM 開關。第 1、2 位 ON 分別接通 PB13 / UART0_TXD、PB12 / UART0_RXD。第 3、4 位保留實際設定；PCB 第 4 位為 MSG_EN，不當作開機來源。 PCB 正面；網路：MCU_TX / MCU_RX / GND / MSG_EN / ICE_TX / ICE_RX。"
+    },
+    "ICEUP1": {
+      "name": "Nu-Link 穩壓器",
+      "function": "manual",
+      "type": "SOT-223-1",
+      "manualPages": [
+        22
+      ],
+      "description": "手冊 p.22：Nu-Link 穩壓器。供 Nu-Link 及電源選擇路徑使用；輸出與目標是否相連依焊接選擇及實際供電模式，不據此假定 MCU 電壓。 PCB 背面；網路：GND / 3.3V / ICE5V。"
+    },
+    "ICEUP2": {
+      "name": "Nu-Link 穩壓器",
+      "function": "manual",
+      "type": "SOT-223-1",
+      "manualPages": [
+        22
+      ],
+      "description": "手冊 p.22：Nu-Link 穩壓器。供 Nu-Link 及電源選擇路徑使用；輸出與目標是否相連依焊接選擇及實際供電模式，不據此假定 MCU 電壓。 PCB 背面；網路：1.8V / ICE5V。"
+    },
+    "ICEU1": {
+      "name": "Nu-Link 除錯 MCU",
+      "function": "manual",
+      "type": "LQFP64/P0.4/B7X7A",
+      "manualPages": [
+        9
+      ],
+      "description": "手冊 p.9：Nu-Link 除錯 MCU。負責 USB、SWD／ICP 與 VCOM；若手冊沿用 ICEU2 標號，以實際 PCB 的 USB／TICE 網路辨識，不混同 SPI 儲存元件。 PCB 正面；網路：GND / TICECLK / TICEDAT / MSG_EN / ICEVDD / TICERST / ICELED / HXT_I。"
+    },
+    "ICEJ2": {
+      "name": "Nu-Link USB",
+      "function": "download",
+      "type": "USB-C / ICP / UART0 VCOM",
+      "manualPages": [
+        9,
+        21,
+        23,
+        24,
+        25
+      ],
+      "description": "手冊 p.9、21、23、24、25：Nu-Link USB。PC 端的 Nu-Link 偵錯／ICP／UART0 VCOM 接頭，不是目標 USB；接頭型式依保留 PCB 核對。 PCB 正面；網路：GND / USB_HS_VBUS / CC1 / D- / D+ / CC2 / SHELD1。"
+    },
+    "ICES0": {
+      "name": "Nu-Link 狀態 LED",
+      "function": "manual",
+      "type": "LED0805",
+      "manualPages": [
+        9,
+        27,
+        28
+      ],
+      "description": "手冊 p.9、27、28：Nu-Link 狀態 LED。屬 Nu-Link 連線／燒錄狀態燈組，應合併其他燈號與工具結果判讀，不作目標電源或應用成功的單獨證明。 PCB 正面；網路：ICELED。"
+    },
+    "ICES1": {
+      "name": "Nu-Link 狀態 LED",
+      "function": "manual",
+      "type": "LED0805",
+      "manualPages": [
+        9,
+        27,
+        28
+      ],
+      "description": "手冊 p.9、27、28：Nu-Link 狀態 LED。屬 Nu-Link 連線／燒錄狀態燈組，應合併其他燈號與工具結果判讀，不作目標電源或應用成功的單獨證明。 PCB 正面；網路：ISPLED。"
+    },
+    "ICES2": {
+      "name": "Nu-Link 狀態 LED",
+      "function": "manual",
+      "type": "LED0805",
+      "manualPages": [
+        9,
+        27,
+        28
+      ],
+      "description": "手冊 p.9、27、28：Nu-Link 狀態 LED。屬 Nu-Link 連線／燒錄狀態燈組，應合併其他燈號與工具結果判讀，不作目標電源或應用成功的單獨證明。 PCB 正面；網路：RED。"
+    },
+    "ICES3": {
+      "name": "Nu-Link 狀態 LED",
+      "function": "manual",
+      "type": "LED0805",
+      "manualPages": [
+        9,
+        27,
+        28
+      ],
+      "description": "手冊 p.9、27、28：Nu-Link 狀態 LED。屬 Nu-Link 連線／燒錄狀態燈組，應合併其他燈號與工具結果判讀，不作目標電源或應用成功的單獨證明。 PCB 正面；網路：GREEN。"
+    },
+    "J7": {
+      "name": "目標 USB／電源介面",
+      "function": "manual",
+      "type": "HEADER-22X2",
+      "manualPages": [
+        9,
+        11,
+        16,
+        17,
+        18
+      ],
+      "description": "手冊 p.9、11、16、17、18：目標 USB／電源介面。目標側 USB 或供電路徑，不等同 Nu-Link ICP／VCOM。線材角色、電源方向與實際裝配需按本板手冊核對。 PCB 正面；網路：HSUSB_VDD12_CAP / HSUSB_ID / PIN135 / PIN136 / PIN137 / PIN138 / PIN139 / PIN140。"
+    },
+    "J15": {
+      "name": "功能擴充接點 J15",
+      "function": "manual",
+      "type": "HEADER-22X2",
+      "manualPages": [
+        11,
+        12,
+        13
+      ],
+      "description": "手冊 p.11、12、13：功能擴充接點 J15。對應手冊列出的功能或擴充介面，腳位依下列實際 PCB 網路。需區分電源、地與專用訊號，多功能腳及選配條件由手冊和韌體核對。 PCB 正面；網路：UNO_D7 / UNO_D6 / UNO_D1 / UNO_D0 / UNO_D5 / UNO_D4 / UNO_D3 / UNO_D2。"
+    },
+    "J3": {
+      "name": "功能擴充接點 J3",
+      "function": "manual",
+      "type": "HEADER-22",
+      "manualPages": [
+        9,
+        11,
+        13,
+        14
+      ],
+      "description": "手冊 p.9、11、13、14：功能擴充接點 J3。對應手冊列出的功能或擴充介面，腳位依下列實際 PCB 網路。需區分電源、地與專用訊號，多功能腳及選配條件由手冊和韌體核對。 PCB 正面；網路：PIN45 / LED_R / PIN49 / XT_IN / GND / PIN55 / PIN57 / PIN59。"
+    },
+    "J6": {
+      "name": "功能擴充接點 J6",
+      "function": "manual",
+      "type": "HEADER-22",
+      "manualPages": [
+        9,
+        11,
+        13,
+        14,
+        15
+      ],
+      "description": "手冊 p.9、11、13、14、15：功能擴充接點 J6。對應手冊列出的功能或擴充介面，腳位依下列實際 PCB 網路。需區分電源、地與專用訊號，多功能腳及選配條件由手冊和韌體核對。 PCB 正面；網路：PIN46 / PIN48 / PIN50 / XT_OUT / VDD_MCU / PIN56 / PIN58 / PIN60。"
+    }
+  },
+  "fields": {
+    "vcomCode": {
+      "bits": [
+        0,
+        1
+      ]
+    },
+    "vcom": {
+      "field": "vcomCode",
+      "values": [
+        "Disconnected",
+        "TX only",
+        "RX only",
+        "TX and RX connected"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "signal": "MCU_TX",
+      "label": "UART0 TX / ICE_RX",
+      "value": {
+        "bit": 0,
+        "on": "ON",
+        "off": "OFF"
+      }
+    },
+    {
+      "signal": "MCU_RX",
+      "label": "UART0 RX / ICE_TX",
+      "value": {
+        "bit": 1,
+        "on": "ON",
+        "off": "OFF"
+      }
+    },
+    {
+      "signal": "--",
+      "label": "未指定",
+      "value": "保留原設定"
+    },
+    {
+      "signal": "MSG_EN",
+      "label": "未指定",
+      "value": "保留原設定"
+    }
+  ]
+}

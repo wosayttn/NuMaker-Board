@@ -1,0 +1,19 @@
+{
+  "originals_preserved": true,
+  "zip_crc_verified": true,
+  "files": [
+    {"from":"schematics/NuMaker-X-M55M1D/NuMaker-X-M55M1D/CMOS-720p/CMOS-720p.asc","to":"source/assembly/cmos-720p/CMOS-720p.asc","sha256":"d4360ff8ec73d68029f452d8492e78bab6cc3d7bb867851bf3993f45bff961a2"},
+    {"from":"schematics/NuMaker-X-M55M1D/NuMaker-X-M55M1D/CMOS-720p/CMOS-720p gerber.zip","to":"source/assembly/cmos-720p/CMOS-720p gerber.zip","sha256":"9d84da964137576b2990320df50781ef5959f13a6c20cc2f71c82eeac46441c9"},
+    {"from":"source/assembly/cmos-720p/CMOS-720p gerber.zip!Gerber/SolderMask-TOP.pho","to":"source/assembly/cmos-720p/Gerber/SolderMask-TOP.pho","sha256":"aec8ea8c776fa2514745fcbc8470cc6520e643865dcb4e6b477e6c7520447b88"},
+    {"from":"source/assembly/cmos-720p/CMOS-720p gerber.zip!Gerber/SolderMask-BOT.pho","to":"source/assembly/cmos-720p/Gerber/SolderMask-BOT.pho","sha256":"e5dbb4ee345d4d3ef5efe5c570f28032ca4802776e06523f81ee885506554524"},
+    {"from":"source/assembly/cmos-720p/CMOS-720p gerber.zip!Gerber/Silkscreen_TOP.pho","to":"source/assembly/cmos-720p/Gerber/Silkscreen_TOP.pho","sha256":"3570a7c35dbeeb38ff4298b37271a4bbe50e01c3e02211a2c7ac5f3f9bff7915"},
+    {"from":"source/assembly/cmos-720p/CMOS-720p gerber.zip!Gerber/Silkscreen_BOT.pho","to":"source/assembly/cmos-720p/Gerber/Silkscreen_BOT.pho","sha256":"cbfb8a7487fcfffa43938af8d4407816c0e824e1935a15348280e61859d24b00"},
+    {"from":"schematics/NuMaker-X-M55M1D/NuMaker-X-M55M1D/NuMaker-TFT-LCD5/NUMAKER-TFT-LCD5_V12-0517.asc","to":"source/assembly/numaker-tft-lcd5/NUMAKER-TFT-LCD5_V12-0517.asc","sha256":"ab1e24ef8f38f8002933c01f73ebd2772db0abe1481ce6d7b8d8584575a5a975"},
+    {"from":"schematics/NuMaker-X-M55M1D/NuMaker-X-M55M1D/NuMaker-TFT-LCD5/NUMAKER-TFT-LCD5_V12 Gerber.zip","to":"source/assembly/numaker-tft-lcd5/NUMAKER-TFT-LCD5_V12 Gerber.zip","sha256":"a91f0822b7101fdde7c119e79b5fa7d429d87fd3954cb4b808e2a0e7f29e3e4c"},
+    {"from":"schematics/NuMaker-X-M55M1D/NuMaker-X-M55M1D/NuMaker-TFT-LCD5/NUMAKER-TFT-LCD5_V12-BOM.xlsx","to":"source/assembly/numaker-tft-lcd5/NUMAKER-TFT-LCD5_V12-BOM.xlsx","sha256":"ca44a7b0d9f406914830509023b4f167f803ad592037d4140a99eecfa7b0f50a"},
+    {"from":"source/assembly/numaker-tft-lcd5/NUMAKER-TFT-LCD5_V12 Gerber.zip!NUMAKER-TFT-LCD5_V12 Gerber/SolderMask-TOP.pho","to":"source/assembly/numaker-tft-lcd5/Gerber/SolderMask-TOP.pho","sha256":"2dec6dc73eaedea6f633f50b31b3948225be4599b13e2de52de9277b024e81fe"},
+    {"from":"source/assembly/numaker-tft-lcd5/NUMAKER-TFT-LCD5_V12 Gerber.zip!NUMAKER-TFT-LCD5_V12 Gerber/SolderMask-BOT.pho","to":"source/assembly/numaker-tft-lcd5/Gerber/SolderMask-BOT.pho","sha256":"f845b9976e46d44407ccbd532d09a23fd5127ccea797adc7d44994a5fb1b8515"},
+    {"from":"source/assembly/numaker-tft-lcd5/NUMAKER-TFT-LCD5_V12 Gerber.zip!NUMAKER-TFT-LCD5_V12 Gerber/Silkscreen_TOP.pho","to":"source/assembly/numaker-tft-lcd5/Gerber/Silkscreen_TOP.pho","sha256":"9339b04ac73b25463af0991620f1546e1af368af5063fa9e12dce72822c96c7a"},
+    {"from":"source/assembly/numaker-tft-lcd5/NUMAKER-TFT-LCD5_V12 Gerber.zip!NUMAKER-TFT-LCD5_V12 Gerber/Silkscreen_BOT.pho","to":"source/assembly/numaker-tft-lcd5/Gerber/Silkscreen_BOT.pho","sha256":"a75a284f1ecbdb67481aae776c823c3e8c55e8d558e260fa8524c67014452f6e"}
+  ]
+}

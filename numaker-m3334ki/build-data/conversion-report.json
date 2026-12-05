@@ -1,0 +1,516 @@
+{
+  "components": 163,
+  "sides": {
+    "B": 31,
+    "F": 132
+  },
+  "decals": 44,
+  "used_decals": 40,
+  "validated_route_endpoints": {
+    "F": 940,
+    "B": 168
+  },
+  "connected_pins": 739,
+  "nets": 191,
+  "routed_paths": 554,
+  "pad_shapes": [
+    "A",
+    "OF",
+    "R",
+    "RF",
+    "S"
+  ],
+  "piece_types": [
+    "ARWHD1",
+    "ARWHD2",
+    "ARWLN1",
+    "ARWLN2",
+    "BASPNT",
+    "CIRCLE",
+    "CLOSED",
+    "COPCLS",
+    "EXTLN1",
+    "EXTLN2",
+    "OPEN",
+    "TAG"
+  ],
+  "bom": {
+    "file": "NuMaker-M3334KI_V2.1_BOM.xlsx",
+    "records": 138,
+    "applied_components": 138,
+    "board_only": [
+      "ICEJ4",
+      "J1",
+      "ICEJ5",
+      "JP1",
+      "JP2",
+      "ICEJ1",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "AMMETER",
+      "ICEC14",
+      "ICEC15",
+      "D4",
+      "D9",
+      "R242",
+      "JP6",
+      "JP3",
+      "JP4",
+      "JP5",
+      "VREF1",
+      "ZD2",
+      "D19",
+      "D20",
+      "JP7"
+    ],
+    "bom_only": [],
+    "footprint_mismatches": [],
+    "value_conflicts": [
+      {
+        "ref": "C3",
+        "pads": "0.1U",
+        "bom": "0.1u"
+      },
+      {
+        "ref": "ICEC1",
+        "pads": "0.1U",
+        "bom": "0.1u"
+      },
+      {
+        "ref": "ICEC2",
+        "pads": "1U",
+        "bom": "1u"
+      },
+      {
+        "ref": "ICEC3",
+        "pads": "1U",
+        "bom": "1u"
+      },
+      {
+        "ref": "ICEL1",
+        "pads": "FERRITE",
+        "bom": "FERRITE BEAD"
+      },
+      {
+        "ref": "ICER1",
+        "pads": "200",
+        "bom": "200 1%"
+      },
+      {
+        "ref": "L1",
+        "pads": "FERRITE",
+        "bom": "FERRITE BEAD"
+      },
+      {
+        "ref": "NU1",
+        "pads": "HEADER",
+        "bom": "HEADER 2.54 8X1 female"
+      },
+      {
+        "ref": "NU4",
+        "pads": "HEADER",
+        "bom": "HEADER 2.54 10X1 female"
+      },
+      {
+        "ref": "NU3",
+        "pads": "HEADER",
+        "bom": "HEADER 2.54 8X1 female"
+      },
+      {
+        "ref": "R12",
+        "pads": "0(NC)",
+        "bom": "0"
+      },
+      {
+        "ref": "NU2",
+        "pads": "HEADER",
+        "bom": "HEADER 2.54 6X1 female"
+      },
+      {
+        "ref": "C23",
+        "pads": "0.1UF",
+        "bom": "0.1u"
+      },
+      {
+        "ref": "C9",
+        "pads": "10U",
+        "bom": "10uF"
+      },
+      {
+        "ref": "CT2",
+        "pads": "10UF/10V",
+        "bom": "10uF/10V"
+      },
+      {
+        "ref": "CT4",
+        "pads": "10UF/10V",
+        "bom": "10uF/10V"
+      },
+      {
+        "ref": "ICEC10",
+        "pads": "20P",
+        "bom": "20p"
+      },
+      {
+        "ref": "ICEC11",
+        "pads": "20P",
+        "bom": "20p"
+      },
+      {
+        "ref": "ICEC12",
+        "pads": "0.1U",
+        "bom": "0.1u"
+      },
+      {
+        "ref": "ICEC4",
+        "pads": "0.1U",
+        "bom": "0.1u"
+      },
+      {
+        "ref": "ICEC5",
+        "pads": "0.1U",
+        "bom": "0.1u"
+      },
+      {
+        "ref": "ICEC6",
+        "pads": "1U",
+        "bom": "1u"
+      },
+      {
+        "ref": "ICEC7",
+        "pads": "4.7U",
+        "bom": "4.7u"
+      },
+      {
+        "ref": "ICEC8",
+        "pads": "470P",
+        "bom": "470p"
+      },
+      {
+        "ref": "ICEC9",
+        "pads": "1U",
+        "bom": "1u"
+      },
+      {
+        "ref": "ICEJPR1",
+        "pads": "1&2",
+        "bom": "1&2 (0 ohm)"
+      },
+      {
+        "ref": "ICEJPR2",
+        "pads": "1&2",
+        "bom": "1&2 (0 ohm)"
+      },
+      {
+        "ref": "ICER9",
+        "pads": "82,",
+        "bom": "82, 1%"
+      },
+      {
+        "ref": "ICESW1",
+        "pads": "3X6X5",
+        "bom": "3x6x5 2PIN SMD"
+      },
+      {
+        "ref": "ICESW2",
+        "pads": "SMD",
+        "bom": "SMD HPS604-E"
+      },
+      {
+        "ref": "ICEUP1",
+        "pads": "AMS1117_3.3V",
+        "bom": "AMS1117_3.3v"
+      },
+      {
+        "ref": "ICEX1",
+        "pads": "12MHZ",
+        "bom": "12MHz SMD X3225B"
+      },
+      {
+        "ref": "LEDG1",
+        "pads": "0805",
+        "bom": "0805 LED G (\u7da0\u5149) \u666e\u4eae"
+      },
+      {
+        "ref": "LEDR1",
+        "pads": "0805",
+        "bom": "0805 LED R (\u7d05\u5149) \u9ad8\u4eae"
+      },
+      {
+        "ref": "UP1",
+        "pads": "AMS1117_3.3V",
+        "bom": "AMS1117_3.3v"
+      },
+      {
+        "ref": "ICECT3",
+        "pads": "10UF/10V",
+        "bom": "10uF/10V"
+      },
+      {
+        "ref": "ICECT1",
+        "pads": "10UF/10V",
+        "bom": "10uF/10V"
+      },
+      {
+        "ref": "ICECT2",
+        "pads": "10UF/10V",
+        "bom": "10uF/10V"
+      },
+      {
+        "ref": "SW2",
+        "pads": "SMD",
+        "bom": "SMD HPS602-E"
+      },
+      {
+        "ref": "SW1",
+        "pads": "3X6X5",
+        "bom": "3x6x5 2PIN SMD"
+      },
+      {
+        "ref": "ICEU3",
+        "pads": "SN74LV2T45DCUR",
+        "bom": "SN74LVC2T45DCUR"
+      },
+      {
+        "ref": "ICEU4",
+        "pads": "SN74LV2T45DCUR",
+        "bom": "SN74LVC2T45DCUR"
+      },
+      {
+        "ref": "UP2",
+        "pads": "AMS1117_5V",
+        "bom": "AMS1117_5v"
+      },
+      {
+        "ref": "ICEC13",
+        "pads": "0.1UF",
+        "bom": "0.1u"
+      },
+      {
+        "ref": "L7",
+        "pads": "FERRITE",
+        "bom": "FERRITE BEAD"
+      },
+      {
+        "ref": "ICEL2",
+        "pads": "FERRITE",
+        "bom": "FERRITE BEAD"
+      },
+      {
+        "ref": "CT5",
+        "pads": "10UF/10V",
+        "bom": "10uF/10V"
+      },
+      {
+        "ref": "ICES0",
+        "pads": "0805",
+        "bom": "0805 LED R (\u7d05\u5149) \u9ad8\u4eae"
+      },
+      {
+        "ref": "ICES1",
+        "pads": "0805",
+        "bom": "0805 LED Y (\u9ec3\u5149)\u9ad8\u4eae"
+      },
+      {
+        "ref": "ICES2",
+        "pads": "0805",
+        "bom": "0805 LED R (\u7d05\u5149) \u9ad8\u4eae"
+      },
+      {
+        "ref": "ICES3",
+        "pads": "0805",
+        "bom": "0805 LED G (\u7da0\u5149) \u666e\u4eae"
+      }
+    ],
+    "not_fitted": [],
+    "non_component_items": []
+  },
+  "source": "NuMaker-M3334KI_V2.1_Layout.asc",
+  "generator": "InteractiveHtmlBom v2.12.0",
+  "units": "mm",
+  "basic_units_per_mm": 1500000,
+  "board_bbox_mm": {
+    "minx": -3.5814,
+    "miny": -59.191592,
+    "maxx": 133.961367,
+    "maxy": 3.800408
+  },
+  "pads": 778,
+  "components_with_value": [
+    "ICED3",
+    "ICED2",
+    "C3",
+    "ICEC1",
+    "ICEC2",
+    "ICEC3",
+    "ICEJ4",
+    "ICEL1",
+    "ICER1",
+    "ICER2",
+    "ICER3",
+    "ICER4",
+    "J1",
+    "L1",
+    "NU1",
+    "NU4",
+    "NU3",
+    "R12",
+    "NU2",
+    "C23",
+    "C9",
+    "CT2",
+    "CT4",
+    "ICEC10",
+    "ICEC11",
+    "ICEC12",
+    "ICEC4",
+    "ICEC5",
+    "ICEC6",
+    "ICEC7",
+    "ICEC8",
+    "ICEC9",
+    "ICED4",
+    "ICEJ5",
+    "ICEJPR1",
+    "ICEJPR2",
+    "ICER5",
+    "ICER20",
+    "ICER8",
+    "ICER9",
+    "ICERP1",
+    "ICESW1",
+    "ICESW2",
+    "ICEUP1",
+    "ICEUP2",
+    "ICEX1",
+    "JP1",
+    "LEDG1",
+    "LEDR1",
+    "R3",
+    "R6",
+    "R7",
+    "UP1",
+    "ICECT3",
+    "ICECT1",
+    "ICECT2",
+    "ICED1",
+    "SW2",
+    "JP2",
+    "ICEJ1",
+    "ICEU2",
+    "SW1",
+    "ICEU1",
+    "ICER18",
+    "ICER19",
+    "ICEU3",
+    "ICEU4",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "R13",
+    "R14",
+    "R16",
+    "UP2",
+    "AMMETER",
+    "ICEC13",
+    "ICEC14",
+    "ICEC15",
+    "D4",
+    "D9",
+    "L7",
+    "ICEL2",
+    "ICER21",
+    "ICER6",
+    "ICER7",
+    "ICED5",
+    "R242",
+    "D1",
+    "D2",
+    "CT5",
+    "ICES0",
+    "ICES1",
+    "ICES2",
+    "ICES3",
+    "ICEJ2",
+    "J3",
+    "JP6",
+    "X2",
+    "C1",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C31",
+    "C20",
+    "C21",
+    "C33",
+    "C35",
+    "C4",
+    "C7",
+    "NU5",
+    "L2",
+    "L4",
+    "L5",
+    "U1",
+    "R1",
+    "R4",
+    "CT3",
+    "C28",
+    "C29",
+    "C30",
+    "C22",
+    "CT8",
+    "L6",
+    "R230",
+    "R231",
+    "R232",
+    "R233",
+    "R28",
+    "R29",
+    "R30",
+    "R31",
+    "R32",
+    "U4",
+    "CT7",
+    "TP6",
+    "C32",
+    "C34",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "R237",
+    "R238",
+    "R239",
+    "R240",
+    "R241",
+    "SW3",
+    "C16",
+    "C36",
+    "X1",
+    "R243",
+    "R8"
+  ],
+  "missing_values": [
+    "JP3",
+    "JP4",
+    "JP5",
+    "VREF1",
+    "ZD2",
+    "D19",
+    "D20",
+    "JP7"
+  ],
+  "omitted_silkscreen_text": [],
+  "limitations": [
+    "Values are imported from the supplied XLSX BOM after reference and footprint checks; OrCAD DSN is not parsed.",
+    "Unknown values stay blank and are not grouped with other components.",
+    "Internal copper, copper pours, vias and dimension annotations are omitted.",
+    "Curved outlines are tessellated; text uses the iBOM stroke font.",
+    "NC/DNP/DNI BOM designations are marked Not fitted and remain in the table."
+  ]
+}

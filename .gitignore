@@ -1,0 +1,14 @@
+# Local caches & editor settings
+.pytest_cache/
+.vscode/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# External downloads & raw PCB/Gerber source archives (kept local)
+schematics/
+numaker-*/source/
+
+# Published static site (managed on the gh-pages branch)
+gh-pages/
+openbmc-gh-pages/

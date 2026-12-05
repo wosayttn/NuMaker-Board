@@ -1,0 +1,74 @@
+{
+  "renderer": "PyGerber 2.4 API",
+  "cam_offset_mm": [
+    381,
+    254
+  ],
+  "dpmm": 20,
+  "image_size": [
+    1680,
+    1375
+  ],
+  "layers": {
+    "F": {
+      "mask_bounds_mm": {
+        "minx": 273.84375,
+        "maxx": 558.57775,
+        "miny": 230.85425,
+        "maxy": 429.22825
+      },
+      "normalized_apertures": 9,
+      "alignment": {
+        "samples": 616,
+        "matched": 616,
+        "ratio": 1.0,
+        "miss_examples": []
+      },
+      "rejected_offset_ratio": 0.032467532467532464,
+      "rejected_axis_offset_ratios": [
+        0.14123376623376624,
+        0.18019480519480519
+      ],
+      "files": {
+        "mask": "sm001021.pho",
+        "silk": "sst001026.pho"
+      },
+      "silk_bounds_mm": {
+        "minx": 273.84375,
+        "maxx": 558.57775,
+        "miny": 230.85425,
+        "maxy": 429.22825
+      }
+    },
+    "B": {
+      "mask_bounds_mm": {
+        "minx": 273.84375,
+        "maxx": 558.57775,
+        "miny": 230.85425,
+        "maxy": 429.22825
+      },
+      "normalized_apertures": 8,
+      "alignment": {
+        "samples": 729,
+        "matched": 729,
+        "ratio": 1.0,
+        "miss_examples": []
+      },
+      "rejected_offset_ratio": 0.024691358024691357,
+      "rejected_axis_offset_ratios": [
+        0.2784636488340192,
+        0.2661179698216735
+      ],
+      "files": {
+        "mask": "sm004028.pho",
+        "silk": "ssb004029.pho"
+      },
+      "silk_bounds_mm": {
+        "minx": 273.84375,
+        "maxx": 558.57775,
+        "miny": 230.85425,
+        "maxy": 429.22825
+      }
+    }
+  }
+}

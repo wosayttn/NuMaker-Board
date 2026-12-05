@@ -1,0 +1,742 @@
+{
+  "TP5": {
+    "side": "B",
+    "decal": "TPS",
+    "partType": "TPS",
+    "value": "",
+    "pins": {
+      "1": "N15573332"
+    }
+  },
+  "CON5": {
+    "side": "F",
+    "decal": "M_DIN_32X2/2.54A",
+    "partType": "M_DIN_32X2/2.54A",
+    "value": "",
+    "pins": {
+      "1": "DVDD33",
+      "2": "DVDD33",
+      "3": "GPA3",
+      "4": "GPB0",
+      "5": "LVDE",
+      "6": "LVSYNC",
+      "7": "LHSYNC",
+      "8": "LPCLK",
+      "9": "LVDATA23",
+      "10": "LVDATA22",
+      "11": "LVDATA21",
+      "12": "LVDATA20",
+      "13": "LVDATA19",
+      "14": "LVDATA18",
+      "15": "LVDATA17",
+      "16": "LVDATA16",
+      "17": "LVDATA15",
+      "18": "LVDATA14",
+      "19": "LVDATA13",
+      "20": "LVDATA12",
+      "21": "LVDATA11",
+      "22": "LVDATA10",
+      "23": "LVDATA9",
+      "24": "LVDATA8",
+      "25": "LVDATA7",
+      "26": "LVDATA6",
+      "27": "LVDATA5",
+      "28": "LVDATA4",
+      "29": "LVDATA3",
+      "30": "LVDATA2",
+      "31": "LVDATA1",
+      "32": "LVDATA0",
+      "33": "",
+      "34": "",
+      "35": "",
+      "36": "",
+      "37": "TCK",
+      "38": "GPG8",
+      "39": "GND",
+      "40": "GND",
+      "41": "TP_XP",
+      "42": "VSENSE",
+      "43": "TP_XM",
+      "44": "TP_YM",
+      "45": "",
+      "46": "TP_YP",
+      "47": "GND",
+      "48": "GND",
+      "49": "ISCLK",
+      "50": "ISDATA",
+      "51": "GPG9",
+      "52": "",
+      "53": "",
+      "54": "",
+      "55": "",
+      "56": "",
+      "57": "",
+      "58": "",
+      "59": "GND",
+      "60": "GND",
+      "61": "",
+      "62": "",
+      "63": "VDD50",
+      "64": "VDD50",
+      "65": "",
+      "66": ""
+    }
+  },
+  "U10": {
+    "side": "B",
+    "decal": "QFN16",
+    "partType": "QFN16",
+    "value": "",
+    "pins": {
+      "1": "",
+      "2": "N17105468",
+      "3": "PA_EN",
+      "4": "AGND",
+      "5": "N17105468",
+      "6": "N17105642",
+      "7": "N17105681",
+      "8": "",
+      "9": "",
+      "10": "AGND",
+      "11": "N17105468",
+      "12": "",
+      "13": "N17105755",
+      "14": "AGND",
+      "15": "AGND",
+      "16": "N17105753",
+      "17": "AGND"
+    }
+  },
+  "CON1": {
+    "side": "B",
+    "decal": "USB4P",
+    "partType": "USB4P",
+    "value": "",
+    "pins": {
+      "1": "USB_VDD",
+      "2": "N16938292",
+      "3": "N16938281",
+      "4": "GND",
+      "5": "GND_USB",
+      "6": "GND_USB"
+    }
+  },
+  "CON7": {
+    "side": "B",
+    "decal": "HEADER10X2\\BOX",
+    "partType": "HEADER10X2\\BOX",
+    "value": "",
+    "pins": {
+      "1": "DVDD33",
+      "2": "DVDD33",
+      "3": "TRST",
+      "4": "GND",
+      "5": "TDI",
+      "6": "GND",
+      "7": "TMS",
+      "8": "GND",
+      "9": "TCK",
+      "10": "GND",
+      "11": "GND",
+      "12": "GND",
+      "13": "TDO",
+      "14": "GND",
+      "15": "RESET",
+      "16": "GND",
+      "17": "",
+      "18": "GND",
+      "19": "",
+      "20": "GND"
+    }
+  },
+  "CON8": {
+    "side": "B",
+    "decal": "DB9FM-L",
+    "partType": "DB9_FMALE",
+    "value": "",
+    "pins": {
+      "1": "",
+      "2": "N11952188",
+      "3": "N11952244",
+      "4": "",
+      "5": "GND",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": "GND_EARTH",
+      "11": "GND_EARTH"
+    }
+  },
+  "CON2": {
+    "side": "B",
+    "decal": "MICRO_USB_AB_LS",
+    "partType": "MICRO_USB_AB_LS",
+    "value": "",
+    "pins": {
+      "1": "VBUS",
+      "2": "N12023975",
+      "3": "N12023985",
+      "4": "",
+      "5": "GND",
+      "6": "GND_USB",
+      "7": "GND_USB",
+      "8": "GND_USB",
+      "9": "GND_USB"
+    }
+  },
+  "CON4": {
+    "side": "B",
+    "decal": "B8502A-13SB-HPA",
+    "partType": "B8502A-13SB-HPA",
+    "value": "",
+    "pins": {
+      "1": "SDDAT2",
+      "2": "SDDAT3",
+      "3": "SDCMD",
+      "4": "N12010230",
+      "5": "N12252075",
+      "6": "GND",
+      "7": "SDDAT0",
+      "8": "SDDAT1",
+      "9": "SDCD",
+      "10": "GND",
+      "11": "GND",
+      "12": "GND",
+      "13": "GND",
+      "14": "",
+      "15": ""
+    }
+  },
+  "U7": {
+    "side": "B",
+    "decal": "SOIC-8P_208MIL",
+    "partType": "SOIC8_208",
+    "value": "",
+    "pins": {
+      "1": "SPICS",
+      "2": "SPIDI",
+      "3": "IO2",
+      "4": "GND",
+      "5": "SPIDO",
+      "6": "SPICLK",
+      "7": "IO3",
+      "8": "DVDD33"
+    }
+  },
+  "U6": {
+    "side": "B",
+    "decal": "SOP16/10.4/1.27",
+    "partType": "SOIC16_300",
+    "value": "",
+    "pins": {
+      "1": "IO3",
+      "2": "N11997623",
+      "3": "N12552488",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "SPICS",
+      "8": "SPIDI",
+      "9": "IO2",
+      "10": "GND",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "SPIDO",
+      "16": "SPICLK"
+    }
+  },
+  "U8": {
+    "side": "B",
+    "decal": "SOP16/150",
+    "partType": "NSOIC-16L",
+    "value": "",
+    "pins": {
+      "1": "N11952564",
+      "2": "N11952700",
+      "3": "N11952632",
+      "4": "N11952974",
+      "5": "N11953090",
+      "6": "N11953138",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": "",
+      "11": "URTX",
+      "12": "URRX",
+      "13": "N11952244",
+      "14": "N11952188",
+      "15": "GND",
+      "16": "N11952164"
+    }
+  },
+  "X1": {
+    "side": "B",
+    "decal": "9HT9",
+    "partType": "9HT9",
+    "value": "",
+    "pins": {
+      "1": "RTC_XIN",
+      "2": "RTC_XOUT"
+    }
+  },
+  "CON6": {
+    "side": "F",
+    "decal": "CON/5X2B/2.54/M",
+    "partType": "CON/5X2B/2.54/M",
+    "value": "",
+    "pins": {
+      "1": "DVDD33",
+      "2": "",
+      "3": "GND",
+      "4": "",
+      "5": "RESET",
+      "6": "GPB1",
+      "7": "GPG3",
+      "8": "GPG5",
+      "9": "GPG2",
+      "10": "GPG4"
+    }
+  },
+  "TP1": {
+    "side": "B",
+    "decal": "TPS",
+    "partType": "TPS",
+    "value": "",
+    "pins": {
+      "1": "N07928"
+    }
+  },
+  "TP2": {
+    "side": "B",
+    "decal": "TPS",
+    "partType": "TPS",
+    "value": "",
+    "pins": {
+      "1": "VDD50"
+    }
+  },
+  "TP3": {
+    "side": "B",
+    "decal": "TPS",
+    "partType": "TPS",
+    "value": "",
+    "pins": {
+      "1": "PWR_EN"
+    }
+  },
+  "TP4": {
+    "side": "B",
+    "decal": "TPS",
+    "partType": "TPS",
+    "value": "",
+    "pins": {
+      "1": "RTCVDD33"
+    }
+  },
+  "JP1": {
+    "side": "B",
+    "decal": "SIP-2P\\2.54MM",
+    "partType": "HEADER2_2.54MM",
+    "value": "",
+    "pins": {
+      "1": "ND0",
+      "2": "N16883636"
+    }
+  },
+  "M1": {
+    "side": "B",
+    "decal": "MIC-6MM\\LFM6027F",
+    "partType": "MIC-6MM\\LFM6027F",
+    "value": "",
+    "pins": {
+      "1": "N12073852",
+      "2": "N12073914"
+    }
+  },
+  "CON3": {
+    "side": "B",
+    "decal": "POWERJACK",
+    "partType": "POWERJACK",
+    "value": "",
+    "pins": {
+      "1": "N06761",
+      "2": "GND",
+      "3": "GND"
+    }
+  },
+  "U2": {
+    "side": "B",
+    "decal": "SOT-23-5",
+    "partType": "SOT-23-5",
+    "value": "",
+    "pins": {
+      "1": "N09582",
+      "2": "GND",
+      "3": "N07741",
+      "4": "VDD50",
+      "5": "N07935"
+    }
+  },
+  "J2": {
+    "side": "B",
+    "decal": "254MM-2PIN-1",
+    "partType": "254MM-2PIN-1",
+    "value": "",
+    "pins": {
+      "1": "N17105474",
+      "2": "N17105470"
+    }
+  },
+  "JP2": {
+    "side": "F",
+    "decal": "HEADER4X2\\2.54",
+    "partType": "HEADER4X2\\2.54",
+    "value": "",
+    "pins": {
+      "1": "GPA12",
+      "2": "GPD7",
+      "3": "GPA13",
+      "4": "GPD8",
+      "5": "GPA14",
+      "6": "GPE10",
+      "7": "GPA15",
+      "8": "GPE11"
+    }
+  },
+  "U9": {
+    "side": "B",
+    "decal": "LQFP128",
+    "partType": "LQFP128",
+    "value": "",
+    "pins": {
+      "1": "SDDAT2",
+      "2": "SDDAT3",
+      "3": "SDCMD",
+      "4": "SDCLK",
+      "5": "SDDAT0",
+      "6": "SDDAT1",
+      "7": "LVDATA23",
+      "8": "LVDATA22",
+      "9": "UD_DET",
+      "10": "DVDD12",
+      "11": "DVDD18",
+      "12": "DVDD18",
+      "13": "LVDATA21",
+      "14": "LVDATA20",
+      "15": "LVDATA19",
+      "16": "LVDATA18",
+      "17": "GPB6",
+      "18": "GPB5",
+      "19": "GPB4",
+      "20": "GPB3",
+      "21": "GPB2",
+      "22": "GPB1",
+      "23": "GPB0",
+      "24": "XOUT",
+      "25": "XIN",
+      "26": "DVDD33",
+      "27": "DVDD12",
+      "28": "DVDD12",
+      "29": "UD_DM",
+      "30": "UD_DP",
+      "31": "N17035999",
+      "32": "UD_REXT",
+      "33": "AVDD33",
+      "34": "TP_XM",
+      "35": "TP_YM",
+      "36": "TP_XP",
+      "37": "TP_YP",
+      "38": "VSENSE",
+      "39": "GPG9",
+      "40": "GPG8",
+      "41": "AGND",
+      "42": "UH_REXT",
+      "43": "N16254724",
+      "44": "UH_DP",
+      "45": "UH_DM",
+      "46": "DVDD12A",
+      "47": "ISCLK",
+      "48": "ISDATA",
+      "49": "SDCD",
+      "50": "GPA0",
+      "51": "NRST",
+      "52": "GPA3",
+      "53": "LVDATA0",
+      "54": "LVDATA1",
+      "55": "LVDATA2",
+      "56": "LVDATA3",
+      "57": "LVDATA4",
+      "58": "LVDATA5",
+      "59": "LVDATA6",
+      "60": "LVDATA7",
+      "61": "LVDATA8",
+      "62": "LVDATA9",
+      "63": "LVDATA10",
+      "64": "GND",
+      "65": "DVDD33",
+      "66": "LVDATA11",
+      "67": "LVDATA12",
+      "68": "LVDATA13",
+      "69": "LVDATA14",
+      "70": "LVDATA15",
+      "71": "LVDATA16",
+      "72": "LVDATA17",
+      "73": "LVDE",
+      "74": "LVSYNC",
+      "75": "LHSYNC",
+      "76": "LPCLK",
+      "77": "TRST",
+      "78": "TDO",
+      "79": "TDI",
+      "80": "TMS",
+      "81": "TCK",
+      "82": "DVDD12",
+      "83": "DVDD18",
+      "84": "DVDD18",
+      "85": "GPG3",
+      "86": "GPG5",
+      "87": "GPG4",
+      "88": "GPG2",
+      "89": "N16251784",
+      "90": "RTCVDD33",
+      "91": "PWR_EN",
+      "92": "RTC_WAKE",
+      "93": "RTC_XIN",
+      "94": "RTC_XOUT",
+      "95": "MIC_BIAS",
+      "96": "ADC_MID",
+      "97": "MIC_P",
+      "98": "MIC_N",
+      "99": "N16251482",
+      "100": "AGND",
+      "101": "RHPOUT",
+      "102": "LHPOUT",
+      "103": "N17034252",
+      "104": "URTX",
+      "105": "URRX",
+      "106": "DVDD12",
+      "107": "ND0",
+      "108": "",
+      "109": "",
+      "110": "",
+      "111": "GPA12",
+      "112": "GPA13",
+      "113": "GPA14",
+      "114": "GPA15",
+      "115": "NBUSY1",
+      "116": "NBUSY0",
+      "117": "GPD8",
+      "118": "GPD7",
+      "119": "GPE11",
+      "120": "GPE10",
+      "121": "NCS1",
+      "122": "NCS0",
+      "123": "DVDD33",
+      "124": "SPIDI",
+      "125": "SPICS",
+      "126": "SPIDO",
+      "127": "SPICLK",
+      "128": "GND"
+    }
+  },
+  "U1": {
+    "side": "B",
+    "decal": "SOT-23-5",
+    "partType": "SOT-23-5",
+    "value": "",
+    "pins": {
+      "1": "USB_VDD",
+      "2": "GND",
+      "3": "N12017459",
+      "4": "N12016746",
+      "5": "VDD50"
+    }
+  },
+  "U4": {
+    "side": "B",
+    "decal": "SOT-23-5",
+    "partType": "SOT-23-5",
+    "value": "",
+    "pins": {
+      "1": "N11955877",
+      "2": "GND",
+      "3": "N15573444",
+      "4": "VDD50",
+      "5": "N15573448"
+    }
+  },
+  "U5": {
+    "side": "B",
+    "decal": "SOT-23-5",
+    "partType": "SOT-23-5",
+    "value": "",
+    "pins": {
+      "1": "N15574149",
+      "2": "GND",
+      "3": "N15574009",
+      "4": "VDD50",
+      "5": "N15574013"
+    }
+  },
+  "U3": {
+    "side": "B",
+    "decal": "SOT23",
+    "partType": "SOT23",
+    "value": "",
+    "pins": {
+      "1": "GND",
+      "2": "N15583333",
+      "3": "VDD50"
+    }
+  },
+  "S1": {
+    "side": "F",
+    "decal": "SW4-SMD",
+    "partType": "SW4-SMD",
+    "value": "",
+    "pins": {
+      "1": "ROW1",
+      "2": "N16890763",
+      "3": "COL1",
+      "4": "COL1"
+    }
+  },
+  "S2": {
+    "side": "F",
+    "decal": "SW4-SMD",
+    "partType": "SW4-SMD",
+    "value": "",
+    "pins": {
+      "1": "ROW2",
+      "2": "N16890855",
+      "3": "COL1",
+      "4": "COL1"
+    }
+  },
+  "S3": {
+    "side": "F",
+    "decal": "SW4-SMD",
+    "partType": "SW4-SMD",
+    "value": "",
+    "pins": {
+      "1": "ROW3",
+      "2": "N16890831",
+      "3": "COL1",
+      "4": "COL1"
+    }
+  },
+  "S4": {
+    "side": "F",
+    "decal": "SW4-SMD",
+    "partType": "SW4-SMD",
+    "value": "",
+    "pins": {
+      "1": "N16890763",
+      "2": "N16890763",
+      "3": "COL2",
+      "4": "COL2"
+    }
+  },
+  "S5": {
+    "side": "F",
+    "decal": "SW4-SMD",
+    "partType": "SW4-SMD",
+    "value": "",
+    "pins": {
+      "1": "N16890855",
+      "2": "N16890855",
+      "3": "COL2",
+      "4": "COL2"
+    }
+  },
+  "S6": {
+    "side": "F",
+    "decal": "SW4-SMD",
+    "partType": "SW4-SMD",
+    "value": "",
+    "pins": {
+      "1": "N16890831",
+      "2": "N16890831",
+      "3": "COL2",
+      "4": "COL2"
+    }
+  },
+  "S7": {
+    "side": "B",
+    "decal": "SW4-SMD",
+    "partType": "SW4-SMD",
+    "value": "",
+    "pins": {
+      "1": "RTC_WAKE",
+      "2": "RTC_WAKE",
+      "3": "GND",
+      "4": "GND"
+    }
+  },
+  "S8": {
+    "side": "B",
+    "decal": "SW4-SMD",
+    "partType": "SW4-SMD",
+    "value": "",
+    "pins": {
+      "1": "RESET",
+      "2": "RESET",
+      "3": "GND",
+      "4": "GND"
+    }
+  },
+  "TP6": {
+    "side": "B",
+    "decal": "TPS",
+    "partType": "TPS",
+    "value": "",
+    "pins": {
+      "1": "N15573897"
+    }
+  },
+  "TP9": {
+    "side": "B",
+    "decal": "TPS",
+    "partType": "TPS",
+    "value": "",
+    "pins": {
+      "1": "AGND"
+    }
+  },
+  "X2": {
+    "side": "B",
+    "decal": "SMD3225",
+    "partType": "TXC7M-3.2X2.5MM",
+    "value": "12MHz",
+    "pins": {
+      "1": "XIN",
+      "2": "GND",
+      "3": "XOUT",
+      "4": "GND"
+    }
+  },
+  "LED1": {
+    "side": "B",
+    "decal": "LED0805",
+    "partType": "LED0805",
+    "value": "",
+    "pins": {
+      "1": "DVDD33",
+      "2": "N17010717"
+    }
+  },
+  "J1": {
+    "side": "B",
+    "decal": "HEADER3X1-2.54",
+    "partType": "HEADER3X1-2.54",
+    "value": "",
+    "pins": {
+      "1": "VDD50",
+      "2": "N12016746",
+      "3": "NBUSY0"
+    }
+  }
+}

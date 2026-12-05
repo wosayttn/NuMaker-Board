@@ -1,0 +1,72 @@
+{
+  "archiveCrcVerified": true,
+  "records": [
+    {
+      "source": "schematics/NK-GestureAI-M55M1/hardware/en-us--NuMaker-GestureAI-M55M1.zip!/PCB/NuGestureAI-M55M1_V10-0115.asc",
+      "path": "source/NuGestureAI-M55M1_V10-0115.asc",
+      "bytes": 755016,
+      "sha256": "7c01eb742df024e9404d0b1e5ce1b6b41e4fc054990560fbfb915101a4859813"
+    },
+    {
+      "source": "schematics/NK-GestureAI-M55M1/hardware/en-us--NuMaker-GestureAI-M55M1.zip!/PCB/NuGestureAI-M55M1_V10_Place.xlsx",
+      "path": "source/NuGestureAI-M55M1_V10_Place.xlsx",
+      "bytes": 15196,
+      "sha256": "6d03d24c9160380aab367230c94b986f1c40961f76787585d503c7e7c996864c"
+    },
+    {
+      "source": "schematics/NK-GestureAI-M55M1/hardware/en-us--NuMaker-GestureAI-M55M1.zip!/PCB/NuGestureAI-M55M1_V10_0115_Gerber.zip",
+      "path": "source/NuGestureAI-M55M1_V10_0115_Gerber.zip",
+      "bytes": 460806,
+      "sha256": "bb11dfa61e85eca059938339d89d3f1d7b07c08ed3ab59e63bc48cf6d01fcdb6"
+    },
+    {
+      "source": "schematics/NK-GestureAI-M55M1/hardware/en-us--NuMaker-GestureAI-M55M1.zip!/SCH/NuMaker-GestureAI-M55M1_V10_BOM.xlsx",
+      "path": "source/NuMaker-GestureAI-M55M1_V10_BOM.xlsx",
+      "bytes": 12141,
+      "sha256": "f0a0b90bfcfa01a5d9389fd52e567f6fe8a09ff2d60cbbcc6f8f52c114428702"
+    },
+    {
+      "source": "schematics/NK-GestureAI-M55M1/hardware/en-us--NuMaker-GestureAI-M55M1.zip!/SCH/SCH_NuMaker-GestureAI-M55M1_V10.pdf",
+      "path": "source/SCH_NuMaker-GestureAI-M55M1_V10.pdf",
+      "bytes": 512217,
+      "sha256": "96aaa19b7e84c8555a42e00df95b64038a24ac07aff2a674c1df44ada4d36f12"
+    },
+    {
+      "source": "schematics/NK-GestureAI-M55M1/hardware/en-us--NuMaker-GestureAI-M55M1.zip",
+      "path": "source/en-us--NuMaker-GestureAI-M55M1.zip",
+      "bytes": 1436692,
+      "sha256": "61379c00700ca15492c1b96335e0757653ab81480486feae1c6df632277b24df"
+    },
+    {
+      "source": "schematics/NK-GestureAI-M55M1/manual/en-us--UM_NuMaker-GestureAI-M55M1_EN_Rev1.00.pdf",
+      "path": "en-us--UM_NuMaker-GestureAI-M55M1_EN_Rev1.00.pdf",
+      "bytes": 1484710,
+      "sha256": "39ac20305f67f9114db00a5ff82bfd9df83eb651869121e284d321c3964000fd"
+    },
+    {
+      "source": "source/NuGestureAI-M55M1_V10_0115_Gerber.zip!/NuGestureAI-M55M1_V10_0115_Gerber/Solder Mask TOP.pho",
+      "path": "source/Gerber/Solder Mask TOP.pho",
+      "bytes": 87238,
+      "sha256": "d2d12aca6bc9334c7898832f2c1d86ca55727f4d3cdea1063e5206082a0c310f"
+    },
+    {
+      "source": "source/NuGestureAI-M55M1_V10_0115_Gerber.zip!/NuGestureAI-M55M1_V10_0115_Gerber/Solder Mask Bottom.pho",
+      "path": "source/Gerber/Solder Mask Bottom.pho",
+      "bytes": 119435,
+      "sha256": "ec664b0b769ad47eb343f6cd4d0452a02b455a4f39b0fcfacf7ffbe5b1ff0a80"
+    },
+    {
+      "source": "source/NuGestureAI-M55M1_V10_0115_Gerber.zip!/NuGestureAI-M55M1_V10_0115_Gerber/Silkscreen_TOP.pho",
+      "path": "source/Gerber/Silkscreen_TOP.pho",
+      "bytes": 462517,
+      "sha256": "41a864b3dffb40e6d5608d195a7cee4579c6851816b74b3f9218992ee7abbcf2"
+    },
+    {
+      "source": "source/NuGestureAI-M55M1_V10_0115_Gerber.zip!/NuGestureAI-M55M1_V10_0115_Gerber/Silkscreen_Bottom.pho",
+      "path": "source/Gerber/Silkscreen_Bottom.pho",
+      "bytes": 255152,
+      "sha256": "8ba8e3bb5ea001601621887ed31b210a3c549191091695632ca649124e510838"
+    }
+  ],
+  "gerberZipCrcVerified": true
+}

@@ -1,0 +1,42 @@
+{
+  "board":"numaker-gestureai-m55m1","bootSwitch":"BTN2","switchCount":1,
+  "manual":{"file":"en-us--UM_NuMaker-GestureAI-M55M1_EN_Rev1.00.pdf","revision":"1.00","date":"2026-01-16","sha256":"39ac20305f67f9114db00a5ff82bfd9df83eb651869121e284d321c3964000fd"},
+  "presets":{"uvc":{"boot":[false],"download":[true]},"nonpreview":{"boot":[false],"download":[true]}},
+  "fields":{
+    "gpioLevel":{"bit":0,"on":"L / 0","off":"H / 1"},
+    "bootSource":{"bit":0,"on":"USB Bootloader entry request","off":"Installed application"}
+  },
+  "rows":[{"signal":"PA.4 / BTN","label":"BTN2（Reset 當下）","value":{"field":"gpioLevel"}}],
+  "components":{
+    "BTN2":{"name":"使用者鍵／更新入口","function":"button","type":"PA.4 active-low momentary button","description":"手冊p.11、13-14、25寫BTN_2，實際PCB為BTN2，接PA.4/BTN與GND，R25上拉，按下為低電位。USB更新須按住它再按BTN1 Reset，然後放開；依賴相容預載Bootloader，不是DIP、ROM ISP或永久模式選擇。","manualPages":[7,11,13,14,25]},
+    "BTN1":{"name":"目標 Reset 按鍵","function":"reset","type":"TICERST / nRESET momentary button","description":"手冊p.11、14、25的BTN_1對應PCB BTN1，按下將TICERST/nRESET拉至GND。正常執行時放開BTN2再Reset；進USB更新時先按住BTN2、按下再放開BTN1後放開BTN2。Reset不是清除Flash或修復已遺失Bootloader。","manualPages":[7,11,13,14,25]},
+    "U3":{"name":"M55M1R2LJAE 主控","function":"cpu","type":"M55M1R2LJAE / QFP64 exposed-pad circuit","description":"手冊p.5-7、19：本板Cortex-M55主控為U3 M55M1R2LJAE，連HS USB、CCAP相機、SD、DMIC與擴充訊號。手冊提供zephyr_uvc.bin及zephyr_non-preview.bin兩種應用；USB磁碟更新需保留相容Bootloader，不依MCU型號保證磁碟或UVC存在。","manualPages":[5,6,7,12,13,19]},
+    "J1":{"name":"目標 HS USB Type-C","function":"download","type":"USB Type-C / target HS USB and 5V input","description":"手冊p.8、11-14、20：背面J1接PC或5V來源供電，資料連目標HSUSB，並非板載Nu-Link或VCOM。使用資料線及相容Bootloader才有M55M1更新磁碟；UVC影像僅在相符應用中提供，純5V變壓器不能傳檔。","manualPages":[8,11,12,13,14,20]},
+    "J2":{"name":"外接 ICE 除錯介面","function":"debug","type":"5-pin PF.0/PF.1/nRESET header","description":"手冊p.7、9、22與PCB：J2.1=HSUSB_VDD33電源域，.2=PF.0/TICEDAT，.3=PF.1/TICECLK，.4=TICERST/nRESET，.5=GND。板上沒有Nu-Link，需外接相容ICE；先核對腳1方向、邏輯電壓與供電方式，不任意將外部電源並接。","manualPages":[7,9,22]},
+    "J3":{"name":"UART5 TX／RX 接頭","function":"uart","type":"2-pin PB.5 TX / PB.4 RX, no GND","description":"手冊p.9-10、15-17、22：J3.1=PB.5/UART5_TXD、.2=PB.4/UART5_RXD，PCB同名網路。兩腳均不是GND，外接USB-UART需另核對共地與邏輯電壓，不直接接RS-232。辨識資料格式屬指定應用，不猜通用鮑率或保證所有韌體都輸出。","manualPages":[7,9,10,15,16,17,22]},
+    "J4":{"name":"I²C1 SCL／SDA 接頭","function":"expansion","type":"2-pin PB.1 SCL / PB.0 SDA, no GND","description":"手冊p.10、22：J4.1=PB.1/I2C1_SCL，.2=PB.0/I2C1_SDA；PCB一致。這不是相機VC1的I2C0，亦無接地或電源腳，外接設備必須另核對供電、共地、上拉及複用功能，不能只因兩針外觀便當成電源跳線。","manualPages":[7,9,10,22]},
+    "VC1":{"name":"GC0308 CMOS 模組接頭","function":"camera","type":"24-pin FPC / CCAP / I2C0","description":"手冊p.8、10-11、15、23：VC1是背面相機FPC，含PC.0/.1的I2C0、CCAP資料/同步、PB.11 Reset及PF.6 Power-down。腳2/15為GND、4/11接HSUSB_VDD33；表3-3將腳10留白，但PCB該腳連TP4的未命名網路，不能當可用GPIO。GC0308模組未附獨立PCB定位，只標主板接頭；接排線須核對方向與相容電壓。","manualPages":[8,10,11,15,23]},
+    "U4":{"name":"MEMS 數位麥克風","function":"audio","type":"DMIC1_DAT / DMIC1_CLK microphone circuit","description":"手冊p.8、24：背面U4是MEMS數位麥克風，PCB腳1接HSUSB_VDD33、3=DMIC1_CLK、4=DMIC1_DAT、5=GND，2為L/R_SELECT。它不是類比音訊插座或喇叭，聲道選擇與錄音能力取決於實際組裝及韌體，不從手勢應用推定已啟用錄音。","manualPages":[6,8,24]},
+    "U5":{"name":"microSD 卡槽","function":"storage","type":"SDHC / microSD socket with card detect","description":"手冊p.8、21：背面U5為microSD卡槽，不是IC；PCB有SDHC資料/時脈/命令及NCD檢測訊號，電源經L8支路。用途由應用韌體決定，手冊未提供獨立SD開機選擇，不能把插卡或卡槽存在當成SD開機預設。","manualPages":[6,8,21]},
+    "LED_Y":{"name":"PA.7 黃色使用者 LED","function":"indicator","type":"PA.7 / active-low yellow LED circuit","description":"手冊p.7、11、25：LED_Y經R23接供電，另一端連PA.7/LED，屬低電位點亮的使用者燈，不是固定電源或燒錄成功指示。這是合法PCB參照，但嚴格BOM匯入器因其不以數字結尾而拒絕；原BOM保留，未知料值不填入。","manualPages":[7,11,25]},
+    "U1":{"name":"主 3.3V 降壓電源","function":"power","type":"USB 5V to main 3.3V buck circuit","description":"手冊p.11、18：U1將J1的USB 5V轉為主3.3V，經L1輸出；PCB此電源域名為HSUSB_VDD33，手冊常寫VDD_MCU/VDD。U1的SW腳不是可直接取用的穩壓輸出，外接與量測要核對實板及地點，勿從不同來源回灌。","manualPages":[11,18,20]},
+    "U2":{"name":"1.8V 電源預留支路","function":"power","type":"VDD18 buck branch / NC conditions","description":"手冊p.18電路標示1.8V支路並含NC組裝註記，PCB U2由USB電源經L2相關路徑通向VDD18。封裝或走線存在不證明已安裝或已產生1.8V；沒有實板確認前不可將TP2或此支路視為可用電源。","manualPages":[18]},
+    "X1":{"name":"主控 HXT 晶體","function":"clock","type":"HXT_IN / HXT_OUT crystal circuit","description":"手冊p.19及PCB：X1連主控HXT_IN/HXT_OUT並有接地腳，為外部高速晶體路徑。保留ASC沒有明確Value，BOM未匯入，不以封裝或網路名稱猜測實裝頻率；應用時脈設定需和實際晶體及韌體一致。","manualPages":[19]},
+    "L1":{"name":"3.3V 降壓電感","function":"power","type":"U1 SW / HSUSB_VDD33 output inductor","description":"手冊p.18：L1是U1降壓電源的儲能元件，PCB兩端為N16切換節點與HSUSB_VDD33穩壓域。它不是可任意短接的電源跳線，不能將切換端當成穩定3.3V量測或外部電源接點。","manualPages":[18]},
+    "L2":{"name":"1.8V 支路電感位置","function":"power","type":"U2 SW / VDD18, conditional assembly","description":"手冊p.18：L2位於1.8V支路，PCB接N19與VDD18；同支路存在NC組裝條件。只確認實際位置與連線，不據封裝存在認定已裝配或可輸出1.8V，不應直接短接替代降壓電感。","manualPages":[18]},
+    "L3":{"name":"VREF 濾波連接","function":"power","type":"AVDD / VREF filter component","description":"手冊p.19及PCB：L3連AVDD與VREF，屬主控類比參考的濾波路徑，不是一般數位訊號或電源選擇DIP。修改或外接量測前依本版電路確認，不能把未知實裝值當成已短路的0歐姆。","manualPages":[19]},
+    "L4":{"name":"AVDD 濾波連接","function":"power","type":"HSUSB_VDD33 / AVDD filter component","description":"手冊p.19：L4將主3.3V域連至AVDD類比電源，PCB網路為HSUSB_VDD33與AVDD。這是電源濾波元件，不是可在開機時切換的跳線；外接負載與儀器須避免干擾類比參考及回灌。","manualPages":[19]},
+    "L5":{"name":"類比地連接元件","function":"power","type":"GND / AVSS connection","description":"手冊p.19與PCB：背面L5連GND與AVSS類比地，屬接地配置而非供電輸出。未知實裝料值保持空白，不從L編號認定頻率或阻抗；不可在此施加外部正電壓。","manualPages":[19]},
+    "L6":{"name":"USB 屏蔽連接元件","function":"power","type":"USB shield net / GND connection","description":"手冊p.20及PCB：背面L6連USB接頭機殼屏蔽的N193192網與GND。這不是USB資料線或5V供電輸出，未驗證的料值不以位置推定；外接接地與屏蔽方式應依本版完整電路確認。","manualPages":[20]},
+    "L7":{"name":"USB 地連接元件","function":"power","type":"HSUSB_VSS / GND connection","description":"手冊p.19與PCB：L7連HSUSB_VSS與GND，屬主控USB電源域的接地配置。不要當成VDD、USB ID或Bootloader模式選擇；實板改動前核對原電路與組裝，不任意跨接其他電源。","manualPages":[19,20]},
+    "L8":{"name":"microSD 供電濾波","function":"power","type":"Main 3.3V / SD socket supply path","description":"手冊p.21與PCB：背面L8從HSUSB_VDD33連至U5腳4的N17222644供電網。它是卡槽電源路徑元件，不是卡片偵測腳或SD開機開關；沒有實裝確認時不推定已裝值與最大可供電流。","manualPages":[21]},
+    "TP1":{"name":"主 3.3V 測點","function":"test","type":"HSUSB_VDD33 output test point","description":"手冊p.18電路的TP1接主3.3V，PCB位於HSUSB_VDD33網，應使用已核對的GND參考量測。這不是USB 5V或任意外接供電口，避免探棒滑動短路及外部電源回灌。","manualPages":[18]},
+    "TP2":{"name":"VDD18 條件式測點","function":"test","type":"VDD18 test point / supply not confirmed","description":"手冊p.18：TP2接VDD18的1.8V支路，PCB相符，但支路有NC組裝標記，不能從測點存在就認定有電或允許外部注入1.8V。須先確認實板U2/L2等元件及實際電壓。","manualPages":[18]},
+    "TP3":{"name":"USB VBUS 測點","function":"test","type":"HSUSB_VBUS / 5V input test point","description":"手冊p.20電路與PCB：TP3接J1的HSUSB_VBUS輸入網，與主3.3V測點TP1不同。以已核對的地參考量測，不把VBUS直接接到GPIO或3.3V域，也不當成允許並接另一電源的指示。","manualPages":[18,20]},
+    "TP4":{"name":"CMOS 保留訊號測點","function":"test","type":"VC1.10 unnamed net / not a verified GPIO","description":"手冊p.10的VC1.10欄位留白；PCB卻將該腳連到背面TP4的N17275796網。這是需保留的文件差異，不能因測點存在就當成接地、供電或可自由使用的MCU GPIO；接線須回查完整相機電路與實際模組。","manualPages":[10,23]},
+    "R23":{"name":"使用者 LED 限流電阻","function":"indicator","type":"LED_Y series resistor circuit","description":"手冊p.25：R23串接主電源與LED_Y，配合PA.7低電位驅動LED。它不是UART或開機選擇電阻，不建議短接；原設計值不等於已驗證實裝值，BOM欄位仍保持未匯入狀態。","manualPages":[25]},
+    "R24":{"name":"Reset 上拉電阻","function":"reset","type":"BTN1 / nRESET pull-up circuit","description":"手冊p.25：R24是BTN1/nRESET的供電上拉，配合C35形成Reset相關網路，PCB連主電源與TICERST。它不是BTN2的模式開關，不能以短接或移除此元件代替手冊規定的按鍵操作。","manualPages":[25]},
+    "R25":{"name":"使用者鍵上拉電阻","function":"button","type":"BTN2 / PA.4 pull-up circuit","description":"手冊p.25：R25把BTN2/PA.4拉至供電，按BTN2才接地形成低電位；PCB相符。這解釋Reset時按住為低、放開為高，但是否進入USB磁碟仍由Bootloader決定，不是此電阻獨立選擇開機來源。","manualPages":[13,14,25]},
+    "C35":{"name":"Reset 濾波電容","function":"reset","type":"TICERST / GND reset capacitor","description":"手冊p.25及PCB：C35位於TICERST/nRESET與GND之間，配合R24及BTN1形成Reset電路。它不是電源輸入口或使用者按鍵，不把手冊示例值當成經BOM核對的實裝值，也不建議任意短接。","manualPages":[25]}
+  }
+}

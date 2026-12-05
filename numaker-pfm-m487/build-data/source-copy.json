@@ -1,0 +1,72 @@
+{
+  "archiveCrcVerified": true,
+  "records": [
+    {
+      "source": "schematics/NK-BEDM487/hardware/NUMAKER-PFM-M487_V3.0.zip!/NUMAKER-PFM-M487_V3_0.asc",
+      "path": "source/NUMAKER-PFM-M487_V3_0.asc",
+      "bytes": 1688799,
+      "sha256": "89fbecb4a9ac2022aaa462f79c153d6fc62a030283afbb2bcde8e2005563391c"
+    },
+    {
+      "source": "schematics/NK-BEDM487/hardware/NUMAKER-PFM-M487_V3.0.zip!/NUMAKER-PFM-M487_V3_0_BOM.xlsx",
+      "path": "source/NUMAKER-PFM-M487_V3_0_BOM.xlsx",
+      "bytes": 13877,
+      "sha256": "da6306fa3bee0315e49ec3f5fce39030bef09ab70697bc0710ef78a7ae952a5e"
+    },
+    {
+      "source": "schematics/NK-BEDM487/hardware/NUMAKER-PFM-M487_V3.0.zip!/NUMAKER-PFM-M487_V3_0 corridinate.xlsx",
+      "path": "source/NUMAKER-PFM-M487_V3_0 corridinate.xlsx",
+      "bytes": 22690,
+      "sha256": "bddc1c4b21f805b7e349feb72b0867a29155f8ab44b3321c841d39d55a62292e"
+    },
+    {
+      "source": "schematics/NK-BEDM487/hardware/NUMAKER-PFM-M487_V3.0.zip!/NUMAKER-PFM-M487_V3_0.pdf",
+      "path": "source/NUMAKER-PFM-M487_V3_0.pdf",
+      "bytes": 244472,
+      "sha256": "ae5ee79e0fc2a4310fb20e4428951dc0448457e3ba6cffacd5e19b616f880a57"
+    },
+    {
+      "source": "schematics/NK-BEDM487/hardware/NUMAKER-PFM-M487_V3.0.zip!/NUMAKER-PFM-M487_V3_0 gerber.zip",
+      "path": "source/NUMAKER-PFM-M487_V3_0 gerber.zip",
+      "bytes": 1045428,
+      "sha256": "032ba68ed3b52e4447e36e9f7de124e1e70c20810ca45870477884c06faf3509"
+    },
+    {
+      "source": "schematics/NK-BEDM487/hardware/NUMAKER-PFM-M487_V3.0.zip",
+      "path": "source/NUMAKER-PFM-M487_V3.0.zip",
+      "bytes": 1798085,
+      "sha256": "5b1805a53b36e37c86acc1753bf5f07f4a1153a2b1970bbe7e61fa90ea7fd2d3"
+    },
+    {
+      "source": "schematics/NK-BEDM487/manual/UM_NuMaker-PFM-M487_User_Manual_EN_Rev1.01.pdf",
+      "path": "UM_NuMaker-PFM-M487_User_Manual_EN_Rev1.01.pdf",
+      "bytes": 2641734,
+      "sha256": "7a5ee33ead6d8ce6dfef5016871a0cea138ce190d43f32c14698b18ffe9dd361"
+    },
+    {
+      "source": "source/NUMAKER-PFM-M487_V3_0 gerber.zip!/NUMAKER-PFM-M487_V3_0_20180302 gerber/SolderMask-TOP.pho",
+      "path": "source/Gerber/SolderMask-TOP.pho",
+      "bytes": 544595,
+      "sha256": "706d3f03164a27c5031bb68d4fb839c2039637fb8b57f639964022ab9777f864"
+    },
+    {
+      "source": "source/NUMAKER-PFM-M487_V3_0 gerber.zip!/NUMAKER-PFM-M487_V3_0_20180302 gerber/SolderMask-BOT.pho",
+      "path": "source/Gerber/SolderMask-BOT.pho",
+      "bytes": 21140,
+      "sha256": "9d735f77bde43609db57749c9009de4675926f1bea0a17ae4dea12afa7729f12"
+    },
+    {
+      "source": "source/NUMAKER-PFM-M487_V3_0 gerber.zip!/NUMAKER-PFM-M487_V3_0_20180302 gerber/Silkscreen_TOP.pho",
+      "path": "source/Gerber/Silkscreen_TOP.pho",
+      "bytes": 1826363,
+      "sha256": "9388c90e1d1ab2a58ae7f3589839f8177e1f86bcbc4bc7695ae50bb944a8d9a1"
+    },
+    {
+      "source": "source/NUMAKER-PFM-M487_V3_0 gerber.zip!/NUMAKER-PFM-M487_V3_0_20180302 gerber/Silkscreen_BOT.pho",
+      "path": "source/Gerber/Silkscreen_BOT.pho",
+      "bytes": 1002744,
+      "sha256": "9ea2371488d18566b2cc3ef866f057cb744e0ee8aca0e24820fc455db87b2d86"
+    }
+  ],
+  "gerberZipCrcVerified": true
+}

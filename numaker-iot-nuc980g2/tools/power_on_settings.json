@@ -1,0 +1,643 @@
+{
+  "board": "numaker-iot-nuc980g2",
+  "bootSwitch": "SW1",
+  "switchCount": 2,
+  "presets": {
+    "spinand": {
+      "boot": [
+        false,
+        false
+      ],
+      "download": [
+        true,
+        true
+      ]
+    },
+    "spinor": {
+      "boot": [
+        false,
+        false
+      ],
+      "download": [
+        true,
+        true
+      ]
+    },
+    "sd": {
+      "boot": [
+        false,
+        true
+      ],
+      "download": [
+        true,
+        true
+      ]
+    },
+    "nand": {
+      "boot": [
+        true,
+        false
+      ],
+      "download": [
+        true,
+        true
+      ]
+    },
+    "usb": {
+      "boot": [
+        true,
+        true
+      ],
+      "download": [
+        true,
+        true
+      ]
+    }
+  },
+  "components": {
+    "SW1": {
+      "name": "兩位開機 DIP",
+      "function": "boot",
+      "type": "2-position DIP / PG0,PG1 / ON=0",
+      "description": "G2 手冊 p.11；共用 PCB 接線核對。及共用電路圖：依SW1.1/2順序，USB=ON/ON、SD/eMMC=OFF/ON、平行NAND=ON/OFF、QSPI0=OFF/OFF。表格原列2/1反序；R24~27是焊接設定，不是此DIP的其他位元。",
+      "manualPages": [
+        11
+      ]
+    },
+    "U5": {
+      "name": "NUC980 主處理器",
+      "function": "cpu",
+      "type": "NUC980DK71YC / G2 manual and shared BOM",
+      "description": "G2 手冊 p.7、12 及共用 BOM 均列 U5 NUC980DK71YC；這是 G2 而非 G1 的 CPU／DDR 配置。映像與 DDR 初始化仍須對應實板，不能把共用 PCB 幾何當成實機驗證。",
+      "manualPages": [
+        12
+      ]
+    },
+    "CON4": {
+      "name": "UART0 VCOM / USB-C",
+      "function": "debug",
+      "type": "USB-C / NUC123 VCOM",
+      "description": "G2 手冊 p.7、8；共用 PCB 接線核對。CON4透過NUC123 U6提供UART0 VCOM，也列為5V供電來源之一。手冊終端示例115200，實際韌體仍須相符；它不是NuWriter目標USB0，下載口是CON9。",
+      "manualPages": [
+        7,
+        8
+      ]
+    },
+    "U6": {
+      "name": "NUC123 VCOM 控制器",
+      "function": "debug",
+      "type": "NUC123ZD4AN0 / QFN32",
+      "description": "G2 手冊 p.8、14；共用 PCB 接線核對。U6為NUC123ZD4AN0，橋接CON4 USB與NUC980的UART0。其背面ICE接頭是CON3，不是主CPU的CON12 JTAG；VCOM韌體與目標NUC980韌體為不同裝置。",
+      "manualPages": [
+        8,
+        14
+      ]
+    },
+    "CON9": {
+      "name": "USB0 Device / NuWriter",
+      "function": "download",
+      "type": "USB-C / target USB0",
+      "description": "G2 手冊 p.7、12；共用 PCB 接線核對。CON9 USB-C是NUC980 USB0 Device/Host，角色受JP1與USB ID條件影響。USB ISP下載時PC接此口，且不要讓JP1強制Host；不要與CON4 VCOM或CON10 Host混用。",
+      "manualPages": [
+        7,
+        12
+      ]
+    },
+    "JP1": {
+      "name": "USB0 ID / 強制 Host",
+      "function": "strap",
+      "type": "USB0_ID to VSS jumper",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。與PCB：JP1腳1為USB0_ID、腳2為VSS，短接可將ID拉低以強制Host。USB Device下載時必須確認實際條件，而不是把此兩針跳線當成SW1開機來源選擇。",
+      "manualPages": [
+        12
+      ]
+    },
+    "CON10": {
+      "name": "USB1 Type-A Host",
+      "function": "usb",
+      "type": "USB Type-A host",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。CON10是USB1 Host Type-A，供相容USB周邊使用。它不是USB0 ISP下載口，也不是可從PC任意反向供電的插座，外部設備與負載仍需依板上電源條件核對。",
+      "manualPages": [
+        12
+      ]
+    },
+    "JP14": {
+      "name": "外部 +5V 輸入",
+      "function": "power",
+      "type": "5VIN / VSS header",
+      "description": "G2 手冊 p.7；共用 PCB 接線核對。JP14可作外部5V供電，PCB腳1=5VIN、腳2=VSS。另有CON4與CON9 USB供電方式；多來源同接前應確認實板隔離與額定，不把不同電源任意並接或反接。",
+      "manualPages": [
+        7
+      ]
+    },
+    "JP15": {
+      "name": "RTC 備援電源",
+      "function": "rtc",
+      "type": "RTC battery input",
+      "description": "G2 手冊 p.8；共用 PCB 接線核對。JP15是RTC外部3.3V備援輸入，腳1正、腳2負；PCB腳2為VSS、腳1進入RTC相關電路。它不是JP14的5V輸入，不推定可接任意電池種類或5V。",
+      "manualPages": [
+        8
+      ]
+    },
+    "K3": {
+      "name": "系統 Reset 按鍵",
+      "function": "reset",
+      "type": "NRESET button",
+      "description": "G2 手冊 p.8、35；共用 PCB 接線核對。將Reset寫成K2，但PCB與p.35電路圖確認K3接NRESET/VSS。K2實際是PE12使用者按鍵；本頁依真實位置定位K3，不把手冊誤植變成錯誤操作指引。",
+      "manualPages": [
+        8,
+        35
+      ]
+    },
+    "K1": {
+      "name": "PE10 使用者按鍵",
+      "function": "button",
+      "type": "PE10 user button",
+      "description": "G2 手冊 p.8、35；共用 PCB 接線核對。列K1為GPE10，PCB亦接PE10與VSS。按鍵行為由韌體定義，不是SW1開機開關，也不是系統Reset，不能保證任意按下會啟動特定應用。",
+      "manualPages": [
+        8,
+        35
+      ]
+    },
+    "K2": {
+      "name": "PE12 使用者按鍵",
+      "function": "button",
+      "type": "PE12 user button, not Reset",
+      "description": "G2 手冊 p.8、35；共用 PCB 接線核對。的User Key表及PCB將K2對應PE12；同頁卻又把System Reset寫成K2，兩者矛盾。實際NRESET在K3，這裡只作PE12使用者按鍵定位。",
+      "manualPages": [
+        8,
+        35
+      ]
+    },
+    "U8": {
+      "name": "SPI NAND Flash",
+      "function": "storage",
+      "type": "W25N01GVZEIG per BOM/manual",
+      "description": "G2 手冊 p.8；共用 PCB 接線核對。及BOM列U8 W25N01GVZEIG／128MB，保留PCB為8腳加接地散熱焊盤。它走QSPI0而非平行NAND：SW1兩位OFF，仍須核對R26/R27的位寬與實裝，BOM料名不是實板測試保證。",
+      "manualPages": [
+        8
+      ]
+    },
+    "U7": {
+      "name": "替代 SPI Flash 封裝位置",
+      "function": "storage",
+      "type": "SPI Flash / SO16 footprint",
+      "description": "G2 手冊 p.8；共用 PCB 接線核對。說U7/U8僅可擇一使用，PCB U7為16腳，BOM沒有其料值。不能將U8的SPI NAND型號或容量自動套用到U7，也不能把兩位置當成同時可用的獨立儲存裝置。",
+      "manualPages": [
+        8
+      ]
+    },
+    "R24": {
+      "name": "PG3 Watchdog 焊接設定",
+      "function": "strap",
+      "type": "10K per BOM / PG3 pull-down",
+      "description": "G2 手冊 p.11；共用 PCB 接線核對。R24焊接時拉低PG3，Watchdog OFF；移除則ON。BOM列10K但實際焊接需確認，這不是可在網頁切換的DIP，也不保證應用韌體永遠維持相同Watchdog策略。",
+      "manualPages": [
+        11
+      ]
+    },
+    "R25": {
+      "name": "PG5 UART 訊息焊接設定",
+      "function": "strap",
+      "type": "10K per BOM / PG5 pull-down",
+      "description": "G2 手冊 p.11、12；共用 PCB 接線核對。R25焊接選UART0 debug message ON，移除為OFF。PCB在背面連PG5與VSS，BOM列10K；它只定義文件中的啟動條件，不保證所有韌體的輸出格式與波特率。",
+      "manualPages": [
+        11,
+        12
+      ]
+    },
+    "R26": {
+      "name": "PG8 QSPI 子類型設定",
+      "function": "strap",
+      "type": "PG8 solder option / BOM value unknown",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。以R27/R26順序：兩者焊接為SPI NAND 1-bit，R27焊接/R26移除為NAND 4-bit，R27移除/R26焊接為NOR 4-bit，皆移除為NOR 1-bit。R26不在BOM，不能據此斷言實板已拆除。",
+      "manualPages": [
+        12
+      ]
+    },
+    "R27": {
+      "name": "PG9 QSPI 子類型設定",
+      "function": "strap",
+      "type": "10K per BOM / PG9 solder option",
+      "description": "G2 手冊 p.11、12；共用 PCB 接線核對。R27焊接配R26選SPI NAND，移除配R26選SPI NOR，位寬另受R26影響。PCB連PG9與VSS、BOM列10K；選擇網頁QSPI來源不會改變任何實體焊接狀態。",
+      "manualPages": [
+        11,
+        12
+      ]
+    },
+    "CON8": {
+      "name": "SD1 / microSD 卡槽",
+      "function": "storage",
+      "type": "microSD / TF SD1 interface",
+      "description": "G2 手冊 p.11、14；共用 PCB 接線核對。背面CON8為MicroSD/TF，提供SD1/eMMC1相關介面，可作開機、儲存或SDIO設計。實際是卡槽，不是已裝配eMMC的證明；卡片、映像與實際裝置仍需另外確認。",
+      "manualPages": [
+        11,
+        14
+      ]
+    },
+    "CON5": {
+      "name": "Ethernet0 RJ45",
+      "function": "network",
+      "type": "RMII_PE RJ45",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。CON5為Ethernet0，經U9 IP101GR PHY走RMII_PE。此主板已核對的RJ45為此處，網路介面名、IP與DHCP由實際韌體配置，不能從其他板子或接線直接推定。",
+      "manualPages": [
+        12
+      ]
+    },
+    "U9": {
+      "name": "Ethernet PHY",
+      "function": "network",
+      "type": "IP101GR circuit / QFN32",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。U9為外部RMII PHY，連NUC980的PE相關網路與CON5。它不是Flash、主CPU或VCOM控制器，實際連線狀態仍取決於電源、時脈、韌體及外部網路。",
+      "manualPages": [
+        12
+      ]
+    },
+    "CON12": {
+      "name": "主 CPU JTAG / UART0",
+      "function": "debug",
+      "type": "10-pin JTAG/UART0 header",
+      "description": "G2 手冊 p.8；共用 PCB 接線核對。CON12含JTAG與UART0，腳8=PF12 TX、9=PF11 RX、10=VSS。TMS/TDI需JP4/JP5的1-2選項；腳7的Reset路徑還有R33組裝條件，不能僅依表格保證已導通。",
+      "manualPages": [
+        8
+      ]
+    },
+    "CON3": {
+      "name": "NUC123 VCOM ICE",
+      "function": "debug",
+      "type": "5-pin VCOM MCU ICE header",
+      "description": "G2 手冊 p.14；共用 PCB 接線核對。背面CON3腳1=VDD33、2=ICE_DAT、3=ICE_CLK、4=RES、5=VSS，用於NUC123 U6。這是VCOM MCU的除錯，不是主NUC980的CON12 JTAG，避免把兩個Reset路徑混用。",
+      "manualPages": [
+        14
+      ]
+    },
+    "U11": {
+      "name": "NAU88C22 音訊 Codec",
+      "function": "audio",
+      "type": "NAU88C22YG / QFN32 circuit",
+      "description": "G2 手冊 p.12、14；共用 PCB 接線核對。U11以I2S連主CPU，處理M1、CON6、CON7與CN1的音訊輸入／輸出。I2C路徑與CAN3跳線JP7/JP8涉及複用，使用音訊或CAN前須核對實際配置。",
+      "manualPages": [
+        12,
+        14
+      ]
+    },
+    "M1": {
+      "name": "板載麥克風",
+      "function": "audio",
+      "type": "Microphone / footprint mismatch retained",
+      "description": "G2 手冊 p.12、39；共用 PCB 接線核對。M1供U11音訊輸入。BOM標DIP LF-M6027F，PCB封裝為9.7D2.54MM，嚴格匯入保留此封裝差異，不把該料名視為已確認實裝；兩個音訊焊盤不是任意供電輸入。",
+      "manualPages": [
+        12,
+        39
+      ]
+    },
+    "CON6": {
+      "name": "喇叭輸出",
+      "function": "audio",
+      "type": "RSPKOUT / LSPKOUT",
+      "description": "G2 手冊 p.12、14；共用 PCB 接線核對。CON6腳1為SPKOUT_R、腳2為SPKOUT_L，PCB為RSPKOUT/LSPKOUT。兩腳均為Codec輸出，不是一般訊號加GND，不能任意將其中一腳接地或當作電源。",
+      "manualPages": [
+        12,
+        14
+      ]
+    },
+    "CON7": {
+      "name": "耳機音訊插座",
+      "function": "audio",
+      "type": "Audio headset jack",
+      "description": "G2 手冊 p.12、14；共用 PCB 接線核對。CON7耳機輸出來自U11音訊Codec，PCB另含相關檢測網路。它不是USB、UART或供電插座，外接設備與接法須符合原音訊設計。",
+      "manualPages": [
+        12,
+        14
+      ]
+    },
+    "CN1": {
+      "name": "音訊 AUX 輸入／輸出",
+      "function": "audio",
+      "type": "4-pin AUX header",
+      "description": "G2 手冊 p.14、39；共用 PCB 接線核對。CN1.1=AUXOUT1、.2=AUXOUT2、.3=右輸入、.4=左輸入，與PCB AUXO1/AUXO2/RAUXI/LAUXI對照。四腳都不是獨立GND或電源腳，外接前確認共地與音訊電位。",
+      "manualPages": [
+        14,
+        39
+      ]
+    },
+    "LED1": {
+      "name": "紅色電源保護燈",
+      "function": "indicator",
+      "type": "Power protection indication",
+      "description": "G2 手冊 p.7；共用 PCB 接線核對。紅色LED1表示輸入過壓／過流保護，文字列5.7V或1.7A門檻。這不是允許的正常供電條件，也不是實機量測保證，不應故意過壓或過流測試指示燈。",
+      "manualPages": [
+        7
+      ]
+    },
+    "LED2": {
+      "name": "綠色電源狀態燈",
+      "function": "indicator",
+      "type": "Power indication LED",
+      "description": "G2 手冊 p.7、8；共用 PCB 接線核對。LED2為綠色正常電源指示，與可由GPIO控制的LED3~5分開。亮燈只能輔助觀察供電，不代表CPU、DDR或作業系統已成功開機。",
+      "manualPages": [
+        7,
+        8
+      ]
+    },
+    "LED3": {
+      "name": "PB8 黃色使用者 LED",
+      "function": "indicator",
+      "type": "LED_YELLOW / JP3 shared path",
+      "description": "G2 手冊 p.7、8；共用 PCB 接線核對。列LED3為PB8黃色燈；PCB透過LED_YELLOW與JP3的選擇路徑相關。JP3改選CAN2 RX時會影響用途，不能同時假定此燈與CAN2都按相同預設可用。",
+      "manualPages": [
+        7,
+        8
+      ]
+    },
+    "LED4": {
+      "name": "PG15 綠色使用者 LED",
+      "function": "indicator",
+      "type": "PG15 LED / JTAG shared signal",
+      "description": "G2 手冊 p.8；共用 PCB 接線核對。LED4為PG15綠燈，同一GPIO也出現在JTAG TRST相關設計。實際指示與複用行為由韌體決定，不把閃爍當固定啟動模式或系統正常的充分條件。",
+      "manualPages": [
+        8
+      ]
+    },
+    "LED5": {
+      "name": "PB13 紅色使用者 LED",
+      "function": "indicator",
+      "type": "PB13 user LED",
+      "description": "G2 手冊 p.8；共用 PCB 接線核對。LED5為PB13紅色使用者指示，與LED1電源保護燈不同。PCB接PB13及電阻路徑，具體亮滅與事件由應用韌體定義，不假定固定開機訊號。",
+      "manualPages": [
+        8
+      ]
+    },
+    "NU1": {
+      "name": "Arduino 電源排針",
+      "function": "expansion",
+      "type": "UNO-compatible power header",
+      "description": "G2 手冊 p.8、9；共用 PCB 接線核對。NU1包含VDD33、Reset、VIN與VSS，PCB腳5/8為VIN、6/7為VSS。不同電源域不可任意短接，也不把Arduino相容字樣當作可承受所有擴充板電壓的保證。",
+      "manualPages": [
+        8,
+        9
+      ]
+    },
+    "NU2": {
+      "name": "Arduino PWM / SPI / I2C 排針",
+      "function": "expansion",
+      "type": "10-pin UNO-compatible header",
+      "description": "G2 手冊 p.8、9；共用 PCB 接線核對。NU2提供PWM、SPI1、I2C及類比參考。PCB腳4/5標RX5/TX5等複用網路，與JTAG/CAN相關GPIO用途須核對；腳7為VSS、8為ADC電源參考，不任意施加外部電源。",
+      "manualPages": [
+        8,
+        9
+      ]
+    },
+    "NU3": {
+      "name": "Arduino UART / ADC 排針",
+      "function": "expansion",
+      "type": "6-pin UNO-compatible header",
+      "description": "G2 手冊 p.8、9；共用 PCB 接線核對。NU3提供UART9、UART7與ADC相關訊號，PCB腳1/2為PB1/PB3、3/4為PB2/PB0、5/6為TX7/RX7。複用功能由韌體決定，不把這些排針當成RS-232電位。",
+      "manualPages": [
+        8,
+        9
+      ]
+    },
+    "NU4": {
+      "name": "Arduino UART / I2C 排針",
+      "function": "expansion",
+      "type": "8-pin UNO-compatible header",
+      "description": "G2 手冊 p.8、9、10；共用 PCB 接線核對。NU4含UART1、UART4、I2C3、UART5相關訊號，PCB對應PF、PD及PG網路。它不是固定用途的VCOM接頭，訊號方向與複用必須配合實際韌體確認。",
+      "manualPages": [
+        8,
+        9,
+        10
+      ]
+    },
+    "NU5": {
+      "name": "Arduino SPI0 排針",
+      "function": "expansion",
+      "type": "8-pin SPI0 header",
+      "description": "G2 手冊 p.8、10；共用 PCB 接線核對。NU5提供SPI0相關PD8~PD11、VDD33及VSS，腳5/8未列有效訊號。這組SPI0擴充與板載QSPI0 Flash相關但名稱不同，外接前需按本版電路確認，不推定自動可用。",
+      "manualPages": [
+        8,
+        10
+      ]
+    },
+    "CON11": {
+      "name": "EBI / ADC 擴充接頭",
+      "function": "expansion",
+      "type": "28-pin EBI/ADC header",
+      "description": "G2 手冊 p.10、11；共用 PCB 接線核對。CON11提供EBI資料／控制與ADC，腳27=VDD33、28=VSS。EBI_DATA3/4需JP10/JP11選1-2，DATA0也涉及JP12，不能在CAN複用後仍假設完整EBI資料匯流排已連通。",
+      "manualPages": [
+        10,
+        11
+      ]
+    },
+    "U15": {
+      "name": "CAN0 收發器",
+      "function": "can",
+      "type": "CAN0 transceiver circuit",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。U15為CAN0，總線側接CON15，邏輯側的RX/TX經JP10/JP11與EBI PC3/PC4複用。使用前核對兩個跳線及韌體，不能只因收發器存在就認定總線已配置完成。",
+      "manualPages": [
+        12
+      ]
+    },
+    "U14": {
+      "name": "CAN1 收發器",
+      "function": "can",
+      "type": "CAN1 transceiver circuit",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。U14為CAN1，接CON14；RX/TX經JP4/JP5與JTAG TMS/TDI相關GPIO複用。CAN1與JTAG選項須一致，不能同時短接互斥腳位來嘗試兩種功能。",
+      "manualPages": [
+        12
+      ]
+    },
+    "U13": {
+      "name": "CAN2 收發器",
+      "function": "can",
+      "type": "CAN2 transceiver circuit",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。U13為CAN2，接JP2總線端子。RX/TX透過JP3/JP12與PB8指示燈、PC0 EBI路徑複用；使用前依手冊及實際裝配確認，不把跳線當成DIP位元。",
+      "manualPages": [
+        12
+      ]
+    },
+    "U16": {
+      "name": "CAN3 收發器",
+      "function": "can",
+      "type": "CAN3 transceiver circuit",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。U16為CAN3，接JP13，訊號經JP7/JP8與I2C0功能複用。啟用CAN3需相應的2-3選項及韌體設定，可能影響音訊Codec控制路徑，應先核對用途。",
+      "manualPages": [
+        12
+      ]
+    },
+    "CON15": {
+      "name": "CAN0 H/L 端子",
+      "function": "can",
+      "type": "CAN0_H / CAN0_L",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。CON15腳1=CAN0_H、腳2=CAN0_L，經U15連外部CAN總線。沒有獨立GND腳，終端、共模與外部接線條件須依實際總線確認，不作為供電或UART接點。",
+      "manualPages": [
+        12
+      ]
+    },
+    "CON14": {
+      "name": "CAN1 H/L 端子",
+      "function": "can",
+      "type": "CAN1_H / CAN1_L",
+      "description": "G2 手冊 p.12；共用 PCB 接線核對。CON14腳1=CAN1_H、腳2=CAN1_L，經U14連接CAN1。與CAN0的CON15不同，使用前仍須核對JP4/JP5、終端配置及韌體，不從端子外觀推定。",
+      "manualPages": [
+        12
+      ]
+    },
+    "JP2": {
+      "name": "CAN2 H/L 端子",
+      "function": "can",
+      "type": "CAN2_H / CAN2_L",
+      "description": "G2 手冊 p.12、13；共用 PCB 接線核對。JP2腳1=CAN2_H、腳2=CAN2_L，是CAN2總線連接，不是要兩腳短接的開機跳線。CAN2的邏輯選擇在JP3/JP12，勿因名稱JP而誤套短路帽。",
+      "manualPages": [
+        12,
+        13
+      ]
+    },
+    "JP13": {
+      "name": "CAN3 H/L 端子",
+      "function": "can",
+      "type": "CAN3_H / CAN3_L",
+      "description": "G2 手冊 p.12、13；共用 PCB 接線核對。JP13腳1=CAN3_H、腳2=CAN3_L，經U16。它是差分總線端子，不是USB ID或供電跳線；CAN3複用條件另在JP7/JP8，不能直接短接H與L。",
+      "manualPages": [
+        12,
+        13
+      ]
+    },
+    "JP10": {
+      "name": "PC3 EBI / CAN0 RX 選擇",
+      "function": "strap",
+      "type": "3-pin EBI_DATA3 / CAN0_RXD",
+      "description": "G2 手冊 p.10、11、12、13；共用 PCB 接線核對。與PCB：JP10端1=EBI_DATA3、端2=PC3、端3=CAN0_RXD，1-2選EBI、2-3選CAN0接收。實際接帽需與JP11及韌體一致，不三腳同時短接。",
+      "manualPages": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "JP11": {
+      "name": "PC4 EBI / CAN0 TX 選擇",
+      "function": "strap",
+      "type": "3-pin EBI_DATA4 / CAN0_TXD",
+      "description": "G2 手冊 p.10、11、12、13；共用 PCB 接線核對。與PCB：JP11端1=EBI_DATA4、端2=PC4、端3=CAN0_TXD。1-2給EBI、2-3給CAN0傳送，與JP10配對核對，不推定BOM所列組裝備註即代表當前實板狀態。",
+      "manualPages": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "JP4": {
+      "name": "PG13 JTAG / CAN1 RX 選擇",
+      "function": "strap",
+      "type": "3-pin TMS / CAN1_RXD",
+      "description": "G2 手冊 p.8、12、13；共用 PCB 接線核對。JP4端1=TMS、端2=PG13、端3=CAN1_RXD。1-2供CON12 JTAG TMS，2-3選CAN1 RX；這是互斥訊號選擇，不是調整SW1開機來源的另一位。",
+      "manualPages": [
+        8,
+        12,
+        13
+      ]
+    },
+    "JP5": {
+      "name": "PG14 JTAG / CAN1 TX 選擇",
+      "function": "strap",
+      "type": "3-pin TDI / CAN1_TXD",
+      "description": "G2 手冊 p.8、12、13；共用 PCB 接線核對。JP5端1=TDI、端2=PG14、端3=CAN1_TXD。1-2供JTAG TDI，2-3選CAN1 TX，與JP4成對核對後使用，不同時假定JTAG與CAN1都已接通。",
+      "manualPages": [
+        8,
+        12,
+        13
+      ]
+    },
+    "JP3": {
+      "name": "PB8 LED / CAN2 RX 選擇",
+      "function": "strap",
+      "type": "3-pin LED_YELLOW / CAN2_RXD",
+      "description": "G2 手冊 p.12、13；共用 PCB 接線核對。JP3端1=LED_YELLOW、端2=PB8、端3=CAN2_RXD，1-2選LED、2-3選CAN2 RX。手冊列CAN2需2-3，但仍應核對實板與JP12，避免誤以為此處是總線H/L。",
+      "manualPages": [
+        12,
+        13
+      ]
+    },
+    "JP12": {
+      "name": "PC0 EBI / CAN2 TX 選擇",
+      "function": "strap",
+      "type": "3-pin EBI_DATA0 / CAN2_TXD",
+      "description": "G2 手冊 p.12、13；共用 PCB 接線核對。JP12端1=EBI_DATA0、端2=PC0、端3=CAN2_TXD。1-2選EBI資料0，2-3選CAN2 TX；切換後會影響對應EBI完整性，需與韌體及JP3一致。",
+      "manualPages": [
+        12,
+        13
+      ]
+    },
+    "JP7": {
+      "name": "PA0 I2C / CAN3 RX 選擇",
+      "function": "strap",
+      "type": "3-pin SDA0 / CAN3_RXD",
+      "description": "G2 手冊 p.12、13；共用 PCB 接線核對。JP7端1=SDA0、端2=PA0、端3=CAN3_RXD，1-2供I2C、2-3供CAN3 RX。這會涉及Codec控制等共用路徑，不把不同功能的接帽位置當作可任意同時使用。",
+      "manualPages": [
+        12,
+        13
+      ]
+    },
+    "JP8": {
+      "name": "PA1 I2C / CAN3 TX 選擇",
+      "function": "strap",
+      "type": "3-pin SCL0 / CAN3_TXD",
+      "description": "G2 手冊 p.12、13；共用 PCB 接線核對。JP8端1=SCL0、端2=PA1、端3=CAN3_TXD，1-2供I2C時脈、2-3供CAN3 TX。須與JP7配對及韌體一致，接帽前關電，不三腳同時短接。",
+      "manualPages": [
+        12,
+        13
+      ]
+    }
+  },
+  "fields": {
+    "sourceCode": {
+      "bits": [
+        0,
+        1
+      ],
+      "invert": true
+    },
+    "bootSource": {
+      "field": "sourceCode",
+      "values": [
+        "USB Download",
+        "SD/eMMC",
+        "NAND Flash",
+        "QSPI Flash_0"
+      ]
+    },
+    "switch1": {
+      "bit": 0,
+      "on": "L / 0",
+      "off": "H / 1"
+    },
+    "switch2": {
+      "bit": 1,
+      "on": "L / 0",
+      "off": "H / 1"
+    }
+  },
+  "rows": [
+    {
+      "signal": "PG0",
+      "label": "SW1_1 / Boot source bit 0",
+      "value": {
+        "field": "switch1"
+      }
+    },
+    {
+      "signal": "PG1",
+      "label": "SW1_2 / Boot source bit 1",
+      "value": {
+        "field": "switch2"
+      }
+    }
+  ],
+  "manual": {
+    "file": "en-us--UM_NuMaker_IIoT_NUC980G2_EN_Rev1.03.pdf",
+    "revision": "Rev 1.03",
+    "date": "2023-12-22",
+    "sha256": "a9391ffa96a4da4f6ece74d748514a9ba35226a9712f90f2a2097f37b16016d0"
+  }
+}

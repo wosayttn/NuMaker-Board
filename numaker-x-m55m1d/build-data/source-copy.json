@@ -1,0 +1,36 @@
+{
+  "originals_preserved": true,
+  "zip_crc_verified": true,
+  "files": [
+    {
+      "from": "schematics/NuMaker-X-M55M1D/NuMaker-X-M55M1D/NuMaker-X-M55M1/NuMaker-X-M55M1_V21_0416.asc",
+      "to": "source/NuMaker-X-M55M1_V21_0416.asc",
+      "sha256": "48e22d1afc2102abe4c5bf290c510099c33f34d6456ccf192d32780dc35ee759"
+    },
+    {
+      "from": "schematics/NuMaker-X-M55M1D/NuMaker-X-M55M1D/NuMaker-X-M55M1/NuMaker-X-M55M1_gerber.zip",
+      "to": "source/NuMaker-X-M55M1_gerber.zip",
+      "sha256": "b16e59bb7447b357dd4916a820be1386e9a95c5ed81d6bb6d52e66e9c9a57009"
+    },
+    {
+      "from": "source/NuMaker-X-M55M1_gerber.zip!gerber/SolderMask-TOP.pho",
+      "to": "source/Gerber/SolderMask-TOP.pho",
+      "sha256": "60cf9a79693de63aaad59e18b314dbfdc0ff56fcdbc4dc2a99c285390fcbede0"
+    },
+    {
+      "from": "source/NuMaker-X-M55M1_gerber.zip!gerber/SolderMask-BOT.pho",
+      "to": "source/Gerber/SolderMask-BOT.pho",
+      "sha256": "d906a7905e486d9b19d46ac7718e81366e4b539a0891e6c2e2f19a424ac156f6"
+    },
+    {
+      "from": "source/NuMaker-X-M55M1_gerber.zip!gerber/Silkscreen_TOP.pho",
+      "to": "source/Gerber/Silkscreen_TOP.pho",
+      "sha256": "ece47c17e5af8ba93a95ee7537f5b0ec4238272aa90679ed51db46af02338c8a"
+    },
+    {
+      "from": "source/NuMaker-X-M55M1_gerber.zip!gerber/Silkscreen_BOT.pho",
+      "to": "source/Gerber/Silkscreen_BOT.pho",
+      "sha256": "f0b8ab910a3ff821823e3e245ed09e27be8633f20e696b48ce70c0b3ddfcbe3d"
+    }
+  ]
+}

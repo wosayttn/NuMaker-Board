@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nuvoton 評估板下載清單</title>
+  <style>
+    :root { color-scheme:light; --ink:#222d2b; --muted:#64716c; --line:#d8e0dc; --green:#146c52; --amber:#895900; --red:#ab303c; --blue:#285b9a; }
+    * { box-sizing:border-box; letter-spacing:0; }
+    body { margin:0; color:var(--ink); background:#f6f8f7; font:14px/1.6 "Bahnschrift","Microsoft JhengHei",sans-serif; }
+    a { color:var(--green); text-decoration-thickness:1px; text-underline-offset:3px; overflow-wrap:anywhere; }
+    a:hover { color:#103e33; }
+    .wrap { max-width:1500px; margin:auto; padding:0 32px; }
+    header { background:#fff; border-top:5px solid var(--green); border-bottom:1px solid var(--line); }
+    .heading { display:flex; justify-content:space-between; align-items:center; gap:24px; padding-top:24px; padding-bottom:22px; }
+    h1 { margin:0; font-size:26px; line-height:1.35; font-weight:600; }
+    .brand { display:flex; align-items:center; gap:12px; }
+    .brand .icon { width:32px; height:32px; flex:none; color:var(--green); }
+    .date { color:var(--muted); white-space:nowrap; }
+    .metrics { display:grid; grid-template-columns:repeat(5,1fr); margin:0; padding:20px 0; }
+    .metrics div { border-right:1px solid var(--line); padding:0 24px; }
+    .metrics div:first-child { padding-left:0; }
+    .metrics div:last-child { border:0; }
+    .metrics dt { color:var(--muted); font-size:13px; }
+    .metrics dd { margin:0; font-size:28px; line-height:1.4; font-variant-numeric:tabular-nums; }
+    .metrics .attention dd { color:var(--red); }
+    .toolbar { display:grid; grid-template-columns:minmax(220px,2fr) minmax(150px,1fr) minmax(150px,1fr) 40px; gap:12px; align-items:end; padding:18px 0; border-top:1px solid var(--line); }
+    label { display:grid; gap:5px; color:var(--muted); font-size:12px; min-width:0; }
+    input,select,button { font:inherit; }
+    input,select { min-width:0; width:100%; height:40px; border:1px solid #b8c6bf; border-radius:4px; background:#fff; padding:0 10px; color:var(--ink); font-size:14px; }
+    input:focus,select:focus,button:focus-visible,summary:focus-visible,a:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
+    .icon-button { height:40px; width:40px; padding:9px; border:1px solid #b8c6bf; border-radius:4px; background:#fff; color:var(--ink); cursor:pointer; position:relative; }
+    .icon { width:20px; height:20px; display:block; }
+    .icon-button:hover { background:#e9efec; }
+    .tooltip { display:none; position:absolute; right:0; top:calc(100% + 6px); padding:5px 8px; background:var(--ink); color:white; white-space:nowrap; font-size:12px; z-index:5; }
+    .icon-button:hover .tooltip,.icon-button:focus-visible .tooltip { display:block; }
+    .table-info { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; margin:0 0 12px; color:var(--muted); font-size:12px; }
+    table { border-collapse:collapse; width:100%; table-layout:fixed; background:#fff; border-top:2px solid #bdcac3; }
+    col:nth-child(1) { width:20%; } col:nth-child(2) { width:10%; } col:nth-child(3) { width:10%; } col:nth-child(4) { width:12%; } col:nth-child(5) { width:20%; } col:nth-child(6) { width:28%; }
+    th { text-align:left; background:#edf2ef; padding:12px; font-size:12px; font-weight:600; border-bottom:1px solid #bdcac3; }
+    td { padding:14px 12px; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere; }
+    tbody tr:hover { background:#fafcfb; }
+    .board-cell strong { display:block; font-weight:600; font-size:14px; }
+    .ordering { display:block; color:var(--muted); font:12px/1.8 "Cascadia Code","Consolas",monospace; margin-top:5px; }
+    .status,.board-status { display:inline-block; font-size:12px; font-weight:500; padding:2px 6px; border-radius:3px; }
+    .board-status { padding:0; margin-top:4px; }
+    .ready { color:var(--green); }
+    .status.ready { background:#e9f4ee; }
+    .missing,.pending,.schematic-missing { background:#fff2d3; color:var(--amber); }
+    .broken { background:#fce8eb; color:var(--red); }
+    .bsp,.pdf,.no-gerber { background:#f0eaf5; color:#704684; }
+    .incomplete { color:var(--red); }
+    .resource-link { margin:6px 0 2px; }
+    .source-link { margin-top:5px; font-size:12px; color:var(--muted); }
+    .source-link a { color:var(--blue); }
+    .nonpublic-source { overflow-wrap:anywhere; }
+    .muted { color:var(--muted); font-size:12px; }
+    .notes-cell { font-size:13px; }
+    .reasons,.records { padding-left:17px; margin:0; }
+    .reasons li+li,.records li+li { margin-top:6px; }
+    .reasons strong { font-size:12px; color:var(--muted); margin-right:5px; }
+    .repair-note { color:var(--blue); }
+    details { margin-top:7px; }
+    summary { cursor:pointer; color:var(--muted); font-size:12px; width:fit-content; }
+    .records { margin-top:8px; color:var(--muted); padding-bottom:3px; }
+    .raw-record { font-size:12px; }
+    [hidden] { display:none!important; }
+    .empty { padding:40px 16px; text-align:center; color:var(--muted); border-bottom:1px solid var(--line); background:#fff; }
+    footer { margin-top:24px; border-top:1px solid var(--line); padding:18px 0 24px; font-size:12px; color:var(--muted); }
+    footer p { margin:5px 0; }
+    footer pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:11px; }
+    .noscript { color:var(--amber); }
+    @media (max-width:900px) { .wrap { padding-left:20px; padding-right:20px; } col:nth-child(1) { width:20%; } col:nth-child(2) { width:11%; } col:nth-child(3) { width:10%; } col:nth-child(4) { width:12%; } col:nth-child(5) { width:20%; } col:nth-child(6) { width:27%; } }
+    @media (max-width:680px) {
+      .wrap { padding-left:16px; padding-right:16px; }
+      .heading { flex-direction:column; align-items:flex-start; gap:8px; padding-top:18px; padding-bottom:16px; }
+      h1 { font-size:22px; }
+      .brand { gap:10px; } .brand .icon { width:26px; height:26px; }
+      .metrics { grid-template-columns:repeat(2,1fr); gap:16px 0; padding:18px 0; }
+      .metrics div { padding:0 16px; } .metrics div:nth-child(3) { padding-left:0; } .metrics div:nth-child(2) { border:0; }
+      .metrics div:nth-child(4) { border:0; } .metrics .attention { grid-column:1/-1; padding-left:0; }
+      .metrics dd { font-size:25px; }
+      .toolbar { grid-template-columns:minmax(0,1fr) 40px; gap:12px 10px; }
+      .search { grid-column:1/-1; }
+      .architecture { grid-column:1/-1; }
+      table,tbody { display:block; }
+      thead,colgroup { display:none; }
+      tbody tr { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); padding:14px 0; border-bottom:1px solid #bdcac3; }
+      td { display:block; padding:8px 12px; border:0; min-width:0; }
+      td:before { display:block; content:attr(data-label); color:var(--muted); font-size:11px; margin-bottom:5px; }
+      .board-cell { grid-column:1/-1; }
+      .board-cell:before { display:none; }
+      td:nth-child(2) { grid-column:1/-1; padding-top:2px; }
+      td:nth-child(2):before { display:inline; margin-right:8px; }
+      .notes-cell,.schematic-cell { grid-column:1/-1; }
+    }
+    @media print { .toolbar,.icon-button { display:none; } .wrap { max-width:none; padding:0; } header { border-top:0; } th,td { padding:6px; } a { color:inherit; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap heading">
+      <div class="brand">@@CPU_ICON@@<h1>Nuvoton 評估板下載清單</h1></div>
+      <div class="date">存檔日期 @@DATE@@</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <dl class="metrics">
+      <div><dt>不同板卡</dt><dd>@@BOARD_COUNT@@</dd></div>
+      <div><dt>User Manual</dt><dd>@@MANUAL_COUNT@@</dd></div>
+      <div><dt>含 Gerber 的套件</dt><dd>@@GERBER_COUNT@@</dd></div>
+      <div><dt>電路圖 PDF</dt><dd>@@SCHEMATIC_COUNT@@</dd></div>
+      <div class="attention"><dt>未齊備板卡</dt><dd>@@MISSING_COUNT@@</dd></div>
+    </dl>
+    <form class="toolbar" id="filters" role="search">
+      <label class="search" for="search">板卡／訂購料號／支援裝置<input id="search" type="search" autocomplete="off" placeholder="NuMaker、N9H30、M2354…"></label>
+      <label class="architecture" for="architecture">CPU 架構<select id="architecture"><option value="all">全部架構</option>@@ARCHITECTURES@@</select></label>
+      <label for="status">下載狀態<select id="status"><option value="all">全部板卡</option><option value="incomplete">三類檔案未齊備</option><option value="ready">已取得三類檔案</option><option value="schematic-missing">缺少／待核對電路圖</option><option value="missing">缺少連結</option><option value="broken">連結失效</option><option value="bsp">誤指 BSP</option><option value="pdf">誤指 PDF</option><option value="no-gerber">套件內無 Gerber</option><option value="repaired">已修正連結</option></select></label>
+      <button type="button" class="icon-button" id="reset" aria-label="重設篩選" title="重設篩選">@@RESET_ICON@@<span class="tooltip" role="tooltip">重設篩選</span></button>
+    </form>
+    <div class="table-info"><span id="result-count" role="status" aria-live="polite">顯示 @@ROW_COUNT@@ 筆／@@BOARD_COUNT@@ 張板卡</span><span>官網跨分類與重複列項保留，共 9 個分類。</span></div>
+    <noscript><p class="noscript">完整下載清單與核對紀錄如下。</p></noscript>
+    <table aria-label="各 CPU 架構評估板下載狀態">
+      <colgroup><col><col><col><col><col><col></colgroup>
+      <thead><tr><th scope="col">板卡／訂購料號</th><th scope="col">CPU 分類</th><th scope="col">User Manual</th><th scope="col">PCB Gerber</th><th scope="col">電路圖 PDF</th><th scope="col">缺漏原因與核對紀錄</th></tr></thead>
+      <tbody id="boards">@@ROWS@@</tbody>
+    </table>
+    <div class="empty" id="empty" hidden>沒有符合條件的板卡。</div>
+  </main>
+  <footer class="wrap">
+    <p>來源：<a href="https://www.nuvoton.com/tool-and-software/evaluation-board/general/" target="_blank" rel="noopener noreferrer">General - Nuvoton</a> · <a href="evaluation-board-manifest.json">來源與 SHA256 紀錄</a> · <a href="evaluation-boards.md">Markdown 清單</a></p>
+    <p>CPU 分類沿用官網列項，並非獨立架構認證；下載狀態僅表示檔案取得與封裝檢查，不代表實體硬體驗證。</p>
+    <p>原始 ZIP／RAR／7z 套件保留；誤指 BSP 的存檔不計入 Gerber 套件。</p>
+    <p>電路圖 PDF 由官方套件逐檔取出並核對原始位元組；PCB 圖層 PDF、使用手冊不當作電路圖。套件可能包含主板、子板與不同修訂版，原始檔名與來源路徑保留於紀錄。</p>
+    <details><summary>圖示授權</summary><pre>@@LICENSE@@</pre></details>
+  </footer>
+  <script>
+    "use strict";
+    const rows = Array.from(document.querySelectorAll("#boards tr"));
+    const search = document.getElementById("search");
+    const architecture = document.getElementById("architecture");
+    const status = document.getElementById("status");
+    const resultCount = document.getElementById("result-count");
+    function filterRows() {
+      const words = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+      let count = 0;
+      const boards = new Set();
+      for (const row of rows) {
+        const matchesArchitecture = architecture.value === "all" || row.dataset.architecture === architecture.value;
+        const issues = row.dataset.issues.split(" ");
+        const matchesStatus = status.value === "all" || (status.value === "incomplete" ? row.dataset.complete === "false" : status.value === "ready" ? row.dataset.complete === "true" : issues.includes(status.value));
+        const matchesSearch = words.every(word => row.dataset.search.includes(word));
+        row.hidden = !(matchesArchitecture && matchesStatus && matchesSearch);
+        if (!row.hidden) { count += 1; boards.add(row.dataset.board); }
+      }
+      resultCount.textContent = "顯示 " + count + " 筆／" + boards.size + " 張板卡";
+      document.getElementById("empty").hidden = count !== 0;
+    }
+    search.addEventListener("input", filterRows);
+    architecture.addEventListener("change", filterRows);
+    status.addEventListener("change", filterRows);
+    document.getElementById("filters").addEventListener("submit", event => { event.preventDefault(); filterRows(); });
+    document.getElementById("reset").addEventListener("click", () => {
+      search.value = ""; architecture.value = "all"; status.value = "all"; filterRows(); search.focus();
+    });
+    filterRows();
+  </script>
+</body>
+</html>

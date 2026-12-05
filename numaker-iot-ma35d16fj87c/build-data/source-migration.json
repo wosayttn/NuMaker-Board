@@ -1,0 +1,84 @@
+{
+  "board": "ma35d16fj87c",
+  "files": [
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\NuMaker-IoT-MA35D16FJ0 V11-0618.asc",
+      "to": "source/NuMaker-IoT-MA35D16FJ0 V11-0618.asc",
+      "sha256": "8637e834681ecbfa3d898d3a76b9744e1fa310d8acb0fb326278a409a9aa2fd7"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\BM_NUMAKER_IOT_MA35D16FJ0_V11.xls",
+      "to": "source/BM_NUMAKER_IOT_MA35D16FJ0_V11.xls",
+      "sha256": "184502821ce98a80bdd1dc71619bbd568b7e6499a4b881c571671ce8a04267c6"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\bom\\NuMaker-IoT-MA35D16FJ0 V11-0618.ibom.json",
+      "to": "build-data/NuMaker-IoT-MA35D16FJ0 V11-0618.ibom.json",
+      "sha256": "317460e511d6a675e5f5605409c096add190344fb1bf51c2985fe7f346f6c609"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\bom\\conversion-report.json",
+      "to": "build-data/conversion-report.json",
+      "sha256": "871b4ab4065bb0db003df93b5e1d4ba305f686b47f0daee01d0985f2165eb7fa"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\power-on-assets\\board-back.png",
+      "to": "power-on-assets/board-back.png",
+      "sha256": "b34fd761f44df142d875647cfda6b0782c98c3945d83dedeb3cc8dbf913cd3c3"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\power-on-assets\\board-front.png",
+      "to": "power-on-assets/board-front.png",
+      "sha256": "9aec6598f6803badfb03abefae5bdc8278e6ac41debbf62efc3b333d2c76bb1a"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\power-on-assets\\gerber-render-report.json",
+      "to": "power-on-assets/gerber-render-report.json",
+      "sha256": "025acdf30a1d2fe04d95de431329244faec3fe42f7a6e78aa5f64e994a109419"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\power-on-assets\\projection.json",
+      "to": "power-on-assets/projection.json",
+      "sha256": "bc791470b1fd8e96183801428a04e12738b368935d3c3674013c8b42688a906f"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\Gerber\\SolderMask-TOP.pho",
+      "to": "source/Gerber/SolderMask-TOP.pho",
+      "sha256": "a973092c7619ff0355a349208172796698f91a50be2693a108ebb8a0c8cb3cfd"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\Gerber\\SolderMask-BOT.pho",
+      "to": "source/Gerber/SolderMask-BOT.pho",
+      "sha256": "9bb752aa2361139eb32e4c87ea93cd27858ddfa9bb9f793c78782d0833fd0d04"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\Gerber\\Silkscreen_TOP.pho",
+      "to": "source/Gerber/Silkscreen_TOP.pho",
+      "sha256": "113b94d903c13bd7af7e14d76a1cc0d4ebfec2b1e0bda9f2ec0e64129bed0095"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "zh-tw--NUMAKER_IOT_MA35D16FJ0_V11_0820\\Gerber\\Silkscreen_BOT.pho",
+      "to": "source/Gerber/Silkscreen_BOT.pho",
+      "sha256": "3d1a1d9d7e85b1c5c2f4db07a3e2d7a01cf882789dc5891922aea5b2daf698c4"
+    },
+    {
+      "board": "ma35d16fj87c",
+      "from": "numaker-iot-ma35d05ki1/power-on-assets/lucide-icons.json",
+      "to": "power-on-assets/lucide-icons.json",
+      "sha256": "de0e1ef0d9962a6a58fff5c3553efac84c8619539af7dc2f43278c879f95ed92",
+      "operation": "copy shared icon cache"
+    }
+  ]
+}

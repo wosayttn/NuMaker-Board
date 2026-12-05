@@ -1,0 +1,73 @@
+{
+  "archiveCrcVerified": true,
+  "gerberZipCrcVerified": true,
+  "settingsSource": "User authorized manual-based settings instead of POWER_ON_SETTING.txt",
+  "records": [
+    {
+      "source": "schematics/NK-N9H31A2/hardware/en-us--NK-N9H31A1_A2.zip!/NuMaker-HMI-N9H31/NUMAKER-HMI-N9H31_V11.asc",
+      "path": "source/NUMAKER-HMI-N9H31_V11.asc",
+      "bytes": 2648170,
+      "sha256": "e9a61331ee5dff699c2df66a6e5e3266e6342f2e857923fde4c4862408327ac1"
+    },
+    {
+      "source": "schematics/NK-N9H31A2/hardware/en-us--NK-N9H31A1_A2.zip!/NuMaker-HMI-N9H31/NUMAKER-HMI-N9H31_V11_BOM.xlsx",
+      "path": "source/NUMAKER-HMI-N9H31_V11_BOM.xlsx",
+      "bytes": 15226,
+      "sha256": "81d75c419bf9bc0090fc1dbd6846210ad71acaadc141984f917afb540c2461d4"
+    },
+    {
+      "source": "schematics/NK-N9H31A2/hardware/en-us--NK-N9H31A1_A2.zip!/NuMaker-HMI-N9H31/NUMAKER-HMI-N9H31_V11 Place.xlsx",
+      "path": "source/NUMAKER-HMI-N9H31_V11 Place.xlsx",
+      "bytes": 31424,
+      "sha256": "5d96244f75f7f65ac60684ffd5f3467f6f6931340c2d4d45befef9195e88c800"
+    },
+    {
+      "source": "schematics/NK-N9H31A2/hardware/en-us--NK-N9H31A1_A2.zip!/NuMaker-HMI-N9H31/NUMAKER-HMI-N9H31_V11.pdf",
+      "path": "source/NUMAKER-HMI-N9H31_V11.pdf",
+      "bytes": 669070,
+      "sha256": "41a1229bc6022a4ca5908fe5dee7eee501df72a6cf2f49f516f47ce1608bf4bb"
+    },
+    {
+      "source": "schematics/NK-N9H31A2/hardware/en-us--NK-N9H31A1_A2.zip!/NuMaker-HMI-N9H31/NUMAKER-HMI-N9H31_V11 Gerber.zip",
+      "path": "source/NUMAKER-HMI-N9H31_V11 Gerber.zip",
+      "bytes": 1203979,
+      "sha256": "e4c792dae5a2fcc2173d43028c61b48ec30b83f7c86f3d231e8a6af082cd96d5"
+    },
+    {
+      "source": "schematics/NK-N9H31A2/hardware/en-us--NK-N9H31A1_A2.zip",
+      "path": "source/en-us--NK-N9H31A1_A2.zip",
+      "bytes": 5316309,
+      "sha256": "ecfe53e4660f7facb02f0eb59a9b27ecfa1f138ae535e84f40f6bf7a233845a1"
+    },
+    {
+      "source": "schematics/NK-N9H31A2/manual/en-us--UM_NuMaker_HMI_N9H31_A1_A2_EN_Rev1.00.pdf",
+      "path": "en-us--UM_NuMaker_HMI_N9H31_A1_A2_EN_Rev1.00.pdf",
+      "bytes": 4059841,
+      "sha256": "25f75f4e5c625c2a495bbd06e0b6ece94b0b6eeb600d8b8eaa02a6eb63704369"
+    },
+    {
+      "source": "source/NUMAKER-HMI-N9H31_V11 Gerber.zip!/Gerber/SolderMask-TOP.pho",
+      "path": "source/Gerber/SolderMask-TOP.pho",
+      "bytes": 139328,
+      "sha256": "e954a2102864cd31a5473c094ffdf45c12a326163c329552a8d55d4b99e11517"
+    },
+    {
+      "source": "source/NUMAKER-HMI-N9H31_V11 Gerber.zip!/Gerber/SolderMask-BOT.pho",
+      "path": "source/Gerber/SolderMask-BOT.pho",
+      "bytes": 149092,
+      "sha256": "4d95903efd40494094e98595af3ef1972ce3c1be3ed316f7dd2c3139744ced60"
+    },
+    {
+      "source": "source/NUMAKER-HMI-N9H31_V11 Gerber.zip!/Gerber/Silkscreen_TOP.pho",
+      "path": "source/Gerber/Silkscreen_TOP.pho",
+      "bytes": 247900,
+      "sha256": "e6da91c80406897f28e1d340c23e4876540619ef599be28bd3cff0187ff6220a"
+    },
+    {
+      "source": "source/NUMAKER-HMI-N9H31_V11 Gerber.zip!/Gerber/Silkscreen_BOT.pho",
+      "path": "source/Gerber/Silkscreen_BOT.pho",
+      "bytes": 1164151,
+      "sha256": "2718e352071735e5f6752d2af5774f3eecd6fa1993a45a845f1fa333d265fdcd"
+    }
+  ]
+}

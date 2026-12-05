@@ -1,0 +1,130 @@
+{
+  "product": "NuMaker-X-M55M1D",
+  "boards": [
+    {
+      "id": "main",
+      "name": "NuMaker-X-M55M1",
+      "label": "主板",
+      "revision": "V2.1",
+      "defaultSide": "F",
+      "boardJson": "build-data/NuMaker-X-M55M1_V21_0416.ibom.json",
+      "assets": "power-on-assets",
+      "frontNote": "Nu-Link2-Me / M55M1",
+      "backNote": "CMOS / LCD connectors",
+      "components": [
+        {
+          "ref": "CON1",
+          "name": "CMOS 介面",
+          "type": "24-pin / CMOS interface",
+          "icon": "cable"
+        },
+        {
+          "ref": "CON2",
+          "name": "LCD 介面",
+          "type": "64-pin / LCD interface",
+          "icon": "monitor"
+        }
+      ]
+    },
+    {
+      "id": "cmos",
+      "name": "CMOS-720p",
+      "label": "CMOS-720p",
+      "revision": "V1.0",
+      "defaultSide": "F",
+      "pcbSource": "source/assembly/cmos-720p/CMOS-720p.asc",
+      "boardJson": "build-data/assembly/cmos-720p/CMOS-720p.ibom.json",
+      "gerberDir": "source/assembly/cmos-720p/Gerber",
+      "assets": "power-on-assets/assembly/cmos-720p",
+      "camOffsetMm": 25.4,
+      "frontNote": "VC1: CMOS FPC",
+      "backNote": "CON1: mainboard interface",
+      "components": [
+        {
+          "ref": "VC1",
+          "name": "CMOS 模組 FPC",
+          "type": "24-pin FPC; sensor variant depends on assembly",
+          "icon": "camera",
+          "description": "手冊 p.39-41：CMOS-720p 感測器 FPC，保留 PCB 的實際 VC1 腳位與影像。相機型號、供電與韌體須依實裝確認，不由連接器位置推定；主板介面另在本子板背面 CON1。",
+          "manualPages": [
+            39,
+            40,
+            41
+          ]
+        },
+        {
+          "ref": "CON1",
+          "name": "主板接頭",
+          "type": "24-pin / CMOS data and control signals",
+          "icon": "cable",
+          "description": "手冊 p.39-41：CMOS 子板到 M55M1 主板 CON1 的 24-pin 介面。此 CON1 屬 CMOS 子板，不與主板/LCD 同名接頭混用；方向、供電與訊號依各板核對。",
+          "manualPages": [
+            39,
+            40,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcd",
+      "name": "NuMaker-TFT-LCD5",
+      "label": "TFT-LCD5",
+      "revision": "V1.2",
+      "defaultSide": "B",
+      "pcbSource": "source/assembly/numaker-tft-lcd5/NUMAKER-TFT-LCD5_V12-0517.asc",
+      "boardJson": "build-data/assembly/numaker-tft-lcd5/NUMAKER-TFT-LCD5_V12-0517.ibom.json",
+      "gerberDir": "source/assembly/numaker-tft-lcd5/Gerber",
+      "assets": "power-on-assets/assembly/numaker-tft-lcd5",
+      "camOffsetMm": 254,
+      "frontNote": "PCB front / mounting holes",
+      "backNote": "CON1 / CON2 / CON3 / J1",
+      "components": [
+        {
+          "ref": "CON1",
+          "name": "主板接頭",
+          "type": "64-pin DIN / LCD data and control signals",
+          "icon": "cable",
+          "description": "手冊 p.35-36、38：LCD5 子板 64-pin 主板介面，連 M55M1 主板 CON2；含 VDD、VDD5V、資料及控制，不是任意 GPIO 排針。子板座標、背面與框選依其獨立 PCB。",
+          "manualPages": [
+            35,
+            36,
+            38
+          ]
+        },
+        {
+          "ref": "CON2",
+          "name": "LCD FPC",
+          "type": "40-pin FPC / DB0-DB15, CS, WR, RD",
+          "icon": "monitor",
+          "description": "手冊 p.36-37：LCD5 面板的 40-pin FPC，含背光、資料 DB0-DB15 及 CS/WR/RD 等控制。腳位與方向按本子板核對，不推定相同外觀面板可互換。",
+          "manualPages": [
+            36,
+            37
+          ]
+        },
+        {
+          "ref": "CON3",
+          "name": "控制介面 FPC",
+          "type": "10-pin FPC / SCL, SDA, INT, XRES",
+          "icon": "cable",
+          "description": "手冊 p.36：LCD5 控制 FPC，包含 SCL、SDA、XRES、INT 及 VSS。不是相機介面或主板電源接頭，控制訊號及韌體配合需依實際面板確認。",
+          "manualPages": [
+            36
+          ]
+        },
+        {
+          "ref": "J1",
+          "name": "USB_VBUS",
+          "type": "Micro-USB / USB_VBUS; not ICP or VCOM",
+          "icon": "usb",
+          "description": "手冊 p.35、38：LCD5 子板的 USB 電源相關接頭，PCB 網路為 USB_VBUS。不是主板 Nu-Link ICP 或 UART0 VCOM；多路供電前須核對隔離，不任意並接電源。",
+          "manualPages": [
+            35,
+            38
+          ]
+        }
+      ]
+    }
+  ]
+}

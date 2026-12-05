@@ -1,0 +1,68 @@
+{
+  "renderer": "PyGerber 2.4 API",
+  "cam_offset_mm": 254,
+  "dpmm": 20,
+  "image_size": [
+    3780,
+    1680
+  ],
+  "layers": {
+    "F": {
+      "mask_bounds_mm": {
+        "minx": 110.972346,
+        "maxx": 381.221996,
+        "miny": 203.43876,
+        "maxy": 325.507858
+      },
+      "normalized_apertures": 13,
+      "alignment": {
+        "samples": 217,
+        "matched": 215,
+        "ratio": 0.9907834101382489,
+        "miss_examples": [
+          "U3",
+          "U3"
+        ]
+      },
+      "rejected_offset_ratio": 0.3087557603686636,
+      "files": {
+        "mask": "Solder Mask TOP.pho",
+        "silk": "Silkscreen_TOP.pho"
+      },
+      "silk_bounds_mm": {
+        "minx": 110.972346,
+        "maxx": 381.221996,
+        "miny": 203.43876,
+        "maxy": 325.507858
+      }
+    },
+    "B": {
+      "mask_bounds_mm": {
+        "minx": 110.972346,
+        "maxx": 381.221996,
+        "miny": 203.43876,
+        "maxy": 325.507858
+      },
+      "normalized_apertures": 11,
+      "alignment": {
+        "samples": 121,
+        "matched": 121,
+        "ratio": 1.0,
+        "miss_examples": []
+      },
+      "rejected_offset_ratio": 0.09090909090909091,
+      "files": {
+        "mask": "Solder Mask Bottom.pho",
+        "silk": "Silkscreen_Bottom.pho"
+      },
+      "silk_bounds_mm": {
+        "minx": 110.972346,
+        "maxx": 381.221996,
+        "miny": 203.43876,
+        "maxy": 325.507858
+      }
+    }
+  },
+  "rotation_degrees_clockwise": 90,
+  "alignment_sampling": "all-pads"
+}

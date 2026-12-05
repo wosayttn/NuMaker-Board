@@ -1,0 +1,771 @@
+{
+  "board": "numaker-iot-ma35d16fj87c",
+  "bootSwitch": "SW7",
+  "switchCount": 8,
+  "presets": {
+    "spinand": {
+      "download": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "boot": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "sd1": {
+      "download": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "boot": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    "nand": {
+      "download": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "boot": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "spinor": {
+      "boot": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "download": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "usb": {
+      "boot": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "download": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "components": {
+    "J1": {
+      "name": "RTC 電池接點",
+      "function": "manual",
+      "type": "HEADER 2x1 (2.54mm, male)",
+      "manualPages": [
+        8,
+        14
+      ],
+      "description": "手冊 p.8、14：RTC 電池接點。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS。"
+    },
+    "SW1": {
+      "name": "RTC Wakeup",
+      "function": "manual",
+      "type": "SMD 6X6X6H (Green)",
+      "manualPages": [
+        8,
+        14
+      ],
+      "description": "手冊 p.8、14：RTC Wakeup。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / RTC_NRWAKE。"
+    },
+    "SW2": {
+      "name": "Reset",
+      "function": "reset",
+      "type": "NRESET",
+      "manualPages": [
+        8,
+        14
+      ],
+      "description": "手冊 p.8、14：Reset。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / NRESET。"
+    },
+    "U9": {
+      "name": "功能介面 U9",
+      "function": "manual",
+      "type": "SN65HVD11DR",
+      "manualPages": [
+        8,
+        16
+      ],
+      "description": "手冊 p.8、16：功能介面 U9。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：PC14 / PC13 / PC15 / VSS / RS485_A3_1 / RS485_B3_1 / VDD3V3。"
+    },
+    "NU2": {
+      "name": "UNO 相容擴充 NU2",
+      "function": "manual",
+      "type": "HEADER 2.54 6X1 female",
+      "manualPages": [
+        9,
+        21,
+        22,
+        23
+      ],
+      "description": "手冊 p.9、21、22、23：UNO 相容擴充 NU2。UNO 相容外形不代表所有訊號耐受 5V；各電源域、GPIO 多功能及實際腳位按本板手冊與下列網路核對。 PCB 背面；網路：ADC0_CH2 / ADC0_CH3 / PB14 / PB15 / ADC0_CH4 / ADC0_CH5。"
+    },
+    "U1": {
+      "name": "MA35D1 主處理器",
+      "function": "manual",
+      "type": "MA35D16FJ(I)87C",
+      "manualPages": [
+        8,
+        14
+      ],
+      "description": "手冊 p.8、14：MA35D1 主處理器。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：NRESET / HSUSB0_ID / PF15 / PL12 / PL13 / PL14 / PL15 / VDD_OTP。"
+    },
+    "U7": {
+      "name": "功能介面 U7",
+      "function": "manual",
+      "type": "TLE9351VSJ",
+      "manualPages": [
+        8,
+        17
+      ],
+      "description": "手冊 p.8、17：功能介面 U7。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：PC7 / VSS / PC6 / CAN1_L / CAN1_H。"
+    },
+    "CON2": {
+      "name": "5V 電源入口",
+      "function": "power",
+      "type": "USB-C",
+      "manualPages": [
+        8,
+        11,
+        17,
+        18,
+        22
+      ],
+      "description": "手冊 p.8、11、17、18、22：5V 電源入口。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / USB_C_5VIN / CC1 / CC2。"
+    },
+    "CON3": {
+      "name": "功能介面 CON3",
+      "function": "manual",
+      "type": "HEADER 12x2 (2.0mm, male)",
+      "manualPages": [
+        8,
+        20
+      ],
+      "description": "手冊 p.8、20：功能介面 CON3。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / CCAP0_PIXCLK / C0_SCLK / CCAP0_DATA0 / CCAP0_DATA1 / CCAP0_DATA2 / CCAP0_DATA3 / CCAP0_DATA4。"
+    },
+    "CON12": {
+      "name": "功能介面 CON12",
+      "function": "manual",
+      "type": "HEADER 8x1 (2.54mm, male)",
+      "manualPages": [
+        8,
+        15
+      ],
+      "description": "手冊 p.8、15：功能介面 CON12。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VDD3V3 / JTAG_NTRST / JTAG_TDI / JTAG_TMS / JTAG_TCK / JTAG_TDO / SWJ_NRESET / VSS。"
+    },
+    "SW6": {
+      "name": "功能介面 SW6",
+      "function": "manual",
+      "type": "SMD 6X6X5H (Black)",
+      "manualPages": [
+        8,
+        19
+      ],
+      "description": "手冊 p.8、19：功能介面 SW6。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / KEY3。"
+    },
+    "SW5": {
+      "name": "功能介面 SW5",
+      "function": "manual",
+      "type": "SMD 6X6X5H (Black)",
+      "manualPages": [
+        8,
+        19
+      ],
+      "description": "手冊 p.8、19：功能介面 SW5。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / KEY2。"
+    },
+    "SW4": {
+      "name": "功能介面 SW4",
+      "function": "manual",
+      "type": "SMD 6X6X5H (Black)",
+      "manualPages": [
+        8,
+        19
+      ],
+      "description": "手冊 p.8、19：功能介面 SW4。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / KEY1。"
+    },
+    "SW3": {
+      "name": "功能介面 SW3",
+      "function": "manual",
+      "type": "SMD 6X6X5H (Black)",
+      "manualPages": [
+        8,
+        19
+      ],
+      "description": "手冊 p.8、19：功能介面 SW3。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / KEY0。"
+    },
+    "CON10": {
+      "name": "USB0 Host/Device",
+      "function": "download",
+      "type": "USB-C",
+      "manualPages": [
+        8,
+        16
+      ],
+      "description": "手冊 p.8、16：USB0 Host/Device。目標 USB0 資料接頭；USB Device 下載須避免 ID 強制 Host，不能與 UART0 VCOM 或 USB1 Host 混用。線材與角色以實際 PCB 版本核對。 PCB 正面；網路：VSS / HSUSB0_VBUS / USB0_CC1 / USB0_D- / USB0_D+ / USB0_CC2。"
+    },
+    "CON9": {
+      "name": "UART0 VCOM",
+      "function": "debug",
+      "type": "USB-C",
+      "manualPages": [
+        8,
+        11
+      ],
+      "description": "手冊 p.8、11：UART0 VCOM。經 NUC123 提供 UART0 VCOM，與目標 USB0 分離；PE15 RX 需上拉，終端設定依韌體，不照舊文字當固定保證。 PCB 正面；網路：VSS / N123_USB5V / N123_CC1 / VCOM_D- / VCOM_D+ / N123_CC2。"
+    },
+    "NU3": {
+      "name": "UNO 相容擴充 NU3",
+      "function": "manual",
+      "type": "HEADER 2.54 8X1 female",
+      "manualPages": [
+        9,
+        21,
+        23
+      ],
+      "description": "手冊 p.9、21、23：UNO 相容擴充 NU3。UNO 相容外形不代表所有訊號耐受 5V；各電源域、GPIO 多功能及實際腳位按本板手冊與下列網路核對。 PCB 背面；網路：AR_D0 / AR_D1 / PG2 / PG3 / PD6 / PD7 / PD8 / PD9。"
+    },
+    "NU4": {
+      "name": "UNO 相容擴充 NU4",
+      "function": "manual",
+      "type": "HEADER 2.54 10X1 female",
+      "manualPages": [
+        9,
+        21,
+        23,
+        24
+      ],
+      "description": "手冊 p.9、21、23、24：UNO 相容擴充 NU4。UNO 相容外形不代表所有訊號耐受 5V；各電源域、GPIO 多功能及實際腳位按本板手冊與下列網路核對。 PCB 背面；網路：PD10 / PD11 / AR_D10 / AR_D11 / AR_D12 / AR_D13 / VSS / VREF_VDD3V3。"
+    },
+    "NU1": {
+      "name": "UNO 相容擴充 NU1",
+      "function": "manual",
+      "type": "HEADER 2.54 8X1 female",
+      "manualPages": [
+        9,
+        21,
+        22
+      ],
+      "description": "手冊 p.9、21、22：UNO 相容擴充 NU1。UNO 相容外形不代表所有訊號耐受 5V；各電源域、GPIO 多功能及實際腳位按本板手冊與下列網路核對。 PCB 背面；網路：VDD3V3 / NRESET / VIN / VSS。"
+    },
+    "LEDG1": {
+      "name": "板上指示燈 LEDG1",
+      "function": "manual",
+      "type": "0805 LED G (Green)",
+      "manualPages": [
+        19
+      ],
+      "description": "手冊 p.19：板上指示燈 LEDG1。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：LED1。"
+    },
+    "U11": {
+      "name": "1.8V QSPI0 SPI NAND",
+      "function": "storage",
+      "type": "SPI NAND",
+      "manualPages": [
+        8,
+        10
+      ],
+      "description": "手冊 p.8、10：1.8V QSPI0 SPI NAND。手冊列為 1.8V QSPI0 SPI NAND，PG1／電源域須配合實際裝配。SPI NOR 僅編碼示例，須換料核對，不宣稱由 DIP 可改變晶片種類。 PCB 正面；網路：QSPI0_SS0 / QSPI0_MISO0 / QSPI0_MOSI1 / VSS / QSPI0_MOSI0 / S_CLK / QSPI0_MISO1 / VDD_QSPI0。"
+    },
+    "U14": {
+      "name": "RGMII PHY",
+      "function": "manual",
+      "type": "RTL8211F(D)I-CG",
+      "manualPages": [
+        8,
+        9
+      ],
+      "description": "手冊 p.8、9：RGMII PHY。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：E_MDIP0 / E_MDIN0 / E_AVDD10 / E_MDIP1 / E_MDIN1 / E_MDIP2 / E_MDIN2 / E_MDIP3。"
+    },
+    "J9": {
+      "name": "NUC123 ICE",
+      "function": "manual",
+      "type": "HEADER 5x1 (2.54mm, male) (NC)",
+      "manualPages": [
+        8,
+        11
+      ],
+      "description": "手冊 p.8、11：NUC123 ICE。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VCOM_3V3 / N123_ICE_DAT / N123_ICE_CLK / N123_NRST / VSS。"
+    },
+    "J5": {
+      "name": "功能介面 J5",
+      "function": "manual",
+      "type": "HEADER 5x1 (2.54mm, male)",
+      "manualPages": [
+        8,
+        16,
+        19
+      ],
+      "description": "手冊 p.8、16、19：功能介面 J5。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：PH7 / PH6 / PH4 / PH5 / VSS。"
+    },
+    "U16": {
+      "name": "RMII PHY",
+      "function": "manual",
+      "type": "RTL8201FI-VC",
+      "manualPages": [
+        8,
+        10
+      ],
+      "description": "手冊 p.8、10：RMII PHY。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：F_AVDD10 / F_MDI0+ / F_MDI0- / F_MDI1+ / F_MDI1- / F_PHY_AVDD3V3 / PF7 / PF8。"
+    },
+    "U12": {
+      "name": "平行 NAND",
+      "function": "storage",
+      "type": "Raw NAND",
+      "manualPages": [
+        8,
+        10,
+        11
+      ],
+      "description": "手冊 p.8、10、11：平行 NAND。平行 NAND，與 QSPI SPI NAND 分開。Page/ECC 預設 00=Ignore 是明示基準，不是實裝晶片或映像已驗證的聲明。 PCB 正面；網路：NAND_VDD / VSS / PA8 / PA9 / PA13 / PA11 / PA12 / PA10。"
+    },
+    "CON7": {
+      "name": "RMII1 RJ45",
+      "function": "network",
+      "type": "RJ45",
+      "manualPages": [
+        9,
+        10
+      ],
+      "description": "手冊 p.9、10：RMII1 RJ45。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 背面；網路：F_TX+ / F_TX- / F_RX+ / F_RX- / GND_EARTH。"
+    },
+    "CON4": {
+      "name": "功能介面 CON4",
+      "function": "manual",
+      "type": "HEADER 20x2 (2.54mm, male)",
+      "manualPages": [
+        8,
+        17,
+        18,
+        19
+      ],
+      "description": "手冊 p.8、17、18、19：功能介面 CON4。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VDD3V3 / VDD5V / PC4 / PC5 / VSS / PN15 / GPIO14 / GPIO15。"
+    },
+    "U15": {
+      "name": "Gigabit 變壓器",
+      "function": "manual",
+      "type": "GST5009BM",
+      "manualPages": [
+        8,
+        9
+      ],
+      "description": "手冊 p.8、9：Gigabit 變壓器。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：E_DA+ / E_DA- / E_DB+ / E_DB- / E_DC+ / E_DC- / E_DD+ / E_DD-。"
+    },
+    "LEDY1": {
+      "name": "板上指示燈 LEDY1",
+      "function": "manual",
+      "type": "0805 LED Y (Yellow)",
+      "manualPages": [
+        19
+      ],
+      "description": "手冊 p.19：板上指示燈 LEDY1。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：LED2。"
+    },
+    "LEDR1": {
+      "name": "板上指示燈 LEDR1",
+      "function": "manual",
+      "type": "0805 LED R (Red)",
+      "manualPages": [
+        19
+      ],
+      "description": "手冊 p.19：板上指示燈 LEDR1。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：LED0。"
+    },
+    "CON6": {
+      "name": "RGMII0 RJ45",
+      "function": "network",
+      "type": "RJ45",
+      "manualPages": [
+        9
+      ],
+      "description": "手冊 p.9：RGMII0 RJ45。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 背面；網路：E_DA+ / E_DA- / E_DB+ / E_DC+ / E_DC- / E_DB- / E_DD+ / E_DD-。"
+    },
+    "CON11": {
+      "name": "功能介面 CON11",
+      "function": "manual",
+      "type": "USB_TYPE-A_RECAP.",
+      "manualPages": [
+        8,
+        16
+      ],
+      "description": "手冊 p.8、16：功能介面 CON11。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：HSUSB1_VBUS。"
+    },
+    "CON5": {
+      "name": "SD1 microSD",
+      "function": "storage",
+      "type": "microSD",
+      "manualPages": [
+        9,
+        20,
+        21
+      ],
+      "description": "手冊 p.9、20、21：SD1 microSD。此位置是 SD1 卡槽，不是實裝 eMMC；手冊的 eMMC 8-bit 編碼不可套用實體 SD 卡。I/O 與卡片電源控制依板上路由及電源管理核對。 PCB 背面；網路：VDD_SD / VSS / PJ5。"
+    },
+    "J10": {
+      "name": "功能介面 J10",
+      "function": "manual",
+      "type": "HEADER 2x1 (2.54mm, male)",
+      "manualPages": [
+        8,
+        16
+      ],
+      "description": "手冊 p.8、16：功能介面 J10。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：HSUSB0_ID / VSS。"
+    },
+    "J7": {
+      "name": "喇叭輸出",
+      "function": "manual",
+      "type": "HEADER 2x1 (2.54mm, male)",
+      "manualPages": [
+        8,
+        9
+      ],
+      "description": "手冊 p.8、9：喇叭輸出。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：RSPKOUT / LSPKOUT。"
+    },
+    "R42": {
+      "name": "焊接路由選項 R42",
+      "function": "manual",
+      "type": "0 (NC)",
+      "manualPages": [
+        15
+      ],
+      "description": "手冊 p.15：焊接路由選項 R42。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 背面；網路：JTAG_TCK / PG12。"
+    },
+    "U17": {
+      "name": "網路變壓器",
+      "function": "manual",
+      "type": "TS8121CLF",
+      "manualPages": [
+        8,
+        10
+      ],
+      "description": "手冊 p.8、10：網路變壓器。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：F_MDI1- / F_MDI1+ / F_MDI0- / F_MDI0+ / F_TX+ / F_TX- / F_RX+ / F_RX-。"
+    },
+    "U19": {
+      "name": "NUC123 VCOM MCU",
+      "function": "manual",
+      "type": "NUC123ZD4AN0",
+      "manualPages": [
+        8,
+        11
+      ],
+      "description": "手冊 p.8、11：NUC123 VCOM MCU。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：UR0_TX / UR0_RX / N123_LDO / VCOM_3V3 / VSS / N123_USB5V / N123_USB_LDO / N123_D-。"
+    },
+    "U2": {
+      "name": "電源轉換 U2",
+      "function": "manual",
+      "type": "MT8593ADAR",
+      "manualPages": [
+        14
+      ],
+      "description": "手冊 p.14：電源轉換 U2。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 背面；網路：VDD5V / VSS。"
+    },
+    "U6": {
+      "name": "電源轉換 U6",
+      "function": "manual",
+      "type": "MT3152NSBR",
+      "manualPages": [
+        14
+      ],
+      "description": "手冊 p.14：電源轉換 U6。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / VDD5V。"
+    },
+    "R252": {
+      "name": "焊接路由選項 R252",
+      "function": "manual",
+      "type": "0.0",
+      "manualPages": [
+        9
+      ],
+      "description": "手冊 p.9：焊接路由選項 R252。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：未確認命名訊號。"
+    },
+    "R253": {
+      "name": "焊接路由選項 R253",
+      "function": "manual",
+      "type": "0 (NC)",
+      "manualPages": [
+        9
+      ],
+      "description": "手冊 p.9：焊接路由選項 R253。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：未確認命名訊號。"
+    },
+    "U18": {
+      "name": "音訊 Codec",
+      "function": "manual",
+      "type": "NAU88C22YG",
+      "manualPages": [
+        8,
+        9
+      ],
+      "description": "手冊 p.8、9：音訊 Codec。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：LMICP / LMICN / PC3 / RMICP / RMICN / I2S0_LRCK / I2S0_BCLK / I2S0_DI。"
+    },
+    "SW7": {
+      "name": "開機 DIP SW7",
+      "function": "boot",
+      "type": "8-position DIP",
+      "manualPages": [
+        8,
+        11,
+        12,
+        13,
+        14,
+        25,
+        26
+      ],
+      "description": "手冊 p.8、11、12、13、14、25、26：開機 DIP SW7。依 IoT-MA35D1-A1 Rev1.12 手冊核對，保留板檔為 V1.1；手冊另含 V2.4 支援 USB Host1 的新功能，不套用於此 V1.1。SPI NAND 預設 PG1 已修正為 1.8V。文件電源為 DC 插座，實際 CON2 為 USB-C；VCOM/USB0 亦依 PCB 接頭。沒有已實裝 eMMC，SD 卡不使用 8-bit。 PCB 正面；網路：PG0 / PG1 / PG2 / PG3 / PG4 / PG5 / PG6 / PG7。"
+    },
+    "CON8": {
+      "name": "耳機音訊",
+      "function": "manual",
+      "type": "2SJ3080-000111F SMD",
+      "manualPages": [
+        8,
+        9
+      ],
+      "description": "手冊 p.8、9：耳機音訊。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：PC3。"
+    }
+  },
+  "fields": {
+    "secureBoot": {
+      "bit": 0,
+      "on": "Disabled",
+      "off": "Enabled"
+    },
+    "ioVoltage": {
+      "bit": 1,
+      "on": "1.8V",
+      "off": "3.3V"
+    },
+    "sourceCode": {
+      "bits": [
+        2,
+        3
+      ]
+    },
+    "bootSource": {
+      "field": "sourceCode",
+      "values": [
+        "QSPI0 Flash",
+        "SD / eMMC",
+        "Raw NAND",
+        "USB Download"
+      ]
+    },
+    "usbBootMode": {
+      "bit": 4,
+      "on": "Not verified for retained V1.1",
+      "off": "USBD Device"
+    },
+    "usbHostPort": {
+      "bit": 5,
+      "on": "Port 1",
+      "off": "Port 0"
+    },
+    "sdPort": {
+      "bit": 6,
+      "on": "SD1",
+      "off": "SD0"
+    },
+    "sdBus": {
+      "bit": 7,
+      "on": "Not supported",
+      "off": "4-bit"
+    },
+    "spiCode": {
+      "bits": [
+        6,
+        7
+      ]
+    },
+    "spiType": {
+      "field": "spiCode",
+      "values": [
+        "SPI NAND 1-bit",
+        "Reserved",
+        "SPI NOR 1-bit",
+        "Reserved"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "signal": "PG0",
+      "label": "Secure Boot",
+      "value": {
+        "field": "secureBoot"
+      }
+    },
+    {
+      "signal": "PG1",
+      "label": "QSPI0 / SD I/O voltage",
+      "value": {
+        "field": "ioVoltage"
+      }
+    },
+    {
+      "signal": "PG2",
+      "label": "Boot source bit 0",
+      "value": {
+        "bit": 2,
+        "on": "H / 1",
+        "off": "L / 0"
+      }
+    },
+    {
+      "signal": "PG3",
+      "label": "Boot source bit 1",
+      "value": {
+        "bit": 3,
+        "on": "H / 1",
+        "off": "L / 0"
+      }
+    },
+    {
+      "signal": "PG4",
+      "label": "USB mode / NAND page bit 0",
+      "value": {
+        "bySource": {
+          "2": {
+            "bit": 4,
+            "on": "H / 1",
+            "off": "L / 0"
+          },
+          "3": {
+            "field": "usbBootMode"
+          }
+        },
+        "default": "--"
+      }
+    },
+    {
+      "signal": "PG5",
+      "label": "USBH port / NAND page bit 1",
+      "value": {
+        "bySource": {
+          "2": {
+            "bit": 5,
+            "on": "H / 1",
+            "off": "L / 0"
+          },
+          "3": {
+            "ifBit": 4,
+            "then": {
+              "field": "usbHostPort"
+            },
+            "else": "--"
+          }
+        },
+        "default": "--"
+      }
+    },
+    {
+      "signal": "PG6",
+      "label": "QSPI / SD port / NAND ECC bit 0",
+      "value": {
+        "bySource": {
+          "0": {
+            "bit": 6,
+            "on": "Reserved",
+            "off": "1-bit"
+          },
+          "1": {
+            "field": "sdPort"
+          },
+          "2": {
+            "bit": 6,
+            "on": "H / 1",
+            "off": "L / 0"
+          }
+        },
+        "default": "--"
+      }
+    },
+    {
+      "signal": "PG7",
+      "label": "QSPI type / SD bus / NAND ECC bit 1",
+      "value": {
+        "bySource": {
+          "0": {
+            "field": "spiType"
+          },
+          "1": {
+            "field": "sdBus"
+          },
+          "2": {
+            "bit": 7,
+            "on": "H / 1",
+            "off": "L / 0"
+          }
+        },
+        "default": "--"
+      }
+    }
+  ],
+  "manual": {
+    "file": "en-us--UM_NuMaker_IoT_MA35D1_A1_EN_Rev1.12.pdf",
+    "revision": "Rev 1.12",
+    "date": "2026-07-02",
+    "sha256": "e954423602a2f8d7a8a43ad02b2aa4a2c63b4800310d466c663f6af5e4f0fa6d"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "originals_preserved": true,
+  "zip_crc_verified": true,
+  "selected_rar_members_verified": true,
+  "files": [
+    {"from":"schematics/en-us--NuMaker_M2L31KI_V3.0.zip","to":"source/en-us--NuMaker_M2L31KI_V3.0.zip","sha256":"f0012f650f134cb7b8de734b664116f949116f507c8a831d16635948727909af"},
+    {"from":"source/en-us--NuMaker_M2L31KI_V3.0.zip!NuMaker_M2L31KI_V3.0/NuMaker_M2L31KI_V3.0_Layout.asc","to":"source/NuMaker_M2L31KI_V3.0_Layout.asc","sha256":"428cea117b0d076c5e435243375576e7a4254921e35b234aa0022d0c3a48326f"},
+    {"from":"source/en-us--NuMaker_M2L31KI_V3.0.zip!NuMaker_M2L31KI_V3.0/NuMaker_M2L31KI_V3.0_BOM.xlsx","to":"source/NuMaker_M2L31KI_V3.0_BOM.xlsx","sha256":"01ae3b1ab6f62aa09d0aee46446187865e0455c85c8f4b741236e2cbd82e6c74"},
+    {"from":"source/en-us--NuMaker_M2L31KI_V3.0.zip!NuMaker_M2L31KI_V3.0/NuMaker_M2L31KI_V3.0-GBR.rar","to":"source/NuMaker_M2L31KI_V3.0-GBR.rar","sha256":"c18279c36a4940d5a88849f7523f1ad2ebfb08da7bf26e733d65268e851ef274"},
+    {"from":"source/en-us--NuMaker_M2L31KI_V3.0.zip!NuMaker_M2L31KI_V3.0/NuMaker_M2L31KI_V3.0_Schematic.pdf","to":"source/NuMaker_M2L31KI_V3.0_Schematic.pdf","sha256":"a89a2529aa47f19bc12520587cf52a438fabc61dc38c92ce18b91a86676196a7"},
+    {"from":"source/NuMaker_M2L31KI_V3.0-GBR.rar!sm001021.pho","to":"source/Gerber/sm001021.pho","sha256":"b0886f5cdbe81a020fe442f8882340ef3cf852184ec747f17a3084e603c4e624"},
+    {"from":"source/NuMaker_M2L31KI_V3.0-GBR.rar!sm002028.pho","to":"source/Gerber/sm002028.pho","sha256":"1d85a4a41bb8be3f2f1b77240fc9f3d7653052a572d6b511e84b2c739beef4d2"},
+    {"from":"source/NuMaker_M2L31KI_V3.0-GBR.rar!sst001026.pho","to":"source/Gerber/sst001026.pho","sha256":"b198d197d17812000c9170dd35a20c0e11f66278c5cbfc860841dee8c8f1a735"},
+    {"from":"source/NuMaker_M2L31KI_V3.0-GBR.rar!ssb002029.pho","to":"source/Gerber/ssb002029.pho","sha256":"a9aa9d6648392b77657f5081a3193350e3af0e799e10fa015352c0812d671322"}
+  ]
+}

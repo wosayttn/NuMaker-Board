@@ -1,0 +1,282 @@
+{
+  "archivesCrcVerified": [
+    "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip",
+    "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V20.zip",
+    "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip",
+    "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip",
+    "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211.xlsx",
+    "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V21_1213.zip",
+    "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER-SOM-MA35D16A81_V22_0326.zip",
+    "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER-SOM-MA35D16A81_V22_0326.zip!NUMAKER_SOM_MA35D16A81_V22_20230213-Assembly.xlsx"
+  ],
+  "files": [
+    {
+      "file": "source/en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip",
+      "origin": "schematics/NK-HMA35D1S1/hardware/en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip",
+      "sha256": "d1f61ff427c7546219972e4fc738074a2507b0c47b53a067cfd0d063a8a5e80f",
+      "bytes": 17235061
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V20.zip",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V20.zip",
+      "sha256": "1d633728d0d7fb52f8e81b06e5649d02447cf341ba796f52b8e380cfd2ca7f25",
+      "bytes": 6102893
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V20.zip-extracted/BM_NUMAKER_MA35D1_BASE_V20.xls",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V20.zip!BM_NUMAKER_MA35D1_BASE_V20.xls",
+      "sha256": "8ad760f252f4e0c0485cf5d569e0f6ac6e5e2da5261c0beec5d7e6f78e36d82e",
+      "bytes": 59904
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V20.zip-extracted/NUMAKER_MA35D1_BASE_V20-GBR.rar",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V20.zip!NUMAKER_MA35D1_BASE_V20-GBR.rar",
+      "sha256": "ece861f8cb2ace9ec52e8c092e38eaa9256a16b52963b1cc2cb9c1dd078ac5bb",
+      "bytes": 3008119
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V20.zip-extracted/NUMAKER_MA35D1_BASE_V20.pdf",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V20.zip!NUMAKER_MA35D1_BASE_V20.pdf",
+      "sha256": "f07cbe3dffa47ed030c8a41706d5205dfb5152206b4f001bffb8a917706b45c7",
+      "bytes": 758141
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V20.zip-extracted/NUMAKER_MA35D1_BASE_V20-Assembly.xls",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V20.zip!NUMAKER_MA35D1_BASE_V20-Assembly.xls",
+      "sha256": "cbaf4104dfd9e82a84d8cf431510b295a61c7c9c86c2644f277834b816f7fda5",
+      "bytes": 109568
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V20.zip-extracted/NUMAKER_MA35D1_BASE_V20-VX.asc",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V20.zip!NUMAKER_MA35D1_BASE_V20-VX.asc",
+      "sha256": "46f7ba38f6eabd853c88f2c9d0ad70b828b136a098dd3f9aecf2c8cf4f7998df",
+      "bytes": 3382732
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip",
+      "sha256": "6ad173e582cabb8234b184422a22a8bc8f0677045bbbf2c7214086bc94c5c758",
+      "bytes": 1046320
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/BM_ST70IPS-20220211.xls",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!BM_ST70IPS-20220211.xls",
+      "sha256": "55ba828686b6c8c13e6aa2cbb369cc040e98a956e7e0e47d552c1cc99403db89",
+      "bytes": 31744
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip",
+      "sha256": "7a273c756380096e7663b2aecb593a883d19d0b84e6d9e7040e870a92d7e7b34",
+      "bytes": 366530
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/BOT_Routing.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/BOT_Routing.pho",
+      "sha256": "3da3ac4ad7af85edc077cbdc30997086fb770d104895f39546b03dfe60590570",
+      "bytes": 542069
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/DrillDrawing.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/DrillDrawing.pho",
+      "sha256": "ffe67b974f8e5d2d635e05c8f7530c496525bd5e7b9edbef620d1fd08aa42419",
+      "bytes": 104818
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/Layer2_Routing.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/Layer2_Routing.pho",
+      "sha256": "aebe473a815da57dcef6a349c40336952e88d9864aa58516fe1777c25c336e7f",
+      "bytes": 256971
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/Layer3_Routing.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/Layer3_Routing.pho",
+      "sha256": "502c0693364bf327a11ca5b03242e9222c5ed4504e95be104ca25f30ccaa3082",
+      "bytes": 157296
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/Paste_Mask_BOT.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/Paste_Mask_BOT.pho",
+      "sha256": "b10dbcb446530f7664c173d1b339b18e6c3f577b2bc8f71f5ed1f49815e25804",
+      "bytes": 8042
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/Silkscreen_BOT.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/Silkscreen_BOT.pho",
+      "sha256": "c5f030a6a34ec957fc5842899b80fd2227565dcf4a13236627bd0af41078e111",
+      "bytes": 123867
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/Silkscreen_TOP.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/Silkscreen_TOP.pho",
+      "sha256": "259c7652c67ef97bc6412b64d0b2ab54b4c667f8e438acafd93c59712c2f222b",
+      "bytes": 83195
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/SolderMask-BOT.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/SolderMask-BOT.pho",
+      "sha256": "ffb47fb1fd13fc79011632efdbf536c2d0a952e50600e048983337979693a796",
+      "bytes": 11674
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/SolderMask-TOP.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/SolderMask-TOP.pho",
+      "sha256": "496a88266470a26a38d62cca747843ccfbb8145786b25c067c8c7e928a464425",
+      "bytes": 3721
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211-Gerber.zip-extracted/Gerber/Top_Routing.pho",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211-Gerber.zip!Gerber/Top_Routing.pho",
+      "sha256": "691ccde95bddb902cb24afbe40ac10b0abe0ef7e5fe9a26c93349606919c0111",
+      "bytes": 263386
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211.asc",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211.asc",
+      "sha256": "d489bf69b3f973b1717dbd240d8fe55bf3b24e40e2eb57864d5640698daa0453",
+      "bytes": 1767278
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211.pdf",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211.pdf",
+      "sha256": "c76ecde3f94840e962bcfab5e2ea7cede8377b9c622f655b6bd9a6a7fb16dd9d",
+      "bytes": 381439
+    },
+    {
+      "file": "source/package/NUMAKER_TFT_LCD7_ST70IPS.zip-extracted/ST70IPS-20220211.xlsx",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_TFT_LCD7_ST70IPS.zip!ST70IPS-20220211.xlsx",
+      "sha256": "035f032af494d7ca8a4eb505af1d00ec33862de9a4fdfde4343ed9f16d249624",
+      "bytes": 16355
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V21_1213.zip",
+      "sha256": "0336f743d8bf8a976aa58c12484063782cd73802dd5adb95d20eca5b1a498e46",
+      "bytes": 6245615
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/BM_NUMAKER_MA35D1_BASE_V21.xls",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V21_1213.zip!BM_NUMAKER_MA35D1_BASE_V21.xls",
+      "sha256": "771a229aa650153550d305567b38cc34998130e98d440f62b809248aa860e34d",
+      "bytes": 54272
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/NUMAKER_MA35D1_BASE_V21-Assembly.xls",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V21_1213.zip!NUMAKER_MA35D1_BASE_V21-Assembly.xls",
+      "sha256": "b075366b45a0dad81dfc4bf4fee14f613b431bbe52271357611c43a18a1c6d73",
+      "bytes": 125952
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/NUMAKER_MA35D1_BASE_V21-GBR.rar",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V21_1213.zip!NUMAKER_MA35D1_BASE_V21-GBR.rar",
+      "sha256": "65381b62c6ebb3457b8079aae98afdd83824294eab00d2b8f9542ae4d9e1ae06",
+      "bytes": 3111968
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/NUMAKER_MA35D1_BASE_V21-VX.asc",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V21_1213.zip!NUMAKER_MA35D1_BASE_V21-VX.asc",
+      "sha256": "3a2705f7ab1d57530c48850a808b3586d47430f8d1e4509c9669803227791ffa",
+      "bytes": 3489314
+    },
+    {
+      "file": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/NUMAKER_MA35D1_BASE_V21.pdf",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER_BASE_MA35D1_V21_1213.zip!NUMAKER_MA35D1_BASE_V21.pdf",
+      "sha256": "b99c2511d7d5444aaf580e969742bbe655c7b4770781849195469f78339f8213",
+      "bytes": 801810
+    },
+    {
+      "file": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER-SOM-MA35D16A81_V22_0326.zip",
+      "sha256": "1f635006d4717905d76e208d6f089e879770e779ab019173859093ef3943d3aa",
+      "bytes": 3987875
+    },
+    {
+      "file": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/BM_NUMAKER-SOM-MA35D16A81_V22.xls",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER-SOM-MA35D16A81_V22_0326.zip!BM_NUMAKER-SOM-MA35D16A81_V22.xls",
+      "sha256": "b7e8de6685e413dd7fe536fb6883e6fa7ee9ebf212a3943d7e760222471edaad",
+      "bytes": 36352
+    },
+    {
+      "file": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/NUMAKER-SOM-MA35D16A81_V22.pdf",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER-SOM-MA35D16A81_V22_0326.zip!NUMAKER-SOM-MA35D16A81_V22.pdf",
+      "sha256": "dd8296d13a2687fac772a133c0c767cd6000638284c8d2c3b7e9d58370c86b28",
+      "bytes": 717882
+    },
+    {
+      "file": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/NUMAKER_SOM_MA35D16A81_V22_20230213-Assembly.xlsx",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER-SOM-MA35D16A81_V22_0326.zip!NUMAKER_SOM_MA35D16A81_V22_20230213-Assembly.xlsx",
+      "sha256": "f8cdd14a7365acce28f59f5b3d4346048e3387896bbeaa96eaa9f123bf71612f",
+      "bytes": 23323
+    },
+    {
+      "file": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/NUMAKER_SOM_MA35D16A81_V22_20230213-GBR.rar",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER-SOM-MA35D16A81_V22_0326.zip!NUMAKER_SOM_MA35D16A81_V22_20230213-GBR.rar",
+      "sha256": "4fab16b3e26478624fe58e6caa92eb7ebf22ebdd7af130a4d76a60eb41919bac",
+      "bytes": 1456817
+    },
+    {
+      "file": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/NUMAKER_SOM_MA35D16A81_V22_20230213-V95.asc",
+      "origin": "en-us--HW_NuMaker_HMI_MA35D1_S1_V1.06.zip!NUMAKER-SOM-MA35D16A81_V22_0326.zip!NUMAKER_SOM_MA35D16A81_V22_20230213-V95.asc",
+      "sha256": "1ea54554cc66e3b179ca56881ac425b985b53e6262e8c09b1f840e5ee5983685",
+      "bytes": 2689182
+    },
+    {
+      "file": "en-us--UM_NuMaker_HMI_MA35D1_S1_EN_Rev1.09.pdf",
+      "origin": "schematics/NK-HMA35D1S1/manual/en-us--UM_NuMaker_HMI_MA35D1_S1_EN_Rev1.09.pdf",
+      "sha256": "c368f18ef71b74d2ac0f0a338e759e26f5de64b8de8988553e4695dd060dd6f0",
+      "bytes": 3842329
+    },
+    {
+      "file": "source/Gerber/base/sm004028.pho",
+      "origin": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/NUMAKER_MA35D1_BASE_V21-GBR.rar!sm004028.pho",
+      "sha256": "7be55f13338d1cb0889516af9861441cac6f5894f6ec5bc99c5147f78ad37802",
+      "bytes": 178759
+    },
+    {
+      "file": "source/Gerber/base/ssb004029.pho",
+      "origin": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/NUMAKER_MA35D1_BASE_V21-GBR.rar!ssb004029.pho",
+      "sha256": "04cf29d175466058227d66478afa2a5a95107e9f642f63b710d0a6aa644fca10",
+      "bytes": 4585956
+    },
+    {
+      "file": "source/Gerber/base/sst001026.pho",
+      "origin": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/NUMAKER_MA35D1_BASE_V21-GBR.rar!sst001026.pho",
+      "sha256": "95ea46005915fc79ec0af0e592534f1201dd4b36eecca262209ad0dc5af3e1e8",
+      "bytes": 4846781
+    },
+    {
+      "file": "source/Gerber/base/sm001021.pho",
+      "origin": "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/NUMAKER_MA35D1_BASE_V21-GBR.rar!sm001021.pho",
+      "sha256": "028bf4c15510b1d6b5e01a636347cf1be240423fddd155644850b92c815d19fe",
+      "bytes": 148485
+    },
+    {
+      "file": "source/Gerber/som/sm001021.pho",
+      "origin": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/NUMAKER_SOM_MA35D16A81_V22_20230213-GBR.rar!sm001021.pho",
+      "sha256": "a0c3542729873a8b5cc5b856ff40296d50c69a05b8d3c0198ae8e7f105ac03e6",
+      "bytes": 147941
+    },
+    {
+      "file": "source/Gerber/som/sm010028.pho",
+      "origin": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/NUMAKER_SOM_MA35D16A81_V22_20230213-GBR.rar!sm010028.pho",
+      "sha256": "7022e287c3df8d730195007ca66db9b45bef01b9f5bfd64fbdce97f6ce256c84",
+      "bytes": 128488
+    },
+    {
+      "file": "source/Gerber/som/ssb010029.pho",
+      "origin": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/NUMAKER_SOM_MA35D16A81_V22_20230213-GBR.rar!ssb010029.pho",
+      "sha256": "02d505cc4ec6ab73c5657acce26ce8601c1d79bca73c3d1ee5fa9b4346b39acc",
+      "bytes": 1456855
+    },
+    {
+      "file": "source/Gerber/som/sst001026.pho",
+      "origin": "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/NUMAKER_SOM_MA35D16A81_V22_20230213-GBR.rar!sst001026.pho",
+      "sha256": "082a61234a8845cff8ae1e71ea8b17c864f5b4be78a3230c270e066da8b83c85",
+      "bytes": 828102
+    }
+  ],
+  "rarArchivesReadVerified": [
+    "source/package/NUMAKER_BASE_MA35D1_V21_1213.zip-extracted/NUMAKER_MA35D1_BASE_V21-GBR.rar",
+    "source/package/NUMAKER-SOM-MA35D16A81_V22_0326.zip-extracted/NUMAKER_SOM_MA35D16A81_V22_20230213-GBR.rar"
+  ]
+}

@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{PRODUCT}} {{PAGE_HEADING}}</title>
+  <style>
+    :root { color-scheme: light; --ink:#222b2b; --muted:#62716f; --line:#dce3e1; --green:#08745f; --green-soft:#e5f3ec; --red:#bd3938; --yellow:#fff4ca; }
+    * { box-sizing:border-box; letter-spacing:0; }
+    [hidden] { display:none !important; }
+    body { margin:0; color:var(--ink); background:#f7faf9; font:14px/1.55 "Bahnschrift","Microsoft JhengHei",sans-serif; }
+    button,input,a { -webkit-tap-highlight-color:transparent; }
+    button { font:inherit; color:inherit; cursor:pointer; }
+    button:disabled { opacity:.38; cursor:default; }
+    button:focus-visible,a:focus-visible { outline:3px solid #359782; outline-offset:3px; }
+    a { color:var(--green); }
+    .icon { width:18px; height:18px; flex-shrink:0; vertical-align:middle; }
+    .mono,code,.reference { font-family:"Cascadia Code","Consolas",monospace; }
+    .page-header { background:#fff; border-top:4px solid var(--green); border-bottom:1px solid var(--line); }
+    .header-inner { max-width:1320px; margin:auto; padding:20px 28px; display:flex; justify-content:space-between; gap:18px; align-items:center; }
+    .eyebrow { color:var(--muted); font-size:12px; margin-bottom:3px; }
+    h1 { font-size:25px; line-height:1.25; margin:0; font-weight:650; }
+    .header-subtitle { margin:5px 0 0; color:var(--muted); font-size:13px; }
+    .header-link { display:inline-flex; gap:7px; align-items:center; white-space:nowrap; text-decoration:none; border-bottom:1px solid currentColor; padding:5px 0; }
+    main { max-width:1320px; padding:26px 28px 34px; margin:auto; display:grid; grid-template-columns:minmax(0,1fr) minmax(360px,.95fr); gap:38px; align-items:start; }
+    .section { margin:0 0 24px; padding-bottom:24px; border-bottom:1px solid var(--line); }
+    .section:last-child { margin-bottom:0; }
+    h2 { font-size:17px; line-height:1.3; margin:0; font-weight:650; }
+    h3 { font-size:14px; margin:0; }
+    p { margin:8px 0; }
+    .section-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+    .section-note { font-size:12px; color:var(--muted); }
+    .field-label { font-size:12px; color:var(--muted); display:block; margin-bottom:7px; }
+    .preset-fields { display:grid; grid-template-columns:minmax(0,1fr); gap:14px; }
+    .segmented { display:flex; width:100%; padding:3px; background:#eaf0ed; border:1px solid #d4ded9; border-radius:5px; gap:3px; }
+    .segmented button { border:0; border-radius:3px; background:transparent; flex:1; padding:9px 8px; min-height:40px; line-height:1.3; }
+    .segmented button[aria-pressed="true"] { background:#fff; color:var(--green); box-shadow:0 1px 3px #22372b16; font-weight:650; }
+    .preset-caption { display:flex; align-items:center; gap:8px; margin-top:10px; font-size:12px; color:var(--muted); flex-wrap:wrap; }
+    .reference { border:0; background:transparent; color:var(--green); border-bottom:1px dotted #08745f; padding:0 2px; font-size:12px; font-weight:600; border-radius:0; }
+    .reference:hover { background:var(--green-soft); }
+    .toolbar { display:flex; gap:6px; align-items:center; }
+    .icon-button { display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; padding:5px; border:1px solid var(--line); border-radius:4px; background:#fff; }
+    .icon-button:hover { background:#edf3f0; }
+    .switch-bank { background:#fff; padding:15px 14px 12px; border-left:3px solid var(--green); }
+    .switch-label { display:flex; justify-content:space-between; gap:8px; margin-bottom:10px; color:var(--muted); font-size:11px; }
+    .switches { display:grid; grid-template-columns:repeat(var(--switch-count,6),minmax(0,1fr)); gap:10px; }
+    .dip-switch { display:flex; flex-direction:column; align-items:center; gap:5px; cursor:pointer; position:relative; min-width:0; }
+    .dip-switch input { position:absolute; width:1px; height:1px; opacity:0; }
+    .dip-switch input:focus-visible + .dip-rail { outline:3px solid #359782; outline-offset:3px; }
+    .dip-rail { width:min(36px,100%); height:68px; padding:5px; position:relative; border:1px solid #929f99; background:#e5ebe8; border-radius:3px; }
+    .dip-thumb { position:absolute; top:35px; left:5px; width:calc(100% - 12px); height:23px; background:#fff; border:1px solid #9facaa; border-radius:2px; box-shadow:0 2px 2px #23372a20; transition:top .13s ease; }
+    .dip-switch input:checked + .dip-rail { background:#08745f; border-color:#06614f; }
+    .dip-switch input:checked + .dip-rail .dip-thumb { top:7px; }
+    .jumper-rail { width:72px; height:42px; display:flex; justify-content:center; align-items:center; gap:24px; position:relative; border:1px solid #929f99; border-radius:3px; background:#fff; }
+    .jumper-pin { width:8px; height:8px; flex:none; background:#b08b30; border:1px solid #68551f; }
+    .jumper-cap { display:none; position:absolute; width:48px; height:24px; left:11px; top:8px; border:4px solid #08745f; background:#08745f30; border-radius:3px; }
+    .dip-switch input:checked + .jumper-rail .jumper-cap { display:block; }
+    .dip-switch input:focus-visible + .jumper-rail { outline:3px solid #359782; outline-offset:3px; }
+    .button-rail { width:48px; height:56px; display:grid; place-items:center; background:#e1e7e4; border:2px solid #718079; border-radius:4px; }
+    .button-cap { width:30px; height:30px; background:#48534d; border:4px solid #c1cbc4; border-radius:50%; box-shadow:0 3px 0 #738078; }
+    .dip-switch input:checked + .button-rail .button-cap { background:#08745f; box-shadow:none; transform:translateY(3px); }
+    .dip-switch input:focus-visible + .button-rail { outline:3px solid #359782; outline-offset:3px; }
+    .dip-switch:has(input:disabled) { cursor:default; }
+    .dip-switch input:disabled + .dip-rail { background:repeating-linear-gradient(135deg,#e5ebe8,#e5ebe8 5px,#f7faf9 5px,#f7faf9 10px); }
+    .dip-switch input:disabled + .dip-rail .dip-thumb { display:none; }
+    .dip-number { font-size:12px; font-weight:650; }
+    .dip-state { width:32px; text-align:center; font:11px "Consolas",monospace; color:var(--muted); }
+    .dip-switch:has(input:checked) .dip-state { color:var(--green); font-weight:bold; }
+    .dip-signal { color:var(--muted); font:10px "Consolas",monospace; white-space:nowrap; }
+    .switch-summary { display:flex; justify-content:space-between; gap:10px; font-size:12px; margin:12px 0 0; flex-wrap:wrap; }
+    .switch-summary strong { color:var(--green); }
+    .configuration-status { display:flex; align-items:center; gap:6px; margin:10px 0 13px; color:var(--green); font-size:12px; }
+    .configuration-status.custom { color:#76570e; }
+    .logic-table { width:100%; border-collapse:collapse; font-size:12px; }
+    .logic-table th { text-align:left; font-weight:500; font-size:11px; color:var(--muted); padding:7px 6px; border-bottom:1px solid var(--line); }
+    .logic-table td { padding:8px 6px; border-bottom:1px solid #e7ece9; vertical-align:top; }
+    .logic-table td:nth-child(1) { width:32px; text-align:center; }
+    .logic-table td:nth-child(2) { width:94px; font-family:"Consolas",monospace; font-size:11px; }
+    .logic-table td:last-child { text-align:right; width:98px; white-space:nowrap; color:var(--green); }
+    .notice { background:var(--yellow); border-left:3px solid #caa538; padding:10px 12px; font-size:12px; margin-top:14px; }
+    .connection { display:grid; grid-template-columns:22px minmax(0,1fr) auto; align-items:center; gap:10px; padding:10px 0; border-bottom:1px solid #e7ece9; }
+    .connection:last-child { border-bottom:0; }
+    .connection-name { font-size:13px; font-weight:600; }
+    .connection-detail { font-size:11px; color:var(--muted); margin-top:2px; }
+    .unverified { border-left:3px solid #caa538; padding-left:10px; margin-top:6px; }
+    .unverified-tag { font-size:11px; color:#80600a; white-space:nowrap; }
+    .connection-references { display:flex; gap:7px; align-items:center; }
+    .steps { margin:0; padding:0; list-style:none; counter-reset:step; }
+    .steps li { counter-increment:step; position:relative; padding:0 0 14px 30px; font-size:12px; }
+    .steps li::before { content:counter(step); position:absolute; left:0; top:0; width:21px; height:21px; background:#e6ede9; text-align:center; line-height:21px; font-size:11px; border-radius:3px; }
+    .steps code { overflow-wrap:anywhere; background:#eaf0ed; padding:1px 4px; font-size:11px; }
+    .steps li:last-child { padding-bottom:0; }
+    .board-panel { position:sticky; top:20px; min-width:0; }
+    .board-top { display:flex; justify-content:space-between; gap:12px; align-items:center; margin-bottom:14px; flex-wrap:wrap; }
+    .side-control { width:150px; }
+    .side-control button { min-height:30px; padding:5px 10px; font-size:12px; }
+    .board-actions { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px; }
+    .board-meta { color:var(--muted); font-size:11px; }
+    .board-viewport { width:calc(100% - 2px); box-sizing:content-box; aspect-ratio:var(--board-aspect,1); overflow:auto; border:1px solid var(--line); background-color:#fff; background-image:linear-gradient(#eaf0ed 1px,transparent 1px),linear-gradient(90deg,#eaf0ed 1px,transparent 1px); background-size:24px 24px; position:relative; overscroll-behavior:contain; }
+    .board-surface { width:100%; aspect-ratio:var(--board-aspect,1); position:relative; flex-shrink:0; }
+    .board-image { width:100%; height:100%; display:block; user-select:none; }
+    .board-marker { position:absolute; z-index:1; width:30px; height:30px; margin:-15px 0 0 -15px; border:2px solid white; background:#08745f; color:#fff; border-radius:50%; box-shadow:0 0 0 1px #075f4d,0 2px 5px #0003; display:flex; align-items:center; justify-content:center; padding:0; }
+    .marker-leader { position:absolute; height:1px; background:var(--green); transform-origin:0 50%; pointer-events:none; }
+    .marker-leader::before { content:""; position:absolute; left:-2px; top:-2px; width:5px; height:5px; border-radius:50%; background:var(--green); }
+    .board-marker .icon { width:15px; height:15px; }
+    .board-marker:hover,.board-marker[aria-pressed="true"] { background:var(--red); box-shadow:0 0 0 2px #fff,0 0 0 4px #bd3938; }
+    .board-highlight { position:absolute; border:2px solid var(--red); background:#bd393817; pointer-events:none; }
+    .board-highlight span { position:absolute; top:-22px; left:0; color:var(--red); background:#fff; border:1px solid #eac6c4; padding:0 4px; font:11px/18px "Consolas",monospace; white-space:nowrap; }
+    .legend { display:flex; gap:8px 15px; flex-wrap:wrap; padding:13px 0 10px; }
+    .legend-item { display:inline-flex; align-items:center; gap:5px; font-size:11px; }
+    .legend-name { color:var(--muted); }
+    .board-side-note { font-size:11px; color:var(--muted); }
+    .source-note { margin-top:18px; padding-top:14px; border-top:1px solid var(--line); font-size:11px; color:var(--muted); }
+    footer { border-top:1px solid var(--line); padding:17px 28px; font-size:11px; color:var(--muted); text-align:center; background:#fff; }
+    .location-popup { position:fixed; width:360px; max-width:calc(100vw - 24px); overflow:auto; background:#fff; border:1px solid #bccbc4; border-top:3px solid var(--green); box-shadow:0 8px 28px #18342b2a; border-radius:5px; z-index:100; padding:12px; animation:reveal .1s ease-out; }
+    .popup-heading { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+    .popup-heading h3 { font-size:14px; line-height:1.4; }
+    .popup-reference { color:var(--green); margin-right:7px; }
+    .popup-description { font-size:11px; color:var(--muted); margin:4px 0 10px; white-space:pre-line; overflow-wrap:anywhere; }
+    .popup-images { display:grid; grid-template-columns:130px minmax(0,1fr); gap:10px; align-items:start; }
+    .popup-overview { width:130px; aspect-ratio:var(--board-aspect,1); position:relative; background:#fff; }
+    .popup-overview img { width:100%; height:100%; display:block; }
+    .popup-box { position:absolute; border:2px solid var(--red); background:#bd39382b; }
+    .popup-detail { width:100%; height:130px; display:block; object-fit:contain; background:#fff; }
+    .image-caption { font-size:10px; color:var(--muted); margin-top:4px; }
+    .popup-position { margin:10px 0 0; font-size:11px; display:flex; justify-content:space-between; gap:8px; color:var(--muted); }
+    .popup-position strong { color:var(--ink); font-weight:550; }
+    @keyframes reveal { from { opacity:0; transform:translateY(3px); } to { opacity:1; transform:translateY(0); } }
+    @media (max-width:900px) { main { grid-template-columns:minmax(0,1fr); max-width:760px; gap:28px; } .board-panel { position:static; grid-row:1; } .board-viewport { max-width:520px; margin:auto; } .header-inner { align-items:flex-start; } h1 { font-size:22px; } }
+    @media (max-width:520px) { .header-inner { padding:16px; } h1 { font-size:19px; overflow-wrap:anywhere; } .header-link { font-size:11px; } main { padding:20px 16px; gap:24px; } .switches { gap:5px; } .switches[data-count="8"] { grid-template-columns:repeat(4,minmax(0,1fr)); row-gap:14px; } .switch-bank { padding:13px 8px; } .logic-table { font-size:11px; } .logic-table td,.logic-table th { padding:7px 3px; } .logic-table td:nth-child(2) { width:60px; font-size:10px; } .logic-table td:last-child { width:87px; white-space:normal; overflow-wrap:anywhere; } .location-popup { padding:10px; } .popup-images { grid-template-columns:118px minmax(0,1fr); gap:8px; } .popup-overview { width:118px; } .popup-detail { height:118px; } footer { padding:14px 16px; } }
+    @media (max-width:520px) { .storage-options:has(> button:nth-child(5)) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media (max-width:520px) { .board-marker { width:24px; height:24px; margin:-12px 0 0 -12px; } .board-marker .icon { width:13px; height:13px; } }
+    @media (max-width:360px) { .board-marker { width:22px; height:22px; margin:-11px 0 0 -11px; } .reference { min-height:24px; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none !important; transition:none !important; } }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <div>
+        <div class="eyebrow">{{FAMILY_LABEL}}</div>
+        <h1>{{SHORT_NAME}} {{PAGE_HEADING}}</h1>
+        <p class="header-subtitle">{{SUBTITLE}}</p>
+      </div>
+    </div>
+  </header>
+  {{BOARD_NAVIGATION}}
+  <main>
+    <div class="settings-panel">
+      <section class="section">
+        <div class="section-heading"><h2>{{SCENARIO_HEADING}}</h2>{{SCENARIO_NOTE}}</div>
+        <div class="preset-fields">
+          <div><span class="field-label">{{STORAGE_LABEL}}</span><div class="segmented storage-options" role="group" aria-label="{{STORAGE_LABEL}}">
+            {{STORAGE_OPTIONS}}
+          </div></div>
+          <div><span class="field-label">操作模式</span><div class="segmented" role="group" aria-label="操作模式">
+            {{MODE_OPTIONS}}
+          </div></div>
+        </div>
+        <div class="preset-caption" id="preset-caption"></div>
+      </section>
+      <section class="section">
+        <div class="section-heading"><h2><button class="reference" data-ref="{{BOOT_SWITCH}}">{{BOOT_SWITCH}}</button> {{SWITCH_HEADING}}</h2><button class="icon-button" id="restore-preset" title="還原所選預設" aria-label="還原所選預設">{{ICON:rotate-ccw}}</button></div>
+        <div class="switch-bank">
+          <div class="switch-label"><span>{{SWITCH_ON_LABEL}}</span><span>{{SWITCH_OFF_LABEL}}</span></div>
+          <div class="switches" id="switches"></div>
+          <div class="switch-summary"><strong id="on-summary"></strong><span id="off-summary"></span></div>
+        </div>
+        <div class="configuration-status" id="configuration-status" role="status">{{ICON:check}}<span>符合所選預設</span></div>
+        <table class="logic-table">
+          <thead><tr><th>位</th><th>訊號</th><th>功能</th><th>目前設定</th></tr></thead>
+          <tbody id="logic-rows"></tbody>
+        </table>
+        <div class="notice">{{SWITCH_NOTICE}}</div>
+      </section>
+      <section class="section">
+        <div class="section-heading"><h2>接頭與接線</h2><span class="section-note">{{CONNECTION_SUBTITLE}}</span></div>
+        {{CONNECTIONS}}
+        <div class="notice">{{CONNECTION_NOTICE}}</div>
+      </section>
+      <section class="section">
+        <div class="section-heading"><h2>{{FLASHING_HEADING}}</h2><span class="section-note" id="flow-storage">SPI NAND</span></div>
+        <ol class="steps">
+          {{FLASHING_STEPS}}
+        </ol>
+        <p class="section-note">{{FLASHING_NOTE}}</p>
+      </section>
+    </div>
+    <aside class="board-panel" aria-label="板上元件位置">
+      <div class="board-top"><h2>板上位置</h2><div class="segmented side-control" role="group" aria-label="板面">
+        <button id="side-front" data-side="F" aria-pressed="true">正面</button><button id="side-back" data-side="B" aria-pressed="false">背面</button>
+      </div></div>
+      <div class="board-actions"><span class="board-meta" id="board-meta">{{FRONT_LABEL}}</span><div class="toolbar">
+        <button class="icon-button" id="zoom-out" title="縮小板圖" aria-label="縮小板圖" disabled>{{ICON:zoom-out}}</button>
+        <button class="icon-button" id="zoom-in" title="放大板圖" aria-label="放大板圖">{{ICON:zoom-in}}</button>
+        <button class="icon-button" id="zoom-reset" title="顯示完整板圖" aria-label="顯示完整板圖">{{ICON:maximize}}</button>
+      </div></div>
+      <div class="board-viewport" id="board-viewport"><div class="board-surface" id="board-surface">
+        <img class="board-image" id="board-image" src="{{FRONT_IMAGE}}" width="{{IMAGE_WIDTH}}" height="{{IMAGE_HEIGHT}}" alt="{{PRODUCT}} 正面配置圖" draggable="false">
+        <div id="board-markers"></div><div class="board-highlight" id="board-highlight" hidden><span id="board-highlight-label"></span></div>
+      </div></div>
+      <div class="legend" id="board-legend"></div>
+      <div class="board-side-note" id="board-side-note">{{FRONT_NOTE}}</div>
+    </aside>
+  </main>
+  <footer>{{PRODUCT}} {{REVISION}}{{FOOTER_NOTICE}}</footer>
+  <div class="location-popup" id="location-popup" role="dialog" aria-modal="false" aria-labelledby="popup-title" hidden>
+    <div class="popup-heading"><h3 id="popup-title"><span class="popup-reference mono" id="popup-reference"></span><span id="popup-name"></span></h3><div class="toolbar">
+      <button class="icon-button" id="popup-pin" title="保留位置圖" aria-label="保留位置圖" aria-pressed="false">{{ICON:pin}}</button>
+      <button class="icon-button" id="popup-close" title="關閉位置圖" aria-label="關閉位置圖">{{ICON:x}}</button>
+    </div></div>
+    <p class="popup-description" id="popup-description"></p>
+    <div class="popup-images"><div><div class="popup-overview"><img id="popup-overview-image" alt="元件所在板面"><div class="popup-box" id="popup-box"></div></div><div class="image-caption">整板位置</div></div><div><canvas class="popup-detail" id="popup-detail" width="380" height="260" aria-label="元件局部放大圖"></canvas><div class="image-caption">局部放大</div></div></div>
+    <p class="popup-position"><strong id="popup-side"></strong><span id="popup-coordinates" class="mono"></span></p>
+  </div>
+  <script type="application/json" id="guide-data">{{GUIDE_DATA}}</script>
+  <script type="application/json" id="icon-license">{{ICON_LICENSE}}</script>
+  <script>{{GUIDE_MODEL}}</script>
+  <script>
+    (function () {
+      "use strict";
+      const data = JSON.parse(document.getElementById("guide-data").textContent);
+      HardwareGuide.validatePlacements(data.placements);
+      const profile = data.profile;
+      const names = profile.names;
+      const signals = profile.signals;
+      const modes = data.modes;
+      document.documentElement.style.setProperty("--board-aspect",String(data.imageWidth/data.imageHeight));
+      document.documentElement.style.setProperty("--switch-count",String(signals.length));
+      document.getElementById("switches").dataset.count = String(signals.length);
+      const state = { storage:profile.storage[0].id, mode:modes[0].id, bits:HardwareGuide.getPreset(profile.storage[0].id,modes[0].id), side:"F", zoom:1, selected:null, pinned:false };
+      const popup = document.getElementById("location-popup");
+      const viewport = document.getElementById("board-viewport");
+      const surface = document.getElementById("board-surface");
+      const image = document.getElementById("board-image");
+      const images = {};
+      let closeTimer = null;
+      let currentAnchor = null;
+      const byId = id => document.getElementById(id);
+      const clamp = (value,min,max) => Math.min(max,Math.max(min,value));
+      for (const side of ["F","B"]) { images[side] = new Image(); images[side].src = data.images[side]; }
+
+      function boxStyle(element,placement) {
+        element.style.left = (placement.x - placement.width/2)*100 + "%";
+        element.style.top = (placement.y - placement.height/2)*100 + "%";
+        element.style.width = placement.width*100 + "%";
+        element.style.height = placement.height*100 + "%";
+      }
+
+      function drawDetail(reference) {
+        const placement = data.placements[reference];
+        const source = images[placement.side];
+        if (!source.complete || !source.naturalWidth) { source.addEventListener("load",() => drawDetail(reference),{once:true}); return; }
+        const canvas = byId("popup-detail");
+        const context = canvas.getContext("2d");
+        const cropHeight = Math.min(.68,Math.max(.23,placement.height*1.6,placement.width*1.15));
+        const cropWidth = Math.min(1,cropHeight*canvas.width/canvas.height/(source.naturalWidth/source.naturalHeight));
+        const left = clamp(placement.x-cropWidth/2,0,1-cropWidth);
+        const top = clamp(placement.y-cropHeight/2,0,1-cropHeight);
+        context.fillStyle = "#fff"; context.fillRect(0,0,canvas.width,canvas.height);
+        context.drawImage(source,left*source.naturalWidth,top*source.naturalHeight,cropWidth*source.naturalWidth,cropHeight*source.naturalHeight,0,0,canvas.width,canvas.height);
+        context.strokeStyle = "#bd3938"; context.lineWidth = 3;
+        context.strokeRect((placement.x-placement.width/2-left)/cropWidth*canvas.width,(placement.y-placement.height/2-top)/cropHeight*canvas.height,placement.width/cropWidth*canvas.width,placement.height/cropHeight*canvas.height);
+      }
+
+      function placePopup(anchor) {
+        const viewportWidth = document.documentElement.clientWidth;
+        const viewportHeight = document.documentElement.clientHeight;
+        popup.style.maxWidth = Math.max(0,viewportWidth-24) + "px";
+        popup.style.maxHeight = Math.max(0,viewportHeight-24) + "px";
+        const rect = anchor.getBoundingClientRect();
+        const width = popup.offsetWidth;
+        let height = popup.offsetHeight;
+        let left = rect.right + 14;
+        if (left + width > viewportWidth-12) left = rect.left-width-14;
+        left = clamp(left,12,Math.max(12,viewportWidth-width-12));
+        let top = rect.top + 4;
+        if (top + height > viewportHeight-12) top = viewportHeight-height-12;
+        if (left < rect.right && left+width > rect.left && top < rect.bottom && top+height > rect.top) {
+          const above = Math.max(0,rect.top-24);
+          const below = Math.max(0,viewportHeight-rect.bottom-24);
+          const useBelow = below >= above;
+          popup.style.maxHeight = (useBelow ? below : above) + "px";
+          height = popup.offsetHeight;
+          top = useBelow ? rect.bottom+12 : rect.top-height-12;
+        }
+        popup.style.left = left + "px";
+        popup.style.top = Math.max(12,top) + "px";
+      }
+
+      function renderHighlight() {
+        const highlight = byId("board-highlight");
+        const placement = data.placements[state.selected];
+        highlight.hidden = !placement || placement.side !== state.side;
+        if (!highlight.hidden) { boxStyle(highlight,placement); byId("board-highlight-label").textContent = state.selected; }
+        document.querySelectorAll(".board-marker").forEach(marker => marker.setAttribute("aria-pressed",String(marker.dataset.ref===state.selected)));
+      }
+
+      function showPopup(reference,anchor,pinned=false) {
+        if (state.pinned && !pinned && state.selected !== reference) return;
+        clearTimeout(closeTimer);
+        const placement = data.placements[reference];
+        if (!placement) return;
+        state.selected = reference; state.pinned = pinned || state.pinned; currentAnchor = anchor;
+        popup.hidden = false; popup.dataset.reference = reference;
+        byId("popup-reference").textContent = reference;
+        byId("popup-name").textContent = names[reference];
+        byId("popup-description").textContent = HardwareGuide.components[reference].type + " · " + (placement.side==="F"?"正面元件":"背面元件");
+        const description = HardwareGuide.components[reference].description;
+        if (description) byId("popup-description").append("\n" + description);
+        byId("popup-side").textContent = placement.side==="F"?"正面 F":"背面 B";
+        byId("popup-coordinates").textContent = placement.boardCenter.map(value => value.toFixed(2)).join(", ") + " mm";
+        byId("popup-overview-image").src = data.images[placement.side];
+        byId("popup-overview-image").alt = reference + " 所在的" + (placement.side==="F"?"正面":"背面") + "配置圖";
+        boxStyle(byId("popup-box"),placement);
+        byId("popup-pin").setAttribute("aria-pressed",String(state.pinned));
+        renderHighlight(); drawDetail(reference); placePopup(anchor);
+      }
+
+      function closePopup(force=false) {
+        if (state.pinned && !force) return;
+        clearTimeout(closeTimer); popup.hidden = true; state.selected = null; state.pinned = false; currentAnchor = null; renderHighlight();
+      }
+
+      function scheduleClose() { clearTimeout(closeTimer); if (!state.pinned) closeTimer = setTimeout(() => closePopup(),160); }
+
+      function wireReference(target) {
+        target.addEventListener("pointerenter",event => { if (event.pointerType!=="touch") showPopup(target.dataset.ref,target); });
+        target.addEventListener("pointerleave",scheduleClose);
+        target.addEventListener("focus",() => showPopup(target.dataset.ref,target));
+        target.addEventListener("blur",event => { if (!popup.contains(event.relatedTarget)) scheduleClose(); });
+        target.addEventListener("click",() => {
+          const reference = target.dataset.ref;
+          if (state.pinned && state.selected===reference) { closePopup(true); return; }
+          state.pinned = false;
+          setSide(data.placements[reference].side);
+          const anchor = target.classList.contains("board-marker") ? document.querySelector('.board-marker[data-ref="'+reference+'"]') : target;
+          showPopup(reference,anchor || target,true);
+        });
+      }
+
+      function renderMarkers() {
+        const host = byId("board-markers"); host.replaceChildren();
+        for (const [reference,placement] of Object.entries(data.placements)) {
+          if (placement.side !== state.side) continue;
+          if (profile.markerRefs && !profile.markerRefs.includes(reference)) continue;
+          const marker = document.createElement("button");
+          marker.type = "button"; marker.className = "board-marker"; marker.dataset.ref = reference;
+          marker.title = reference + " · " + names[reference]; marker.setAttribute("aria-label",marker.title); marker.setAttribute("aria-pressed","false");
+          const offset = profile.markerOffsets && profile.markerOffsets[reference] || {x:0,y:0};
+          marker.style.left = 'calc('+placement.x*100+'% + '+offset.x+'px)';
+          marker.style.top = 'calc('+placement.y*100+'% + '+offset.y+'px)';
+          if (offset.x || offset.y) {
+            const leader = document.createElement("span"); leader.className = "marker-leader";
+            leader.style.left = placement.x*100+"%"; leader.style.top = placement.y*100+"%";
+            leader.style.width = Math.hypot(offset.x,offset.y)+"px";
+            leader.style.transform = 'rotate('+Math.atan2(offset.y,offset.x)*180/Math.PI+'deg)';
+            host.append(leader);
+          }
+          marker.innerHTML = data.icons[profile.icons[reference]];
+          wireReference(marker); host.append(marker);
+        }
+        renderHighlight();
+      }
+
+      function setSide(side) {
+        state.side = side; image.src = data.images[side]; image.alt = profile.product + " " + (side==="F"?"正面":"背面") + "配置圖";
+        document.querySelectorAll("[data-side]").forEach(button => button.setAttribute("aria-pressed",String(button.dataset.side===side)));
+        byId("board-meta").textContent = side==="F"?profile.frontLabel:profile.backLabel;
+        byId("board-side-note").textContent = side==="F"?profile.frontNote:profile.backNote;
+        renderMarkers();
+      }
+
+      const isJumper = profile.controlType === "jumper";
+      const isButton = profile.controlType === "button";
+      const namedControl = isJumper || isButton;
+      const onState = isJumper ? "短接" : isButton ? "按住" : "ON";
+      const offState = isJumper ? "開路" : isButton ? "放開" : "OFF";
+      function renderSettings() {
+        const summary = HardwareGuide.describe(state.bits);
+        const matches = HardwareGuide.matchesPreset(state.bits,state.storage,state.mode);
+        document.querySelectorAll("[data-storage]").forEach(button => button.setAttribute("aria-pressed",String(button.dataset.storage===state.storage)));
+        document.querySelectorAll("[data-mode]").forEach(button => button.setAttribute("aria-pressed",String(button.dataset.mode===state.mode)));
+        state.bits.forEach((bit,index) => {
+          byId("dip-"+(index+1)).checked = bit === true;
+          byId("dip-"+(index+1)).disabled = bit === null;
+          byId("dip-state-"+(index+1)).textContent = bit === null ? "保留" : bit ? onState : offState;
+        });
+        byId("on-summary").textContent = onState+" · " + (summary.onSwitches.length ? namedControl ? profile.bootSwitch : summary.onSwitches.join(", ") : "無");
+        byId("off-summary").textContent = offState+" · " + (summary.offSwitches.length ? namedControl ? profile.bootSwitch : summary.offSwitches.join(", ") : "無") + (summary.unspecifiedSwitches && summary.unspecifiedSwitches.length ? " / 保留 · "+summary.unspecifiedSwitches.join(", ") : "");
+        byId("configuration-status").classList.toggle("custom",!matches);
+        byId("configuration-status").querySelector("span").textContent = matches?"符合所選預設":profile.customNotice || "自訂設定：請重新核對開機來源與 USB 角色";
+        const rows = HardwareGuide.getLogicRows(state.bits);
+        byId("logic-rows").replaceChildren();
+        rows.forEach((row,index) => { const element=document.createElement("tr"); for(const value of [index+1,row.signal,row.label,row.value]) { const cell=document.createElement("td"); cell.textContent=value; element.append(cell); } byId("logic-rows").append(element); });
+        const storage = profile.storage.find(item => item.id===state.storage);
+        byId("flow-storage").textContent = storage.label;
+        if (byId("program-script")) byId("program-script").textContent = storage.script;
+        const storageRef = storage.ref;
+        byId("preset-caption").replaceChildren();
+        byId("preset-caption").append(storage.caption+" ");
+        const referenceButton = document.createElement("button"); referenceButton.className = "reference"; referenceButton.dataset.ref = storageRef; referenceButton.textContent = storageRef; wireReference(referenceButton); byId("preset-caption").append(referenceButton);
+        byId("preset-caption").append(" · "+modes.find(mode => mode.id===state.mode).caption);
+      }
+
+      function setPreset() { state.bits = HardwareGuide.getPreset(state.storage,state.mode); renderSettings(); }
+      for (let index=0;index<signals.length;index++) {
+        const label = document.createElement("label"); label.className = "dip-switch";
+        const controlLabel = profile.bootSwitch+(isJumper ? " 跳線" : isButton ? " 按鍵（Reset 時）" : " 開關 "+(index+1));
+        label.title = controlLabel+" · "+signals[index];
+        const rail = isJumper ? '<span class="jumper-rail"><span class="jumper-pin"></span><span class="jumper-pin"></span><span class="jumper-cap"></span></span>' : isButton ? '<span class="button-rail"><span class="button-cap"></span></span>' : '<span class="dip-rail"><span class="dip-thumb"></span></span>';
+        label.innerHTML = '<input type="checkbox" id="dip-'+(index+1)+'" aria-label="'+controlLabel+'">'+rail+'<span class="dip-number">'+(namedControl ? profile.bootSwitch : index+1)+'</span><span class="dip-state" id="dip-state-'+(index+1)+'"></span><span class="dip-signal">'+signals[index]+'</span>';
+        label.querySelector("input").addEventListener("change",event => { state.bits[index] = event.target.checked; renderSettings(); });
+        if (state.bits[index] === null) label.querySelector("input").setAttribute("aria-label",profile.bootSwitch+" 開關 "+(index+1)+"：未指定，保留原設定");
+        byId("switches").append(label);
+      }
+      document.querySelectorAll("[data-ref]").forEach(wireReference);
+      document.querySelectorAll("[data-storage]").forEach(button => button.addEventListener("click",() => { state.storage = button.dataset.storage; setPreset(); }));
+      document.querySelectorAll("[data-mode]").forEach(button => button.addEventListener("click",() => { state.mode = button.dataset.mode; setPreset(); }));
+      document.querySelectorAll("[data-side]").forEach(button => button.addEventListener("click",() => { closePopup(true); setSide(button.dataset.side); }));
+      byId("restore-preset").addEventListener("click",setPreset);
+      const legend = byId("board-legend");
+      for (const reference of Object.keys(names)) { const item = document.createElement("span"); item.className = "legend-item"; const button = document.createElement("button"); button.className = "reference"; button.dataset.ref = reference; button.textContent = reference; wireReference(button); const name = document.createElement("span"); name.className = "legend-name"; name.textContent = names[reference]; item.append(button,name); legend.append(item); }
+      function zoomTo(value) { state.zoom = clamp(value,1,3); surface.style.width = state.zoom*100+"%"; byId("zoom-out").disabled = state.zoom===1; byId("zoom-in").disabled = state.zoom===3; if (state.zoom===1) { viewport.scrollLeft = 0; viewport.scrollTop = 0; } closePopup(true); }
+      byId("zoom-in").addEventListener("click",() => zoomTo(state.zoom+.25));
+      byId("zoom-out").addEventListener("click",() => zoomTo(state.zoom-.25));
+      byId("zoom-reset").addEventListener("click",() => zoomTo(1));
+      popup.addEventListener("pointerenter",() => clearTimeout(closeTimer)); popup.addEventListener("pointerleave",scheduleClose);
+      byId("popup-close").addEventListener("click",() => closePopup(true));
+      byId("popup-pin").addEventListener("click",() => { state.pinned = !state.pinned; byId("popup-pin").setAttribute("aria-pressed",String(state.pinned)); });
+      document.addEventListener("keydown",event => { if (event.key==="Escape") closePopup(true); });
+      document.addEventListener("pointerdown",event => { if (!popup.contains(event.target) && !event.target.closest("[data-ref]")) closePopup(true); });
+      window.addEventListener("resize",() => { if (!popup.hidden && currentAnchor && currentAnchor.isConnected) placePopup(currentAnchor); });
+      window.addEventListener("scroll",() => { if (!popup.hidden && currentAnchor && currentAnchor.isConnected) placePopup(currentAnchor); },{passive:true});
+      viewport.addEventListener("scroll",() => { if (!popup.hidden && currentAnchor && currentAnchor.isConnected) placePopup(currentAnchor); },{passive:true});
+      setPreset(); setSide("F");
+    })();
+  </script>
+</body>
+</html>

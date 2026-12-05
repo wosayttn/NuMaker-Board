@@ -1,0 +1,98 @@
+{
+  "archiveCrcVerified": true,
+  "records": [
+    {
+      "source": "schematics/NK-980IOTG1/hardware/en-us--NK-980IOTG1.zip!/NK-980IOTG1/NuMaker-IIoT-NUC980G1/NuMaker-IIoT-NUC980(G1_G2)_V11.asc",
+      "path": "source/NuMaker-IIoT-NUC980(G1_G2)_V11.asc",
+      "bytes": 1569330,
+      "sha256": "a63f5fd9794ee63968e76fe0555ee42e1d5b0b835f76d02e6020d331f0a5d439"
+    },
+    {
+      "source": "schematics/NK-980IOTG1/hardware/en-us--NK-980IOTG1.zip!/NK-980IOTG1/NuMaker-IIoT-NUC980G1/NuMaker-IIoT-NUC980(G1_G2)_V11 BOM.xlsx",
+      "path": "source/NuMaker-IIoT-NUC980(G1_G2)_V11 BOM.xlsx",
+      "bytes": 16003,
+      "sha256": "946b3163b035fd7f4f344ddb0bf7cbf222e2721520bcbd6b06c7168f8bcce1b3"
+    },
+    {
+      "source": "schematics/NK-980IOTG1/hardware/en-us--NK-980IOTG1.zip!/NK-980IOTG1/NuMaker-IIoT-NUC980G1/NuMaker-IIoT-NUC980(G1_G2)_V11-Assembly.xlsx",
+      "path": "source/NuMaker-IIoT-NUC980(G1_G2)_V11-Assembly.xlsx",
+      "bytes": 27090,
+      "sha256": "83e385cc4cbdbc5d9e4f83a1721c87ac059d0bdda00ac693f4ae3713bd02328f"
+    },
+    {
+      "source": "schematics/NK-980IOTG1/hardware/en-us--NK-980IOTG1.zip!/NK-980IOTG1/NuMaker-IIoT-NUC980G1/NuMaker-IIoT-NUC980(G1_G2)_V11.pdf",
+      "path": "source/NuMaker-IIoT-NUC980(G1_G2)_V11.pdf",
+      "bytes": 662679,
+      "sha256": "6d6f51a5542c7d431a5fb9807b2e4511a4b4c39bb3e5f5cc9639e3b5821e37b1"
+    },
+    {
+      "source": "schematics/NK-980IOTG1/hardware/en-us--NK-980IOTG1.zip!/NK-980IOTG1/NuMaker-IIoT-NUC980G1/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr.zip",
+      "path": "source/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr.zip",
+      "bytes": 1396289,
+      "sha256": "a312b6eda54511438a5ae709d4b0e606450c852676dc4b34077fff56b6936562"
+    },
+    {
+      "source": "schematics/NK-980IOTG1/hardware/en-us--NK-980IOTG1.zip",
+      "path": "source/en-us--NK-980IOTG1.zip",
+      "bytes": 3073943,
+      "sha256": "3237fb0a689bfef0c1bd4d78c5a4bf4e523c91593b4e75549af5dd9a48df4033"
+    },
+    {
+      "source": "schematics/NK-980IOTG1/manual/en-us--UM_NuMaker_IIoT_NUC980G1_EN_Rev1.01.pdf",
+      "path": "en-us--UM_NuMaker_IIoT_NUC980G1_EN_Rev1.01.pdf",
+      "bytes": 3081626,
+      "sha256": "6db897ae0f91977916e777251d0b9c48880aeee40827366bcbb115e4e7a2e8f4"
+    },
+    {
+      "source": "source/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr.zip!/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr/sm001021.pho",
+      "path": "source/Gerber/sm001021.pho",
+      "bytes": 128374,
+      "sha256": "2dab14fe48fab31dee30386eaf49484655c401f5a0d247fe71160f38e7feb4a0"
+    },
+    {
+      "source": "source/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr.zip!/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr/sm002028.pho",
+      "path": "source/Gerber/sm002028.pho",
+      "bytes": 138921,
+      "sha256": "6ae0dc75115e821d83c48512339c945097dd90658f3281f883058259b812db2d"
+    },
+    {
+      "source": "source/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr.zip!/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr/sst001026.pho",
+      "path": "source/Gerber/sst001026.pho",
+      "bytes": 2419132,
+      "sha256": "62c2e3e9208f016177b6f888de2f82592dd4fc3e19ea3734145e98bbf4b62203"
+    },
+    {
+      "source": "source/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr.zip!/NuMaker-IIoT-NUC980(G1_G2)_V11-gbr/ssb002029.pho",
+      "path": "source/Gerber/ssb002029.pho",
+      "bytes": 1925439,
+      "sha256": "f27e3c7fdfa8c5f45dc58b12392360312d6330477cbb13746875b1bc4176fd43"
+    }
+  ],
+  "gerberZipCrcVerified": true,
+  "reusedAssets": {
+    "geometryAndComponentsEqual": true,
+    "gerberLayersEqual": true,
+    "records": [
+      {
+        "source": "numaker-iot-nuc980g2/power-on-assets/board-front.png",
+        "path": "power-on-assets/board-front.png",
+        "sha256": "2922f9aa723397157704105b681675b0fcac91325154358e0a878ea3142302ce"
+      },
+      {
+        "source": "numaker-iot-nuc980g2/power-on-assets/board-back.png",
+        "path": "power-on-assets/board-back.png",
+        "sha256": "2defe7d13e89a0262090a5ee9a94ba2c23080b4068f23458e3ca918104723bc4"
+      },
+      {
+        "source": "numaker-iot-nuc980g2/power-on-assets/projection.json",
+        "path": "power-on-assets/projection.json",
+        "sha256": "3ca194d14b79ec138e167b136cd0e22bc7ba4e23c5017b96516ee2e5849e100a"
+      },
+      {
+        "source": "numaker-iot-nuc980g2/power-on-assets/gerber-render-report.json",
+        "path": "power-on-assets/gerber-render-report.json",
+        "sha256": "7a4189aa9d4d8c1c86ea16be7ea0df70578a8114b3eb2c098b861a086cf3dfcf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "archiveCrcVerified": true,
+  "records": [
+    {
+      "source": "schematics/NK-N9H30/hardware/NuMaker-emWin-N9H30_V2.1.zip!/NuMaker-emWin-N9H30_V2.1/PCB/NK-N9H30 V2_1_V90.asc",
+      "path": "source/NK-N9H30 V2_1_V90.asc",
+      "sha256": "832256fca2773372d48c075245d0166aa9e631139a8689b6066ed5cb9017adb3",
+      "bytes": 2697006
+    },
+    {
+      "source": "schematics/NK-N9H30/hardware/NuMaker-emWin-N9H30_V2.1.zip!/NuMaker-emWin-N9H30_V2.1/BOM/NK-N9H30 V2.1 BOM.xls",
+      "path": "source/NK-N9H30 V2.1 BOM.xls",
+      "sha256": "fe58bdadbb77b14509b789f3b44df4f2c94f3fe7abf58a08690024973552a520",
+      "bytes": 45568
+    },
+    {
+      "source": "schematics/NK-N9H30/hardware/NuMaker-emWin-N9H30_V2.1.zip!/NuMaker-emWin-N9H30_V2.1/Gerber/NK-N9H30 V2_1_gbr.rar",
+      "path": "source/NK-N9H30 V2_1_gbr.rar",
+      "sha256": "1c1ffe7b5fd8a5422741ba6aba13486679854f850e5e0a2b64d2493b3bba88f3",
+      "bytes": 1116880
+    },
+    {
+      "source": "schematics/NK-N9H30/hardware/NuMaker-emWin-N9H30_V2.1.zip!/NuMaker-emWin-N9H30_V2.1/Schematic/nk-n9h30 v2.1.pdf",
+      "path": "source/nk-n9h30 v2.1.pdf",
+      "sha256": "dbd09b3c63c2a993ae4088e3c1db02fd1e1e089db216438d6e3b1cd13157c4d2",
+      "bytes": 215059
+    },
+    {
+      "source": "schematics/NK-N9H30/hardware/NuMaker-emWin-N9H30_V2.1.zip",
+      "path": "source/NuMaker-emWin-N9H30_V2.1.zip",
+      "sha256": "3fcef562025941ca64e9eb5290c5920f0a9d8ff6bc79aaace1dfe9aa6bb20c30",
+      "bytes": 6233350
+    },
+    {
+      "source": "schematics/NK-N9H30/manual/UM_NuMaker-emWin-N9H30_User_Manual_EN_Rev2.12.pdf",
+      "path": "UM_NuMaker-emWin-N9H30_User_Manual_EN_Rev2.12.pdf",
+      "sha256": "dbcbf5f2061db2f8818d583c3e94ad307fef2ab7923e0ab3bfab05fa472894c9",
+      "bytes": 3265629
+    },
+    {
+      "source": "source/NK-N9H30 V2_1_gbr.rar!/sm001021.pho",
+      "path": "source/Gerber/sm001021.pho",
+      "sha256": "e1b50bfe541d8679e73a2ba1424a86f1843373d99ad1cde4fec1159ce89a739e",
+      "bytes": 132061
+    },
+    {
+      "source": "source/NK-N9H30 V2_1_gbr.rar!/sm004028.pho",
+      "path": "source/Gerber/sm004028.pho",
+      "sha256": "c404982a2e79d855159ba93ef0b4466e37a39fc67b9523160a31c0096a891fb6",
+      "bytes": 132063
+    },
+    {
+      "source": "source/NK-N9H30 V2_1_gbr.rar!/sst001026.pho",
+      "path": "source/Gerber/sst001026.pho",
+      "sha256": "6c5c08f91314a4893280e05a559faa8a4249582cfca0329e88c657cee934ad4f",
+      "bytes": 522127
+    },
+    {
+      "source": "source/NK-N9H30 V2_1_gbr.rar!/ssb004029.pho",
+      "path": "source/Gerber/ssb004029.pho",
+      "sha256": "551446c27e7720463def1f8d3a9dcb83fbd482c1c5f1333bc62f4606f67ab51a",
+      "bytes": 609394
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "originals_preserved": true,
+  "zip_crc_verified": true,
+  "archive_name_mismatch": "M476HJ outer name; M467HJ design members",
+  "files": [
+    {"from":"schematics/en-us--HW_NuMaker-M476HJ_V1.0.zip","to":"source/en-us--HW_NuMaker-M476HJ_V1.0.zip","sha256":"21e770a7e7114048ef7c347db670dfcc9be786ad1d06f2a5d09955650e99c6e1"},
+    {"from":"source/en-us--HW_NuMaker-M476HJ_V1.0.zip!HW_NuMaker-M476HJ_V1.0/NUMAKER-M467HJ_V1.0_LAYOUT-VX24.asc","to":"source/NUMAKER-M467HJ_V1.0_LAYOUT-VX24.asc","sha256":"0fd705446dd7f253a5ad13e29e2662f48152f05da14def75194fabe05a532200"},
+    {"from":"source/en-us--HW_NuMaker-M476HJ_V1.0.zip!HW_NuMaker-M476HJ_V1.0/NUMAKER-M467HJ_V1.0_BOM.xlsx","to":"source/NUMAKER-M467HJ_V1.0_BOM.xlsx","sha256":"27ca2b5a783b6e83f55bf955b753d121acb20e0de5476c2184797799829ee655"},
+    {"from":"source/en-us--HW_NuMaker-M476HJ_V1.0.zip!HW_NuMaker-M476HJ_V1.0/NUMAKER-M467HJ_V1.0_LAYOUT-GBR.zip","to":"source/NUMAKER-M467HJ_V1.0_LAYOUT-GBR.zip","sha256":"b831497cbf3cb1928073b7af911876138b622dd2fb8d7aac6e4ace199ea007f5"},
+    {"from":"source/en-us--HW_NuMaker-M476HJ_V1.0.zip!HW_NuMaker-M476HJ_V1.0/NUMAKER-M467HJ V1.0_SCHEMATIC.pdf","to":"source/NUMAKER-M467HJ V1.0_SCHEMATIC.pdf","sha256":"0cf151dab87885ac5b40b26a7ff8ddd3f76e68c40c66309cd2f060b5fb2dbaa4"},
+    {"from":"source/NUMAKER-M467HJ_V1.0_LAYOUT-GBR.zip!sm001021.pho","to":"source/Gerber/sm001021.pho","sha256":"7a5517ecf73ac5ec1efb953e4acdf85561ada52238b5c5da23b6ce5fe1f1505b"},
+    {"from":"source/NUMAKER-M467HJ_V1.0_LAYOUT-GBR.zip!sm004028.pho","to":"source/Gerber/sm004028.pho","sha256":"ae6bd5a874875ac15073bfc50bd1b07e187024e1bd94e92f982dce594768c140"},
+    {"from":"source/NUMAKER-M467HJ_V1.0_LAYOUT-GBR.zip!sst001026.pho","to":"source/Gerber/sst001026.pho","sha256":"6422b84d276d2d5221366f23b540b069e6383d636f43496a25ed04603c383196"},
+    {"from":"source/NUMAKER-M467HJ_V1.0_LAYOUT-GBR.zip!ssb004029.pho","to":"source/Gerber/ssb004029.pho","sha256":"e00718d5d9e2e40cabb641814b97e398ff73661aa57e3b60e3a2a500c646801a"}
+  ]
+}

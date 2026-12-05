@@ -1,0 +1,53 @@
+{
+  "board": "ma35d05ki1",
+  "files": [
+    {
+      "board": "ma35d05ki1",
+      "from": "en-us--NUMAKER_IOT_MA35D05KI1_V10_0907\\NUMAKER_IOT_MA35D05KI1_V10.asc",
+      "to": "source/NUMAKER_IOT_MA35D05KI1_V10.asc",
+      "sha256": "51053c47141183357ade2cca25bca520d07d90ca10434d999916364ba67e9d79"
+    },
+    {
+      "board": "ma35d05ki1",
+      "from": "en-us--NUMAKER_IOT_MA35D05KI1_V10_0907\\BM_NUMAKER_IOT_MA35D05KI1_V10.xls",
+      "to": "source/BM_NUMAKER_IOT_MA35D05KI1_V10.xls",
+      "sha256": "af2054a1e15ff7dba251bddfd804595319be3b3392cb90ccea5f0b29acbe929d"
+    },
+    {
+      "board": "ma35d05ki1",
+      "from": "en-us--NUMAKER_IOT_MA35D05KI1_V10_0907\\bom\\NUMAKER_IOT_MA35D05KI1_V10.ibom.json",
+      "to": "build-data/NUMAKER_IOT_MA35D05KI1_V10.ibom.json",
+      "sha256": "2788014afe1a5cdc584ea58edb1bd1ef7e4c52b91d4779057817d6793132908a"
+    },
+    {
+      "board": "ma35d05ki1",
+      "from": "en-us--NUMAKER_IOT_MA35D05KI1_V10_0907\\bom\\conversion-report.json",
+      "to": "build-data/conversion-report.json",
+      "sha256": "dc8910c95358771b1807a45ae3a7a3d7e001e88f303e7e8ec58a13760193c0b5"
+    },
+    {
+      "board": "ma35d05ki1",
+      "from": "en-us--NUMAKER_IOT_MA35D05KI1_V10_0907\\power-on-assets\\board-back.png",
+      "to": "power-on-assets/board-back.png",
+      "sha256": "b4a81207428d1b3ab0053fc83e8ae399ad3e959ccbb1cd251b84b1735b975852"
+    },
+    {
+      "board": "ma35d05ki1",
+      "from": "en-us--NUMAKER_IOT_MA35D05KI1_V10_0907\\power-on-assets\\board-front.png",
+      "to": "power-on-assets/board-front.png",
+      "sha256": "66ae2d0de2055774afb2bff8b92e1496ce12b30ccbb206f3af593638595e5946"
+    },
+    {
+      "board": "ma35d05ki1",
+      "from": "en-us--NUMAKER_IOT_MA35D05KI1_V10_0907\\power-on-assets\\lucide-icons.json",
+      "to": "power-on-assets/lucide-icons.json",
+      "sha256": "de0e1ef0d9962a6a58fff5c3553efac84c8619539af7dc2f43278c879f95ed92"
+    },
+    {
+      "board": "ma35d05ki1",
+      "from": "en-us--NUMAKER_IOT_MA35D05KI1_V10_0907\\power-on-assets\\projection.json",
+      "to": "power-on-assets/projection.json",
+      "sha256": "76502859b828475a1201a2d9909ab1a3eac7e7bf3e5f21d71a5513dd617166ea"
+    }
+  ]
+}

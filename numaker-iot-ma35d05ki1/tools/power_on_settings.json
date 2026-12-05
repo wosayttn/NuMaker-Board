@@ -1,0 +1,352 @@
+{
+  "board": "numaker-iot-ma35d05ki1",
+  "bootSwitch": "SW2",
+  "switchCount": 6,
+  "presets": {
+    "spinand": {
+      "download": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "boot": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "sd1": {
+      "download": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "boot": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    "usb": {
+      "boot": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "download": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "usbh0": {
+      "boot": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "download": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "components": {
+    "LED1": {
+      "name": "板上指示燈 LED1",
+      "function": "manual",
+      "type": "LED0402",
+      "manualPages": [
+        9
+      ],
+      "description": "手冊 p.9：板上指示燈 LED1。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS。"
+    },
+    "U1": {
+      "name": "MA35D0 主處理器",
+      "function": "manual",
+      "type": "LQFP-128-14X14-EPD",
+      "manualPages": [
+        9
+      ],
+      "description": "手冊 p.9：MA35D0 主處理器。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：HSUSB0_ID / PF15 / PL12 / PL13 / PL14 / PL15 / VDD_OTP / VDD3V。"
+    },
+    "U5": {
+      "name": "RGMII PHY",
+      "function": "manual",
+      "type": "QFN40/5X5/0.4/L0.8",
+      "manualPages": [
+        10,
+        14,
+        15
+      ],
+      "description": "手冊 p.10、14、15：RGMII PHY。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 背面；網路：E_MDIP0 / E_MDIN0 / E_AVDD10 / E_MDIP1 / E_MDIN1 / E_MDIP2 / E_MDIN2 / E_MDIP3。"
+    },
+    "SW1": {
+      "name": "PMIC Reset",
+      "function": "reset",
+      "type": "NRESETREQ",
+      "manualPages": [
+        9,
+        10
+      ],
+      "description": "手冊 p.9、10：PMIC Reset。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / NRESETREQ。"
+    },
+    "SW2": {
+      "name": "開機 DIP SW2",
+      "function": "boot",
+      "type": "6-position DIP",
+      "manualPages": [
+        9,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19
+      ],
+      "description": "手冊 p.9、11、12、13、14、18、19：開機 DIP SW2。依 MA35D0-A2 Rev1.01 手冊核對。SW2.6 ON 是 USB0 ID 拉低強制 Host、OFF 才是不強制角色；USB Device 下載預設已修正為 OFF。USB Host0 開機需按手冊移除 R50 並核對保留 V1.0 PCB 的實際 Reset/PG4 路由。此板只有 SD1 microSD、SPI NAND 1-bit，無已實裝 NAND/eMMC。 PCB 正面；網路：PG0 / PG2 / PG3 / PG4 / PG6 / HSUSB0_ID / VSS。"
+    },
+    "CON6": {
+      "name": "USB1 Host",
+      "function": "manual",
+      "type": "DN-USB-AF-D",
+      "manualPages": [
+        9,
+        14
+      ],
+      "description": "手冊 p.9、14：USB1 Host。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VDD5V。"
+    },
+    "LED2": {
+      "name": "板上指示燈 LED2",
+      "function": "manual",
+      "type": "LED0402",
+      "manualPages": [
+        9,
+        15
+      ],
+      "description": "手冊 p.9、15：板上指示燈 LED2。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：PB8。"
+    },
+    "SW3": {
+      "name": "使用者按鍵",
+      "function": "manual",
+      "type": "KEY0.8X1.6PITCH4.2MM",
+      "manualPages": [
+        9,
+        15
+      ],
+      "description": "手冊 p.9、15：使用者按鍵。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / PL15。"
+    },
+    "CON3": {
+      "name": "GPIO / SWJ 擴充",
+      "function": "manual",
+      "type": "HEADER-10X2",
+      "manualPages": [
+        9,
+        11,
+        16,
+        17
+      ],
+      "description": "手冊 p.9、11、16、17：GPIO / SWJ 擴充。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VDD3V3 / VSS / PG15 / SWJ_NRESET / PG14 / PA15 / PG13 / PG1。"
+    },
+    "U2": {
+      "name": "PMIC 電源管理",
+      "function": "manual",
+      "type": "QFN40/6X6/0.5",
+      "manualPages": [
+        10,
+        11
+      ],
+      "description": "手冊 p.10、11：PMIC 電源管理。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 背面；網路：VDD3V / VDD1V8 / VDD5V / VSS / VDD2V5 / VDD_SDIO / PD6 / PD7。"
+    },
+    "CON1": {
+      "name": "USB-C 5V / 2A 電源",
+      "function": "power",
+      "type": "USB-C",
+      "manualPages": [
+        9,
+        10
+      ],
+      "description": "手冊 p.9、10：USB-C 5V / 2A 電源。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：VSS / USB_C_5VIN / CC1 / CC2。"
+    },
+    "CON5": {
+      "name": "USB0 Host/Device",
+      "function": "download",
+      "type": "Micro-USB",
+      "manualPages": [
+        9,
+        14
+      ],
+      "description": "手冊 p.9、14：USB0 Host/Device。目標 USB0 資料接頭；USB Device 下載須避免 ID 強制 Host，不能與 UART0 VCOM 或 USB1 Host 混用。線材與角色以實際 PCB 版本核對。 PCB 正面；網路：HSUSB0_VBUS5V。"
+    },
+    "CON2": {
+      "name": "GPIO / UART0 擴充",
+      "function": "console",
+      "type": "USB2UART: PE14 (TXD) / PE15 (RXD) / VSS; 115200 8N1",
+      "manualPages": [
+        9,
+        15,
+        16
+      ],
+      "description": "手冊 p.9、15、16：GPIO / UART0 擴充。需外接 USB-UART 橋接器，手冊 p.19 指 CON2.13=PE14 TX、.14=PE15 RX、.1=VSS；實際方向及電壓仍依板檔核對，這不是板上 USB VCOM 插座。 PCB 正面；網路：VSS / PI10 / PI11 / PI8 / PI9 / PD10 / PD11 / PD8。"
+    },
+    "R50": {
+      "name": "PG4 / Reset 路由改裝條件",
+      "function": "manual",
+      "type": "R0201",
+      "manualPages": [
+        12
+      ],
+      "description": "手冊 p.12：PG4 / Reset 路由改裝條件。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：SD_NRST / PG4。"
+    },
+    "CON4": {
+      "name": "SD1 microSD",
+      "function": "storage",
+      "type": "microSD",
+      "manualPages": [
+        10,
+        13,
+        14
+      ],
+      "description": "手冊 p.10、13、14：SD1 microSD。此位置是 SD1 卡槽，不是實裝 eMMC；手冊的 eMMC 8-bit 編碼不可套用實體 SD 卡。I/O 與卡片電源控制依板上路由及電源管理核對。 PCB 背面；網路：VDD_SDCARD / VSS / PJ5。"
+    },
+    "U4": {
+      "name": "整合變壓器 RJ45",
+      "function": "network",
+      "type": "RJ45",
+      "manualPages": [
+        9,
+        14,
+        15
+      ],
+      "description": "手冊 p.9、14、15：整合變壓器 RJ45。接線依實際 PCB 網路，不依另一塊板或較新版本的同名接頭推定。裝配、多功能衝突與供電條件須按本板手冊及實板核對。 PCB 正面；網路：E_MDIP0 / E_MDIN0 / E_MDIP1 / E_MDIN1 / E_MDIP2 / E_MDIN2 / E_MDIP3 / E_MDIN3。"
+    },
+    "U3": {
+      "name": "1.8V QSPI0 SPI NAND",
+      "function": "storage",
+      "type": "SPI NAND",
+      "manualPages": [
+        9,
+        13
+      ],
+      "description": "手冊 p.9、13：1.8V QSPI0 SPI NAND。手冊列為 1.8V QSPI0 SPI NAND，PG1／電源域須配合實際裝配。SPI NOR 僅編碼示例，須換料核對，不宣稱由 DIP 可改變晶片種類。 PCB 正面；網路：QSPI0_SS0 / QSPI0_MISO0 / QSPI0_MOSI1 / VSS / QSPI0_MOSI0 / S_CLK / QSPI0_MISO1 / VDD_QSPI0。"
+    }
+  },
+  "fields": {
+    "secureBoot": {
+      "bit": 0,
+      "on": "Disabled",
+      "off": "Enabled"
+    },
+    "sourceCode": {
+      "bits": [
+        1,
+        2
+      ]
+    },
+    "bootSource": {
+      "field": "sourceCode",
+      "values": {
+        "0": "QSPI0 Flash",
+        "1": "SD / eMMC",
+        "3": "USB Download"
+      },
+      "default": "Not specified"
+    },
+    "usbBootMode": {
+      "bit": 3,
+      "on": "USBH Host",
+      "off": "USBD Device"
+    },
+    "sdPort": {
+      "bit": 4,
+      "on": "SD1",
+      "off": "Not supported on this board"
+    },
+    "usb0Role": {
+      "bit": 5,
+      "on": "Host (ID forced low)",
+      "off": "Cable-defined / Device compatible"
+    }
+  },
+  "rows": [
+    {
+      "signal": "PG0",
+      "label": "Secure Boot",
+      "value": {
+        "bit": 0,
+        "on": "停用",
+        "off": "啟用"
+      }
+    },
+    {
+      "signal": "PG2",
+      "label": "開機來源 bit 0",
+      "value": {
+        "bit": 1,
+        "on": "H · 1",
+        "off": "L · 0"
+      }
+    },
+    {
+      "signal": "PG3",
+      "label": "開機來源 bit 1",
+      "value": {
+        "bit": 2,
+        "on": "H · 1",
+        "off": "L · 0"
+      }
+    },
+    {
+      "signal": "PG4",
+      "label": "USB 開機模式",
+      "value": {
+        "field": "usbBootMode"
+      }
+    },
+    {
+      "signal": "PG6",
+      "label": "SD / eMMC 埠",
+      "value": {
+        "field": "sdPort"
+      }
+    },
+    {
+      "signal": "HSUSB0_ID",
+      "label": "USB0 角色",
+      "value": {
+        "field": "usb0Role"
+      }
+    }
+  ],
+  "manual": {
+    "file": "en-us--UM_NuMaker_IoT_MA35D0_A2_EN_Rev1.01.pdf",
+    "revision": "Rev 1.01",
+    "date": "2026-08-13",
+    "sha256": "9865f25002e5ca3058f22ea097a59672d4cd302594130c0a649b874d358b4cd0"
+  }
+}

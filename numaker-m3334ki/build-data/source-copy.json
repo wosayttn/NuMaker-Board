@@ -1,0 +1,15 @@
+{
+  "originals_preserved": true,
+  "zip_crc_verified": true,
+  "files": [
+    {"from":"schematics/en-us--HW_NuMaker-M3334KI_V2.1.zip","to":"source/en-us--HW_NuMaker-M3334KI_V2.1.zip","sha256":"faa8e12fc78dbd3ea8b4c66d13e4045b4d26c4cf7cf9955475fada05160c5141"},
+    {"from":"source/en-us--HW_NuMaker-M3334KI_V2.1.zip!NuMaker-M3334KI_V2.1_Layout.asc","to":"source/NuMaker-M3334KI_V2.1_Layout.asc","sha256":"2e1cd37c3bde2a748ac656571a5cbf53f30032902b4d85ccb1456c3f48ce2b1f"},
+    {"from":"source/en-us--HW_NuMaker-M3334KI_V2.1.zip!NuMaker-M3334KI_V2.1_BOM.xlsx","to":"source/NuMaker-M3334KI_V2.1_BOM.xlsx","sha256":"eabc16baecb795bb2997e54a38007d99c10483adecd00e9c02835099ecf33c28"},
+    {"from":"source/en-us--HW_NuMaker-M3334KI_V2.1.zip!NuMaker-M3334KI_V2.1_GBR.zip","to":"source/NuMaker-M3334KI_V2.1_GBR.zip","sha256":"d6a61f7f75e3c7fefc7b4146eb43a18bf250ab71d550b84614740d35d7bbd9de"},
+    {"from":"source/en-us--HW_NuMaker-M3334KI_V2.1.zip!Schematic_NuMaker-M3334KI_V2.1.pdf","to":"source/Schematic_NuMaker-M3334KI_V2.1.pdf","sha256":"6397fb165e599b6219f7b6264ed30c5b2793c40026e87c525f86d4e91258c923"},
+    {"from":"source/NuMaker-M3334KI_V2.1_GBR.zip!sm001021.pho","to":"source/Gerber/sm001021.pho","sha256":"82be1a0d79e3008dfe0dd25a32d8766a135846717bc904c0d230503cfcb2e69c"},
+    {"from":"source/NuMaker-M3334KI_V2.1_GBR.zip!sm002028.pho","to":"source/Gerber/sm002028.pho","sha256":"ded3966560f0bc757b88f69eb284a0d6f0573a52c50ac3695fcc064153f02388"},
+    {"from":"source/NuMaker-M3334KI_V2.1_GBR.zip!sst001026.pho","to":"source/Gerber/sst001026.pho","sha256":"c075eb2c1dfc9218c2c989a4314fe251d4ba9b26884ae0498c7d5a6e42180e8e"},
+    {"from":"source/NuMaker-M3334KI_V2.1_GBR.zip!ssb002029.pho","to":"source/Gerber/ssb002029.pho","sha256":"0b095c696f8b7d2d180ee72312efd160249c669846cf29db5d3d506bca2dc200"}
+  ]
+}

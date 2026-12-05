@@ -1,0 +1,75 @@
+{
+  "board": "NuMaker-TFT-LCD5",
+  "cam_offset_mm": 254,
+  "image_size": [
+    1680,
+    1232
+  ],
+  "layers": {
+    "F": {
+      "alignment": {
+        "samples": 70,
+        "unique_positions": 70,
+        "matched": 70,
+        "ratio": 1.0,
+        "non_collinear": true,
+        "miss_examples": [],
+        "method": "exhaustive-all-pad-centers",
+        "negative_control_ratios": [
+          0.0,
+          0.014285714285714285
+        ]
+      },
+      "mask_bounds_mm": {
+        "minx": 123.9774,
+        "maxx": 408.7114,
+        "miny": 229.439216,
+        "maxy": 376.12701
+      },
+      "normalized_apertures": 15,
+      "silk_bounds_mm": {
+        "minx": 123.9774,
+        "maxx": 408.7114,
+        "miny": 229.439216,
+        "maxy": 376.12701
+      }
+    },
+    "B": {
+      "alignment": {
+        "samples": 232,
+        "unique_positions": 232,
+        "matched": 232,
+        "ratio": 1.0,
+        "non_collinear": true,
+        "miss_examples": [],
+        "method": "exhaustive-all-pad-centers",
+        "negative_control_ratios": [
+          0.12931034482758622,
+          0.10775862068965517
+        ]
+      },
+      "mask_bounds_mm": {
+        "minx": 123.9774,
+        "maxx": 408.7114,
+        "miny": 229.439216,
+        "maxy": 376.12701
+      },
+      "normalized_apertures": 28,
+      "silk_bounds_mm": {
+        "minx": 123.9774,
+        "maxx": 408.7114,
+        "miny": 229.439216,
+        "maxy": 376.12701
+      }
+    }
+  },
+  "inputs": {
+    "boardJson": "220d2148a62e148e3e88a9c8096089ecb32a067d9117e569adb26d18fb91cbd3",
+    "layers": {
+      "SolderMask-TOP.pho": "2dec6dc73eaedea6f633f50b31b3948225be4599b13e2de52de9277b024e81fe",
+      "SolderMask-BOT.pho": "f845b9976e46d44407ccbd532d09a23fd5127ccea797adc7d44994a5fb1b8515",
+      "Silkscreen_TOP.pho": "9339b04ac73b25463af0991620f1546e1af368af5063fa9e12dce72822c96c7a",
+      "Silkscreen_BOT.pho": "a75a284f1ecbdb67481aae776c823c3e8c55e8d558e260fa8524c67014452f6e"
+    }
+  }
+}

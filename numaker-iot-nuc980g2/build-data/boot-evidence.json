@@ -1,0 +1,21 @@
+{
+  "source": "NuMaker-IIoT-NUC980(G1_G2)_V11.asc",
+  "revision": "V1.1", "switch_reference": "SW1",
+  "figure": "DRW75102258", "polarity": "ON=0, OFF=1",
+  "boot_table": [
+    {"source":"QSPI Flash_0","SW1_1":"OFF(1)","SW1_2":"OFF(1)"},
+    {"source":"NAND Flash","SW1_1":"OFF(1)","SW1_2":"ON(0)"},
+    {"source":"SD/eMMC","SW1_1":"ON(0)","SW1_2":"OFF(1)"},
+    {"source":"USB","SW1_1":"ON(0)","SW1_2":"ON(0)"}
+  ],
+  "qspi_figure": "DRW77521481",
+  "qspi_table": [
+    {"type":"SPI-NOR, 1-bit","R26":"OFF(1)","R27":"OFF(1)"},
+    {"type":"SPI-NOR, 4-bit","R26":"OFF(1)","R27":"ON(0)"},
+    {"type":"SPI-NAND, 4-bit","R26":"ON(0)","R27":"OFF(1)"},
+    {"type":"SPI-NAND, 1-bit","R26":"ON(0)","R27":"ON(0)"}
+  ],
+  "verified_nets": {"SW1.1":"PG0","SW1.2":"PG1","R26.1":"VSS","R26.2":"PG8","R27.1":"VSS","R27.2":"PG9"},
+  "bom": {"R26":null,"R27":"10K","U8":"W25N01GVZEIG (WSON-8)","U5":"NUC980DK71YC"},
+  "limitations": ["Source text did not specify switch numbers; numeric states are supplemented from supplied board silkscreen.","SW1 QSPI selection does not certify SPI subtype; R26 assembly/value is missing from supplied BOM.","No physical board or independent TRM verification performed."]
+}

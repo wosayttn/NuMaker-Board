@@ -1,0 +1,55 @@
+{
+  "renderer": "PyGerber 2.4 API",
+  "cam_offset_mm": 254,
+  "dpmm": 20,
+  "image_size": [
+    1680,
+    1232
+  ],
+  "layers": {
+    "F": {
+      "mask_bounds_mm": {
+        "minx": 108.1405,
+        "maxx": 414.88995,
+        "miny": 205.81493,
+        "maxy": 438.43575
+      },
+      "normalized_apertures": 19,
+      "alignment": {
+        "samples": 889,
+        "matched": 889,
+        "ratio": 1.0,
+        "miss_examples": []
+      },
+      "rejected_offset_ratio": 0.27896512935883017,
+      "silk_bounds_mm": {
+        "minx": 108.1405,
+        "maxx": 414.88995,
+        "miny": 205.81493,
+        "maxy": 438.43575
+      }
+    },
+    "B": {
+      "mask_bounds_mm": {
+        "minx": 108.1405,
+        "maxx": 414.88995,
+        "miny": 205.81493,
+        "maxy": 438.43575
+      },
+      "normalized_apertures": 18,
+      "alignment": {
+        "samples": 315,
+        "matched": 315,
+        "ratio": 1.0,
+        "miss_examples": []
+      },
+      "rejected_offset_ratio": 0.16507936507936508,
+      "silk_bounds_mm": {
+        "minx": 108.1405,
+        "maxx": 414.88995,
+        "miny": 205.81493,
+        "maxy": 438.43575
+      }
+    }
+  }
+}

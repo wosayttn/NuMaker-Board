@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nuvoton 評估板官方下載清單</title>
+  <style>
+    @@STYLES@@
+    .official-toolbar { grid-template-columns:minmax(200px,2fr) minmax(160px,1fr) 40px; border-top:0; }
+    .official-table col:nth-child(1) { width:28%; } .official-table col:nth-child(2) { width:14%; }
+    .official-table col:nth-child(3) { width:18%; } .official-table col:nth-child(4) { width:20%; }
+    .official-table col:nth-child(5) { width:20%; }
+    .official-table .resource-link { margin:0; }
+    @media (max-width:680px) { .official-toolbar { grid-template-columns:minmax(0,1fr) 40px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap heading">
+      <div class="brand">@@CPU_ICON@@<h1>Nuvoton 評估板官方下載清單</h1></div>
+      <div class="date">清單日期 @@DATE@@</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <form class="toolbar official-toolbar" id="filters" role="search">
+      <label class="search" for="search">板卡／訂購料號／支援裝置<input id="search" type="search" autocomplete="off" placeholder="NuMaker、N9H30、M2354…"></label>
+      <label for="architecture">CPU 架構<select id="architecture"><option value="all">全部架構</option>@@ARCHITECTURES@@</select></label>
+      <button type="button" class="icon-button" id="reset" aria-label="重設篩選" title="重設篩選">@@RESET_ICON@@<span class="tooltip" role="tooltip">重設篩選</span></button>
+    </form>
+    <div class="table-info"><span id="result-count" role="status" aria-live="polite">顯示 @@ROW_COUNT@@ 筆／@@BOARD_COUNT@@ 張板卡</span></div>
+    <table class="official-table" aria-label="各 CPU 架構評估板官方下載連結">
+      <colgroup><col><col><col><col><col></colgroup>
+      <thead><tr><th scope="col">板卡／訂購料號</th><th scope="col">CPU 分類</th><th scope="col">User Manual</th><th scope="col">PCB Gerber</th><th scope="col">電路圖（官方套件）</th></tr></thead>
+      <tbody id="boards">@@ROWS@@</tbody>
+    </table>
+    <div class="empty" id="empty" hidden>沒有符合條件的板卡。</div>
+  </main>
+  <footer class="wrap"><p>來源：Nuvoton General 評估板清單</p></footer>
+  <pre hidden>@@LICENSE@@</pre>
+  <script>
+    "use strict";
+    const rows = Array.from(document.querySelectorAll("#boards tr"));
+    const search = document.getElementById("search");
+    const architecture = document.getElementById("architecture");
+    function filterRows() {
+      const words = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+      let count = 0;
+      const boards = new Set();
+      for (const row of rows) {
+        row.hidden = !((architecture.value === "all" || row.dataset.architecture === architecture.value) && words.every(word => row.dataset.search.includes(word)));
+        if (!row.hidden) { count += 1; boards.add(row.dataset.board); }
+      }
+      document.getElementById("result-count").textContent = "顯示 " + count + " 筆／" + boards.size + " 張板卡";
+      document.getElementById("empty").hidden = count !== 0;
+    }
+    search.addEventListener("input", filterRows);
+    architecture.addEventListener("change", filterRows);
+    document.getElementById("filters").addEventListener("submit", event => { event.preventDefault(); filterRows(); });
+    document.getElementById("reset").addEventListener("click", () => {
+      search.value = ""; architecture.value = "all"; filterRows(); search.focus();
+    });
+    filterRows();
+  </script>
+</body>
+</html>

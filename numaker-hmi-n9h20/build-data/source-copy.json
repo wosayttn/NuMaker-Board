@@ -1,0 +1,67 @@
+{
+  "archiveCrcVerified": true,
+  "settingsSource": "User authorized manual/PCB-based settings instead of missing POWER_ON_SETTING.txt",
+  "records": [
+    {
+      "source": "schematics/NK-N9H20/hardware/en-us--NuMaker-HMI-N9H20_V1.00.zip!/NuMaker-HMI-N9H20/NK-N9H20_V2.0.asc",
+      "path": "source/NK-N9H20_V2.0.asc",
+      "bytes": 2406969,
+      "sha256": "fe824e51834085d8b3b4afacf00c6dd87a59ca0bd17652fc3b0dbad8f3a87e02"
+    },
+    {
+      "source": "schematics/NK-N9H20/hardware/en-us--NuMaker-HMI-N9H20_V1.00.zip!/NuMaker-HMI-N9H20/NK-N9H20_V2.0 BOM.xls",
+      "path": "source/NK-N9H20_V2.0 BOM.xls",
+      "bytes": 44544,
+      "sha256": "a3bdd9f077dd82e7a1310f48a229f19bfd8728560b9c571526334b00fba94e86"
+    },
+    {
+      "source": "schematics/NK-N9H20/hardware/en-us--NuMaker-HMI-N9H20_V1.00.zip!/NuMaker-HMI-N9H20/NK-N9H20_V2.0.pdf",
+      "path": "source/NK-N9H20_V2.0.pdf",
+      "bytes": 546774,
+      "sha256": "3a9750eaf262c6abd394686236a2641e866aef55038770e5652ab66f44af1168"
+    },
+    {
+      "source": "schematics/NK-N9H20/hardware/en-us--NuMaker-HMI-N9H20_V1.00.zip!/NuMaker-HMI-N9H20/NK-N9H20_V2.0-Gerber.zip",
+      "path": "source/NK-N9H20_V2.0-Gerber.zip",
+      "bytes": 1097801,
+      "sha256": "4ac2450e7276a5dc625437ab74f138dfb498ace34ca542b908d47a612b5f1963"
+    },
+    {
+      "source": "schematics/NK-N9H20/hardware/en-us--NuMaker-HMI-N9H20_V1.00.zip",
+      "path": "source/en-us--NuMaker-HMI-N9H20_V1.00.zip",
+      "bytes": 4529611,
+      "sha256": "a847c539a77a067a913d187854ae8d6bc1017c7ffc38f6e43f7803714543b059"
+    },
+    {
+      "source": "schematics/NK-N9H20/manual/en-us--UM_NuMaker-HMI-N9H20_User_Manual_EN_Rev1.01.pdf",
+      "path": "en-us--UM_NuMaker-HMI-N9H20_User_Manual_EN_Rev1.01.pdf",
+      "bytes": 2817343,
+      "sha256": "b9f16c5a985441c5ce4cccc75599fc3c8c367edb62cba3e3d9d3c05f0c776567"
+    },
+    {
+      "source": "source/NK-N9H20_V2.0-Gerber.zip!/N9H20-0420-Gerber/SolderMask-TOP.pho",
+      "path": "source/Gerber/SolderMask-TOP.pho",
+      "bytes": 135392,
+      "sha256": "c96ae0aa4ef7b7badcfb588a714e6058506ed12227a1af02d1a7dada5557bd4d"
+    },
+    {
+      "source": "source/NK-N9H20_V2.0-Gerber.zip!/N9H20-0420-Gerber/SolderMask-BOT.pho",
+      "path": "source/Gerber/SolderMask-BOT.pho",
+      "bytes": 148998,
+      "sha256": "07e5adc335430881cbb7141198b71ec5ec8ab9af772c6a59f41150161aa3f83a"
+    },
+    {
+      "source": "source/NK-N9H20_V2.0-Gerber.zip!/N9H20-0420-Gerber/Silkscreen_TOP.pho",
+      "path": "source/Gerber/Silkscreen_TOP.pho",
+      "bytes": 323361,
+      "sha256": "ea599819ff99b72c07e5509866faeafa2a366a0165cffee0938874847c28cd94"
+    },
+    {
+      "source": "source/NK-N9H20_V2.0-Gerber.zip!/N9H20-0420-Gerber/Silkscreen_BOT.pho",
+      "path": "source/Gerber/Silkscreen_BOT.pho",
+      "bytes": 444373,
+      "sha256": "51d2a6ee900108424e20e990ced5454f6ae65c545cef2ddffcd4f8bd22c8449b"
+    }
+  ],
+  "gerberZipCrcVerified": true
+}

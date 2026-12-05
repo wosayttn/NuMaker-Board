@@ -1,0 +1,75 @@
+{
+  "board": "CMOS-720p",
+  "cam_offset_mm": 25.4,
+  "image_size": [
+    1680,
+    1232
+  ],
+  "layers": {
+    "F": {
+      "alignment": {
+        "samples": 58,
+        "unique_positions": 58,
+        "matched": 58,
+        "ratio": 1.0,
+        "non_collinear": true,
+        "miss_examples": [],
+        "method": "exhaustive-all-pad-centers",
+        "negative_control_ratios": [
+          0.2413793103448276,
+          0.10344827586206896
+        ]
+      },
+      "mask_bounds_mm": {
+        "minx": 25.144839887001083,
+        "maxx": 58.86681533436138,
+        "miny": 25.14444612773517,
+        "maxy": 52.585141334361374
+      },
+      "normalized_apertures": 14,
+      "silk_bounds_mm": {
+        "minx": 25.144839887001083,
+        "maxx": 58.86681533436138,
+        "miny": 25.14444612773517,
+        "maxy": 52.585141334361374
+      }
+    },
+    "B": {
+      "alignment": {
+        "samples": 135,
+        "unique_positions": 135,
+        "matched": 135,
+        "ratio": 1.0,
+        "non_collinear": true,
+        "miss_examples": [],
+        "method": "exhaustive-all-pad-centers",
+        "negative_control_ratios": [
+          0.2518518518518518,
+          0.24444444444444444
+        ]
+      },
+      "mask_bounds_mm": {
+        "minx": 33.281874,
+        "maxx": 57.141872,
+        "miny": 26.289,
+        "maxy": 50.9778
+      },
+      "normalized_apertures": 11,
+      "silk_bounds_mm": {
+        "minx": 25.144839887001083,
+        "maxx": 59.256422,
+        "miny": 25.14444612773517,
+        "maxy": 52.585141334361374
+      }
+    }
+  },
+  "inputs": {
+    "boardJson": "0a12f38413d180f56ec1deda052da6c24e9d5034c2fbd7b3077c60b937c64342",
+    "layers": {
+      "SolderMask-TOP.pho": "aec8ea8c776fa2514745fcbc8470cc6520e643865dcb4e6b477e6c7520447b88",
+      "SolderMask-BOT.pho": "e5dbb4ee345d4d3ef5efe5c570f28032ca4802776e06523f81ee885506554524",
+      "Silkscreen_TOP.pho": "3570a7c35dbeeb38ff4298b37271a4bbe50e01c3e02211a2c7ac5f3f9bff7915",
+      "Silkscreen_BOT.pho": "cbfb8a7487fcfffa43938af8d4407816c0e824e1935a15348280e61859d24b00"
+    }
+  }
+}
