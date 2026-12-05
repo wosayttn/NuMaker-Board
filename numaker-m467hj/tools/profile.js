@@ -171,5 +171,10 @@ module.exports = {
     "U1",
     "RESET"
   ],
-  "flashingHeading": "燒錄與偵錯接線"
+  "flashingHeading": "燒錄與偵錯接線",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132022072705350809",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=EV012022072705411161",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=EV012022072705411161"
+  }
 };

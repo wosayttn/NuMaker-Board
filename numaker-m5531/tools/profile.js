@@ -162,5 +162,10 @@ module.exports = {
       "y": -16
     }
   },
-  "flashingHeading": "燒錄與偵錯接線"
+  "flashingHeading": "燒錄與偵錯接線",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132025091610463701&currentFolder=/products/microcontrollers/arm-cortex-m55-mcus/m5531-series/",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102025091707512412&currentFolder=/products/microcontrollers/arm-cortex-m55-mcus/m5531-series/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102025091707512412&currentFolder=/products/microcontrollers/arm-cortex-m55-mcus/m5531-series/"
+  }
 };

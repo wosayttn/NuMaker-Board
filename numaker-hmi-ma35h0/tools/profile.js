@@ -281,5 +281,10 @@ module.exports = {
   "backLabel": "背面 · LCD / 音訊 / 按鍵",
   "frontNote": "主板 NuMaker-HMI-MA35H04F70 V1.0；A1 是 RTP 套件，不套用 A2 的 CTP 設定。",
   "backNote": "背面鏡射；RJ45、CON14、音訊與 Wakeup / Reset 均依實際 PCB 板面顯示。",
-  "boardSource": "位置依原始 PADS 與匹配 BOM；Gerber 等比例渲染，子板資料完整保留但不混入主板座標。"
+  "boardSource": "位置依原始 PADS 與匹配 BOM；Gerber 等比例渲染，子板資料完整保留但不混入主板座標。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132023122102462251&currentFolder=/products/microprocessors/arm-cortex-a35-mpus/ma35h0-industrial-hmi-series/",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102024010902581816&currentFolder=/products/microprocessors/arm-cortex-a35-mpus/ma35h0-industrial-hmi-series/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102024010902581816&currentFolder=/products/microprocessors/arm-cortex-a35-mpus/ma35h0-industrial-hmi-series/"
+  }
 };

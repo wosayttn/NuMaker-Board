@@ -97,6 +97,27 @@ document.addEventListener("DOMContentLoaded",() => {
 <!-- cpu-filter:end -->`;
 }
 
+function renderOfficialLinks(profile) {
+  const downloads = profile.officialDownloads;
+  if (!downloads) return "";
+  const items = [
+    ["manual", "User Manual", "新唐官方 User Manual 下載"],
+    ["schematic", "Schematic", "新唐官方電路圖下載（含於官方硬體套件）"],
+    ["hardware", "Hardware (BOM)", "新唐官方硬體套件下載（含 Schematic / PCB / Gerber / BOM）"],
+  ];
+  const links = [];
+  for (const [key, label, title] of items) {
+    const url = downloads[key];
+    if (!url) continue;
+    const parsed = new URL(url);
+    if (parsed.protocol !== "https:" || (parsed.hostname !== "www.nuvoton.com" && parsed.hostname !== "nuvoton.com")) {
+      throw new Error("Official download URL must use nuvoton.com HTTPS: " + url);
+    }
+    links.push('<a class="official-link" href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer" title="' + escapeHtml(title) + '">' + escapeHtml(label) + '</a>');
+  }
+  return links.length ? '<!-- official-links:start -->' + links.join("") + '<!-- official-links:end -->' : "";
+}
+
 function updateSite() {
   const root = path.resolve(__dirname,"..");
   const site = path.join(root,"gh-pages");
@@ -150,8 +171,18 @@ function updateSite() {
   for (const profile of Object.values(profiles)) {
     if (home.includes('href="'+profile.siteDirectory+'/index.html"')) continue;
     const image = fs.readFileSync(path.join(root,profile.source,profile.rendering.outputDir,"board-front.png")).toString("base64");
-    const entry = '<article><img class="board-image" src="data:image/png;base64,'+image+'" alt="'+escapeHtml(profile.product)+'"><div><h2>'+escapeHtml(profile.product)+'</h2><nav class="links" aria-label="'+escapeHtml(profile.shortName)+'"><a href="'+profile.siteDirectory+'/index.html">&#38651;&#28304;&#33287;&#38283;&#27231;&#35373;&#23450;</a><a href="'+profile.siteDirectory+'/bom.html">&#20114;&#21205; BOM</a></nav></div></article>';
+    const entry = '<article><img class="board-image" src="data:image/png;base64,'+image+'" alt="'+escapeHtml(profile.product)+'"><div><h2>'+escapeHtml(profile.product)+'</h2><nav class="links" aria-label="'+escapeHtml(profile.shortName)+'"><a href="'+profile.siteDirectory+'/index.html">&#38651;&#28304;&#33287;&#38283;&#27231;&#35373;&#23450;</a><a href="'+profile.siteDirectory+'/bom.html">&#20114;&#21205; BOM</a>'+renderOfficialLinks(profile)+'</nav></div></article>';
     home = home.replace("</main>",() => entry+"\n  </main>");
+  }
+  for (const profile of Object.values(profiles)) {
+    const official = renderOfficialLinks(profile);
+    if (!official) continue;
+    const bomAnchor = '<a href="'+profile.siteDirectory+'/bom.html">&#20114;&#21205; BOM</a>';
+    const bomAnchorUtf8 = '<a href="'+profile.siteDirectory+'/bom.html">互動 BOM</a>';
+    const target = home.includes(bomAnchorUtf8) ? bomAnchorUtf8 : bomAnchor;
+    const pattern = new RegExp(target.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + '(?:<!-- official-links:start -->[\\s\\S]*?<!-- official-links:end -->)?');
+    if (!pattern.test(home)) throw new Error("Missing homepage BOM link for: "+profile.deployment);
+    home = home.replace(pattern, () => target + official);
   }
   const main = '<main class="container">';
   if (!home.includes(main)) throw new Error("Missing homepage board list");
@@ -166,5 +197,5 @@ function updateSite() {
   console.log("Updated "+boards.length+" boards in "+cpuCores.length+" CPU categories; original HTML and hashes retained in "+backup);
 }
 
-module.exports = { renderGuideNavigation, renderHomepageFilter, updateSite };
+module.exports = { renderGuideNavigation, renderHomepageFilter, renderOfficialLinks, updateSite };
 if (require.main===module) updateSite();

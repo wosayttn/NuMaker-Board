@@ -164,5 +164,10 @@ module.exports = {
     "U1",
     "SW1"
   ],
-  "flashingHeading": "燒錄與偵錯接線"
+  "flashingHeading": "燒錄與偵錯接線",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132024062009492968",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102024061911124000&currentFolder=/products/microcontrollers/arm-cortex-m23-mcus/m2l31-series/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102024061911124000&currentFolder=/products/microcontrollers/arm-cortex-m23-mcus/m2l31-series/"
+  }
 };

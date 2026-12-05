@@ -206,5 +206,10 @@ module.exports = {
   "backLabel": "背面 · 電源焊接選擇",
   "frontNote": "位置與接線依 V1.0 PCB；用途依 Rev 1.00 手冊及同套件電路圖核對。",
   "backNote": "背面鏡射顯示；ICEJPR1 / ICEJPR2 是 0-ohm 焊接選擇。USB 接頭四個定位孔未命中底層阻焊，差異保留於報告。",
-  "boardSource": "PADS V9.5 BASIC-250L 定位與 Gerber 等比例板圖；BOM 僅匯入匹配的參考與封裝。"
+  "boardSource": "PADS V9.5 BASIC-250L 定位與 Gerber 等比例板圖；BOM 僅匯入匹配的參考與封裝。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132026110406232657&currentFolder=/products/microcontrollers/arm-cortex-m33-mcus/m3351-series/&t=1794462186",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026110407034086&currentFolder=/products/microcontrollers/arm-cortex-m33-mcus/m3351-series/&t=1794462186",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026110407034086&currentFolder=/products/microcontrollers/arm-cortex-m33-mcus/m3351-series/&t=1794462186"
+  }
 };

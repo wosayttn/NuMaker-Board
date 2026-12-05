@@ -207,5 +207,10 @@ module.exports = {
   "backLabel": "PADS B · CPU/JP1/電源/儲存",
   "frontNote": "主板正面是CON1/CON2、M1/M2與K1~K6；不把子板同名元件混入主板。",
   "backNote": "背面依實際翻板方向鏡射；JP1是2針啟動跳線，其他S/SW焊接選項不是多位開機DIP。",
-  "boardSource": "原始PADS與V2.0 Gerber定位，功能依 Rev1.01 手冊與電路圖核對。下載包V1.00不等於主板版本。"
+  "boardSource": "原始PADS與V2.0 Gerber定位，功能依 Rev1.01 手冊與電路圖核對。下載包V1.00不等於主板版本。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG1320220325102946&currentFolder=/products/gui-solution/gui-platform/numaker-hmi-n9h20/",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL1020220422140823&currentFolder=/products/gui-solution/gui-platform/numaker-hmi-n9h20/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL1020220422140823&currentFolder=/products/gui-solution/gui-platform/numaker-hmi-n9h20/"
+  }
 };

@@ -234,5 +234,10 @@ module.exports = {
   "backLabel": "PADS B · 手冊正面 · CPU/SW1/接頭",
   "frontNote": "此面是手冊 p.12 的背面：LCD接頭、Codec、麥克風、按鍵及使用者LED。",
   "backNote": "此面是手冊 p.11 的正面：主CPU、SW1、VCOM、USB、網路及儲存；按實際翻板方向鏡射。",
-  "boardSource": "位置來自原始 PADS V2007 與已核對的主板 Gerber V1.1；功能依 Rev1.00 手冊及電路圖。A1/A2 共用主板，A2 為 CTP 子板版本。"
+  "boardSource": "位置來自原始 PADS V2007 與已核對的主板 Gerber V1.1；功能依 Rev1.00 手冊及電路圖。A1/A2 共用主板，A2 為 CTP 子板版本。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132024073008315603&currentFolder=/products/gui-solution/gui-platform/numaker-hmi-n9h31-a1/",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102024073008572307&currentFolder=/products/gui-solution/gui-platform/numaker-hmi-n9h31-a1/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102024073008572307&currentFolder=/products/gui-solution/gui-platform/numaker-hmi-n9h31-a1/"
+  }
 };

@@ -199,5 +199,10 @@ module.exports = {
   "backLabel": "背面 · USB / CMOS / SD / MIC",
   "frontNote": "元件與按鍵使用實際 PCB 參照；J2 需要外接 ICE，J3／J4 沒有接地腳。",
   "backNote": "背面按實際翻板方向鏡射。GC0308 外接模組沒有本包獨立 PCB 定位，僅標示 VC1 主板接頭。",
-  "boardSource": "主板 V1.0 PADS V2007 BASIC-250L / Gerber，CAM 原點 254mm；以兩面完整焊盤獨立驗證，座標與裁切共用投影。"
+  "boardSource": "主板 V1.0 PADS V2007 BASIC-250L / Gerber，CAM 原點 254mm；以兩面完整焊盤獨立驗證，座標與裁切共用投影。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/export/resource-files/en-us--UM_NuMaker-GestureAI-M55M1_EN_Rev1.00.pdf",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026031109591132&currentFolder=/products/microcontrollers/arm-cortex-m55-mcus/m55m1-series/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026031109591132&currentFolder=/products/microcontrollers/arm-cortex-m55-mcus/m55m1-series/"
+  }
 };

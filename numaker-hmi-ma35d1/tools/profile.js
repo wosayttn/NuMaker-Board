@@ -289,5 +289,10 @@ module.exports = {
   "backLabel": "底板背面 · V2.1",
   "frontNote": "定位為 NuMaker-BASE-MA35D1B1；SOM 與 LCD 原檔另保留，不混入底板座標。",
   "backNote": "背面鏡射；RJ45、音訊、按鍵、感測器與 LCD 接頭依真實板面顯示。",
-  "boardSource": "V2.1 PADS/BOM 與原始 Gerber；SOM V2.2 另有獨立 JSON/報告作來源核對。"
+  "boardSource": "V2.1 PADS/BOM 與原始 Gerber；SOM V2.2 另有獨立 JSON/報告作來源核對。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132022101900252882",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102022102107140870",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102022102107140870"
+  }
 };

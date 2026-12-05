@@ -212,5 +212,10 @@ module.exports = {
       "text": "使用另備的官方 NuWriter 工具與相容映像，依對應工具文件操作；本頁不產生未經手冊確認的批次命令。"
     }
   ],
-  "flashingNote": "來源為保留的板卡使用者手冊；工具、驅動與映像需另備。Secure Boot DIP 不表示可解除 OTP／金鑰或已完成安全配置。"
+  "flashingNote": "來源為保留的板卡使用者手冊；工具、驅動與映像需另備。Secure Boot DIP 不表示可解除 OTP／金鑰或已完成安全配置。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/export/resource-files/en-us--UM_NuMaker_IoT_MA35D1_A3_EN_Rev1.00.pdf",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026041001571051&currentFolder=/products/microprocessors/arm-cortex-a35-mpus/ma35d1-high-performance-edge-iiot-series/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026041001571051&currentFolder=/products/microprocessors/arm-cortex-a35-mpus/ma35d1-high-performance-edge-iiot-series/"
+  }
 };

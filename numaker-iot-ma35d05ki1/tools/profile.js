@@ -170,5 +170,10 @@ module.exports = {
   ],
   "flashingNote": "來源為保留的板卡使用者手冊；工具、驅動與映像需另備。Secure Boot DIP 不表示可解除 OTP／金鑰或已完成安全配置。",
   "switchOnLabel": "ON = 第 1-5 位 PG 拉高；第 6 位 USB ID 拉低",
-  "switchOffLabel": "OFF = 第 1-5 位 PG 拉低；第 6 位不強制 USB 角色"
+  "switchOffLabel": "OFF = 第 1-5 位 PG 拉低；第 6 位不強制 USB 角色",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132026071308553151&currentFolder=/products/microprocessors/arm-cortex-a35-mpus/ma35d0-industrial-edge-device-series/&t=1791964657",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026071308103070&currentFolder=/products/microprocessors/arm-cortex-a35-mpus/ma35d0-industrial-edge-device-series/&t=1791964717",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026071308103070&currentFolder=/products/microprocessors/arm-cortex-a35-mpus/ma35d0-industrial-edge-device-series/&t=1791964717"
+  }
 };

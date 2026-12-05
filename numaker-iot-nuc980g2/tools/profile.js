@@ -253,5 +253,10 @@ module.exports = {
     }
   ],
   "switchNotice": "設定依 G2 Rev1.03 p.11-12、21；SW1.1/2 順序為 USB ON/ON、SD OFF/ON、NAND ON/OFF、QSPI OFF/OFF，舊 SD/NAND 解讀已修正。QSPI 子類型及位寬須查 R26/R27，非由 DIP 單獨保證。手冊 K2 Reset 舊字樣以 PCB 真實 K3 核對。",
-  "flashingHeading": "USB ISP 與來源開機接線"
+  "flashingHeading": "USB ISP 與來源開機接線",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132023080203213148&currentFolder=/products/iot-solution/iot-platform/numaker-iiot-nuc980g2/%20",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102023080202425536&currentFolder=/products/iot-solution/iot-platform/numaker-iiot-nuc980g2/%20",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102023080202425536&currentFolder=/products/iot-solution/iot-platform/numaker-iiot-nuc980g2/%20"
+  }
 };

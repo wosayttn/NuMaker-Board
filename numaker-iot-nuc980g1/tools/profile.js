@@ -272,5 +272,10 @@ module.exports = {
   "backLabel": "背面 · SD/AUX/ICE/焊接設定",
   "frontNote": "元件位置由共用V1.1 PCB核對；K3為Reset，不能沿用手冊誤寫的K2。",
   "backNote": "背面依實際翻板方向鏡射。R26/R27圖示使用引線錯開，但選取框與裁切保持真實座標。",
-  "boardSource": "G1包的ASC/BOM與G2保留來源相同；四個Gerber圖層及完整幾何核對後才重用已驗證板圖。設定與說明依G1手冊獨立建立。"
+  "boardSource": "G1包的ASC/BOM與G2保留來源相同；四個Gerber圖層及完整幾何核對後才重用已驗證板圖。設定與說明依G1手冊獨立建立。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132024061706015586&currentFolder=/products/iot-solution/iot-platform/numaker-iiot-nuc980g1/",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102024061803025572&currentFolder=/products/microprocessors/arm9-mpus/nuc980-industrial-control-iot-series/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102024061803025572&currentFolder=/products/microprocessors/arm9-mpus/nuc980-industrial-control-iot-series/"
+  }
 };

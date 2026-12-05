@@ -202,5 +202,10 @@ module.exports = {
   "backLabel": "背面 · V2.1",
   "frontNote": "元件用途依使用者手冊 Rev 1.00，位置與接線依 V2.1 板檔核對。",
   "backNote": "背面依實際翻板方向鏡射顯示。USB 接頭四個定位點未命中底層阻焊，差異保留於繪圖報告。",
-  "boardSource": "位置依 PADS V9.5 BASIC 板檔，板圖由 Gerber 渲染；BOM 以匹配的參考與封裝匯入。"
+  "boardSource": "位置依 PADS V9.5 BASIC 板檔，板圖由 Gerber 渲染；BOM 以匹配的參考與封裝匯入。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132026032603222854&currentFolder=/products/microcontrollers/arm-cortex-m33-mcus/m3334-series/",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026032603280495&currentFolder=/products/microcontrollers/arm-cortex-m33-mcus/m3334-series/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102026032603280495&currentFolder=/products/microcontrollers/arm-cortex-m33-mcus/m3334-series/"
+  }
 };

@@ -211,5 +211,10 @@ module.exports = {
   "backLabel": "PADS B · CPU/JP1/外部接頭",
   "frontNote": "主板正面為 CON5、CON6、JP2 與 S1~S6；不是完整子板組合照片。",
   "backNote": "主板背面依實際翻板方向鏡射。完整焊盤對位含安裝孔：H1~H4不在遮罩開孔內，已記錄而未隱藏。",
-  "boardSource": "原始 PADS 與 V3.1 Gerber 定位；功能依 Rev1.00 手冊及電路圖。下載包V1.01不等於PCB版本。"
+  "boardSource": "原始 PADS 與 V3.1 Gerber 定位；功能依 Rev1.00 手冊及電路圖。下載包V1.01不等於PCB版本。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG1320220328153029&currentFolder=/products/gui-solution/gui-platform/numaker-hmi-n9h26/",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL1020220422115234&currentFolder=/products/gui-solution/gui-platform/numaker-hmi-n9h26/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL1020220422115234&currentFolder=/products/gui-solution/gui-platform/numaker-hmi-n9h26/"
+  }
 };

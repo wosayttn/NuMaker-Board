@@ -50,3 +50,4 @@ module.exports.flashingSteps = [{text:"依匹配的使用者手冊確認供電�
 module.exports.flashingNote = "設定來源為保留的板卡使用者手冊；驅動、BSP、工具與映像需另備，未進行實機認證。";
 
 module.exports.markerRefs.push("CON1","CON2","cmos.VC1","cmos.CON1","lcd.CON1","lcd.CON2","lcd.CON3","lcd.J1");
+module.exports.officialDownloads = {"manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG132025091911464523&currentFolder=/products/microcontrollers/arm-cortex-m55-mcus/m55m1-series/", "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102025092207032917&currentFolder=/products/microcontrollers/arm-cortex-m55-mcus/m55m1-series/", "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL102025092207032917&currentFolder=/products/microcontrollers/arm-cortex-m55-mcus/m55m1-series/"};

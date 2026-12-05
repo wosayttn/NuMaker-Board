@@ -237,5 +237,10 @@ module.exports = {
   "backLabel": "背面 · SD / Flash / 供電橋",
   "frontNote": "元件位置以實際V3.0 PCB為準；手冊的Codec等部分參照與本版有差異。",
   "backNote": "背面按實際翻板方向鏡射。心跳觸摸區沒有獨立元件參照，未捏造熱點；相關R60/R68~R77可由清單定位。",
-  "boardSource": "原始PADS V9.5與CAM原點25.4mm的Gerber對位；來源CAM輸出設定含雜訊，僅於記憶體略過，原檔與雜湊完整保留。"
+  "boardSource": "原始PADS V9.5與CAM原點25.4mm的Gerber對位；來源CAM輸出設定含雜訊，僅於記憶體略過，原檔與雜湊完整保留。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG0120180420144451",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL0120180420145943",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL0120180420145943"
+  }
 };

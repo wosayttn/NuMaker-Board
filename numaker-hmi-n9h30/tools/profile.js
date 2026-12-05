@@ -285,5 +285,10 @@ module.exports = {
   "backLabel": "背面 · N9H30 / SW4 / 外部接頭",
   "frontNote": "依 PADS 元件面及手冊 p.10：LCD 接頭、NAND、音訊與電源按鍵。",
   "backNote": "依手冊 p.16 的背面配置；板圖按實際翻板方向鏡射。SW4、UART0、USB0、SPI NOR 與主 CPU 都在此面。",
-  "boardSource": "原始 PADS V9.0、主板 Gerber V2.1；功能說明依 Rev2.12 手冊及 PCB 網路交叉核對。LCD 子板設計保留在原始 ZIP，本頁只定位主板。"
+  "boardSource": "原始 PADS V9.0、主板 Gerber V2.1；功能說明依 Rev2.12 手冊及 PCB 網路交叉核對。LCD 子板設計保留在原始 ZIP，本頁只定位主板。",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG1320210329155300&currentFolder=/products/microprocessors/arm9-mpus/-n9h-series/",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL1020201117191514&currentFolder=/products/microprocessors/arm9-mpus/-n9h-series/",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL1020201117191514&currentFolder=/products/microprocessors/arm9-mpus/-n9h-series/"
+  }
 };

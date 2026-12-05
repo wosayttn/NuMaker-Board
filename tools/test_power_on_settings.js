@@ -18,6 +18,10 @@ for (const [id,profile] of Object.entries(profiles)) {
   assert.ok(!fs.existsSync(path.join(boardDir,"tools/power_on_settings.js")),id+" should not retain redundant tools/power_on_settings.js wrapper");
   assert.ok(!fs.existsSync(path.join(boardDir,"tools/render_gerber.py")),id+" should not retain redundant tools/render_gerber.py wrapper");
   assert.ok(!fs.existsSync(path.join(boardDir,profile.rendering.outputDir,"lucide-icons.json")),id+" should use shared tools/lucide-icons.json");
+  for (const kind of ["manual","schematic","hardware"]) {
+    const url = profile.officialDownloads?.[kind];
+    assert.ok(typeof url === "string" && url.startsWith("https://www.nuvoton.com/"),id+" requires official Nuvoton download URL for "+kind);
+  }
   assert.ok(data.manual?.file&&data.manual.revision&&data.manual.date&&/^[a-f0-9]{64}$/.test(data.manual.sha256),id+" requires retained manual provenance");
   for (const [reference,component] of Object.entries(data.components)) {
     assert.ok(component.description?.length>30,id+" "+reference+" requires a manual-derived description");

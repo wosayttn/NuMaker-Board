@@ -180,5 +180,10 @@ module.exports = {
     "U4",
     "SW1"
   ],
-  "flashingHeading": "燒錄與偵錯接線"
+  "flashingHeading": "燒錄與偵錯接線",
+  "officialDownloads": {
+    "manual": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=UG1320210728155203",
+    "schematic": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL1020211126143351",
+    "hardware": "https://www.nuvoton.com/resource-download.jsp?tp_GUID=HL1020211126143351"
+  }
 };
