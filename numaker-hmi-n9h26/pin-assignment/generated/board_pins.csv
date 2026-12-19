@@ -1,0 +1,129 @@
+physical_pin,pin,signal,port,bit,mfp,group,net,direction,connected_to,notes,source_page,confidence
+1,GPE4,SD0_DAT2,E,4,2,sdh,SDDAT2,bidir,CON4.1 microSD,SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0,15,high
+2,GPE5,SD0_DAT3,E,5,2,sdh,SDDAT3,bidir,CON4.2 microSD,SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0,15,high
+3,GPE6,SD0_CMD,E,6,2,sdh,SDCMD,bidir,CON4.3 microSD,SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0,15,high
+4,GPE7,SD0_CLK,E,7,2,sdh,SDCLK,out,"CON4.5 microSD (via series R, net SDCLK)",SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0,15,high
+5,GPE2,SD0_DAT0,E,2,2,sdh,SDDAT0,bidir,CON4.7 microSD,SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0,15,high
+6,GPE3,SD0_DAT1,E,3,2,sdh,SDDAT1,bidir,CON4.8 microSD,SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0,15,high
+7,GPB12,LCD_DATA23,B,12,2,vpost,LVDATA23,out,CON5.9 LCM connector,LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3,15,high
+8,GPB11,LCD_DATA22,B,11,2,vpost,LVDATA22,out,CON5.10 LCM connector,LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3,15,high
+9,UD_CDET,USB_DEV_CDET,,,,,UD_DET,in,"USB device CON2 area (net UD_DET, no other endpoint in hardware-facts)","Dedicated USB device connect-detect, no MFP",15,medium
+10,VDD12,VDD12,,,,,DVDD12,,DVDD12 core rail,1.2V core supply,15,high
+11,MVDD,DVDD18,,,,,DVDD18,,DVDD18 DDR rail,DDR IO supply (MCP stacked DDR),15,high
+12,MVDD,DVDD18,,,,,DVDD18,,DVDD18 DDR rail,DDR IO supply (MCP stacked DDR),15,high
+13,GPB10,LCD_DATA21,B,10,2,vpost,LVDATA21,out,CON5.11 LCM connector,LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3,15,high
+14,GPB9,LCD_DATA20,B,9,2,vpost,LVDATA20,out,CON5.12 LCM connector,LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3,15,high
+15,GPB8,LCD_DATA19,B,8,2,vpost,LVDATA19,out,CON5.13 LCM connector,LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3,15,high
+16,GPB7,LCD_DATA18,B,7,2,vpost,LVDATA18,out,CON5.14 LCM connector,LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3,15,high
+17,GPB6,KEY_ROW3,B,6,0,gpio,GPB6,bidir,"S3/S6 row (via R, ROW3 net)","GPIO key-matrix row; alt SPDATA1=0x2/0x3, I2S_DIN=0x1",15,high
+18,GPB5,KEY_ROW2,B,5,0,gpio,GPB5,bidir,"S2/S5 row (via R, ROW2 net)","GPIO key-matrix row; alt SPDATA0=0x3, I2S_DOUT=0x1",15,high
+19,GPB4,KEY_ROW1,B,4,0,gpio,GPB4,bidir,"S1/S4 row (via R, ROW1 net)","GPIO key-matrix row; alt SFIELD=0x3, I2S_WS=0x1",15,high
+20,GPB3,KEY_COL1,B,3,0,gpio,GPB3,bidir,S1-S3 column (COL1 net),"GPIO key-matrix column; alt SVSYNC=0x3, I2S_BCLK=0x1",15,high
+21,GPB2,KEY_COL2,B,2,0,gpio,GPB2,bidir,S4-S6 column (COL2 net),"GPIO key-matrix column; alt SHSYNC=0x3, I2S_MCLK=0x1",15,high
+22,GPB1,SPI1_INT_GPIO,B,1,0,gpio,GPB1,bidir,CON6.6 SPI2UART connector,"Board signal name SPI1_INT (UM Table 2-11) is a GPIO use, not a chip alt function; alt SPCLK=0x3",15,high
+23,GPB0,GPB0_GPIO,B,0,0,gpio,GPB0,bidir,CON5.4 LCM/expansion connector (PCB),UM Table 2-4 puts GPB0 on CON5.64 and NC on CON5.4; retained PCB net is CON5.4. Alt SCLKO=0x3,15,medium
+24,XOUT,XOUT,,,,,XOUT,out,X2.3 12MHz crystal,,15,high
+25,XIN,XIN,,,,,XIN,in,X2.1 12MHz crystal,,15,high
+26,VDD33,DVDD33,,,,,DVDD33,,DVDD33 IO rail,3.3V IO supply,15,high
+27,VDD12,VDD12,,,,,DVDD12,,DVDD12 core rail,1.2V core supply,15,high
+28,UD_PLL_VDD12,DVDD12,,,,,DVDD12,,DVDD12 rail,USB device PLL/core power,15,high
+29,UD_DM,USB_DEV_DM,,,,,UD_DM,bidir,"CON2 USB device (via series R/ESD, net UD_DM)",Dedicated USB HS device D-,15,high
+30,UD_DP,USB_DEV_DP,,,,,UD_DP,bidir,"CON2 USB device (via series R/ESD, net UD_DP)",Dedicated USB HS device D+,15,high
+31,UD_VDD33,DVDD33,,,,,N17035999,,DVDD33 rail (PCB net unnamed N17035999),USB device PHY 3.3V power; UM Table 2-11: UD_VDD33_TRV=DVDD33,16,medium
+32,UD_REXT,UD_REXT,,,,,UD_REXT,in,External resistor to GND (net UD_REXT),12.1k reference resistor (TRM pin description),16,high
+33,ADC_VDD33,AVDD33,,,,,AVDD33,,AVDD33 analog rail,SAR-ADC power,16,high
+34,GPG14,TP_XM,G,14,0,adc,TP_XM,in,CON5.43 touch XM,"Analog touch pad; keep MFP 0x0 and ShrPin_TOUCH TP_AEN=1 (reset default). Alt SDIO=0x1, SPI1=0x2",16,high
+35,GPG15,TP_YM,G,15,0,adc,TP_YM,in,CON5.44 touch YM,"Analog touch pad; keep MFP 0x0 and ShrPin_TOUCH TP_AEN=1 (reset default). Alt SDIO=0x1, SPI1=0x2",16,high
+36,GPG13,TP_XP,G,13,0,adc,TP_XP,in,CON5.41 touch XP,"Analog touch pad; keep MFP 0x0 and ShrPin_TOUCH TP_AEN=1 (reset default). Alt SDIO=0x1, SPI1=0x2",16,high
+37,GPG12,TP_YP,G,12,0,adc,TP_YP,in,CON5.46 touch YP,"Analog touch pad; keep MFP 0x0 and ShrPin_TOUCH TP_AEN=1 (reset default). Alt SDIO=0x1, SPI1=0x2",16,high
+38,GPG7,ADC_VSENSE,G,7,0,adc,VSENSE,in,CON5.42 VSENSE,"SAR AIN3 / 5-wire touch VSENSE analog; ShrPin_AUDIO AIN3_AEN=1 reset default. UM also lists TP7, retained PCB has no TP7",16,high
+39,GPG9,ADC_AHS_AIN1,G,9,0,adc,GPG9,in,CON5.51 (PCB net GPG9),"SAR AHS/AIN1 analog; ShrPin_TOUCH SAR_AHS_AEN=1 reset default. UM Table 2-11 says PAD1/CON5.42 area, PCB routes it to CON5.51",16,medium
+40,GPG8,ADC_AIN2,G,8,0,adc,GPG8,in,CON5.38 (PCB net GPG8),"SAR AIN2 analog; ShrPin_AUDIO AIN2_AEN=1 reset default. UM lists TP8, retained PCB has no TP8 and routes GPG8 to CON5.38",16,medium
+41,ADC_VSS33,AGND,,,,,AGND,,AGND,SAR-ADC ground,16,high
+42,UH_REXT,UH_REXT,,,,,UH_REXT,in,External resistor to GND (net UH_REXT),12.1k reference resistor (TRM pin description),16,high
+43,UH_VDD33,DVDD33,,,,,N16254724,,DVDD33 rail (PCB net unnamed N16254724),USB host PHY 3.3V power per UM Table 2-11 (UH_VDD33),16,medium
+44,UH_DP,USB_HOST_DP,,,,,UH_DP,bidir,"CON1 USB host Type-A (via series R/ESD, net UH_DP)",Dedicated USB HS host D+,16,high
+45,UH_DM,USB_HOST_DM,,,,,UH_DM,bidir,"CON1 USB host Type-A (via series R/ESD, net UH_DM)",Dedicated USB HS host D-,16,high
+46,UH_VDD12,DVDD12A,,,,,DVDD12A,,DVDD12A rail,USB host core/PLL power,16,high
+47,GPB13,I2C_SCL,B,13,2,i2c,ISCLK,out,CON5.49 ISCLK (PCB),ISCK is MFP 0x2/0x3 (TRM GPBFUN1). UM Table 2-4 puts GPB13 on CON5.54; retained PCB net ISCLK is CON5.49,16,medium
+48,GPB14,I2C_SDA,B,14,2,i2c,ISDATA,bidir,CON5.50 ISDATA (PCB),ISDA is MFP 0x2/0x3; 0x1 is LMVSYNC. UM Table 2-4 puts GPB14 on CON5.53; retained PCB net ISDATA is CON5.50,16,medium
+49,GPA1,SD0_CD,A,1,2,sdh,SDCD,in,CON4.9 microSD card detect (net SDCD),"SD_CD is MFP 0x2 on GPA1 (TRM GPAFUN0), not GPIO",16,high
+50,GPA0,PA_EN,A,0,0,gpio,GPA0,out,Audio power amplifier U10 CE (via R; PCB nets GPA0 / PA_EN),"GPIO audio PA enable. Alt SD_WP=0x2, LVDE=0x4 must not be selected",16,high
+51,RST,RESET,,,,,NRST,in,"S8 reset key / CON6.5 / CON7.15 (via R, net NRST)","System reset, low active; no MFP",16,high
+52,GPA3,LCD_CS,A,3,0,gpio,GPA3,out,CON5.3 LCS,"GPIO LCD chip-select (UM: LCS). Alt KPI_SI0=0x1, UHL_DP0=0x3",16,high
+53,GPC0,LCD_DATA0,C,0,2,vpost,LVDATA0,out,CON5.32 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN0/1),16,high
+54,GPC1,LCD_DATA1,C,1,2,vpost,LVDATA1,out,CON5.31 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN0/1),16,high
+55,GPC2,LCD_DATA2,C,2,2,vpost,LVDATA2,out,CON5.30 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN0/1),16,high
+56,GPC3,LCD_DATA3,C,3,2,vpost,LVDATA3,out,CON5.29 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN0/1),16,high
+57,GPC4,LCD_DATA4,C,4,2,vpost,LVDATA4,out,CON5.28 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN0/1),16,high
+58,GPC5,LCD_DATA5,C,5,2,vpost,LVDATA5,out,CON5.27 LCM connector,"LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG8 power-on strap, sampled at reset",16,high
+59,GPC6,LCD_DATA6,C,6,2,vpost,LVDATA6,out,CON5.26 LCM connector,"LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG9 power-on strap, sampled at reset",16,high
+60,GPC7,LCD_DATA7,C,7,2,vpost,LVDATA7,out,CON5.25 LCM connector,"LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG10 power-on strap, sampled at reset",16,high
+61,GPC8,LCD_DATA8,C,8,2,vpost,LVDATA8,out,CON5.24 LCM connector,"LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG11 power-on strap, sampled at reset",16,high
+62,GPC9,LCD_DATA9,C,9,2,vpost,LVDATA9,out,CON5.23 LCM connector,"LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG12 power-on strap, sampled at reset",17,high
+63,GPC10,LCD_DATA10,C,10,2,vpost,LVDATA10,out,CON5.22 LCM connector,"LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG13 power-on strap, sampled at reset",17,high
+64,VSS,GND,,,,,GND,,GND,Ground,17,high
+65,VDD33,DVDD33,,,,,DVDD33,,DVDD33 IO rail,3.3V IO supply,17,high
+66,GPC11,LCD_DATA11,C,11,2,vpost,LVDATA11,out,CON5.21 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN1),17,high
+67,GPC12,LCD_DATA12,C,12,2,vpost,LVDATA12,out,CON5.20 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN1),17,high
+68,GPC13,LCD_DATA13,C,13,2,vpost,LVDATA13,out,CON5.19 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN1),17,high
+69,GPC14,LCD_DATA14,C,14,2,vpost,LVDATA14,out,CON5.18 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN1),17,high
+70,GPC15,LCD_DATA15,C,15,2,vpost,LVDATA15,out,CON5.17 LCM connector,LVDATA is MFP 0x2 (TRM GPCFUN1),17,high
+71,GPE0,LCD_DATA16,E,0,2,vpost,LVDATA16,out,CON5.16 LCM connector,LVDATA16 MFP 0x2; alt SPI0_D2=0x3 (quad SPI data2 is taken from GPE8 on this board),17,high
+72,GPE1,LCD_DATA17,E,1,2,vpost,LVDATA17,out,CON5.15 LCM connector,LVDATA17 MFP 0x2; alt SPI0_D3=0x3 (quad SPI data3 is taken from GPE9 on this board),17,high
+73,GPD11,LCD_DEN,D,11,2,vpost,LVDE,out,CON5.5 LVDE,LVDE MFP 0x2/0x3 (TRM GPDFUN1),17,high
+74,GPD10,LCD_VSYNC,D,10,2,vpost,LVSYNC,out,CON5.6 LVSYNC,LVSYNC MFP 0x2/0x3,17,high
+75,GPD9,LCD_HSYNC,D,9,2,vpost,LHSYNC,out,CON5.7 LHSYNC,LHSYNC MFP 0x2/0x3,17,high
+76,GPB15,LCD_PCLK,B,15,2,vpost,LPCLK,out,CON5.8 LPCLK,LPCLK MFP 0x2/0x3 (TRM GPBFUN1),17,high
+77,GPD4,JTAG_TRST,D,4,3,jtag,TRST,bidir,CON7.3,TRST MFP 0x3; GPDFUN0 reset 0x00033333 already selects JTAG on GPD0-4,17,high
+78,GPD3,JTAG_TDO,D,3,3,jtag,TDO,bidir,CON7.13,TDO MFP 0x3 (reset default),17,high
+79,GPD2,JTAG_TDI,D,2,3,jtag,TDI,bidir,CON7.5,TDI MFP 0x3 (reset default),17,high
+80,GPD1,JTAG_TMS,D,1,3,jtag,TMS,bidir,CON7.7,TMS MFP 0x3 (reset default),17,high
+81,GPD0,JTAG_TCK,D,0,3,jtag,TCK,bidir,CON7.9 and CON5.37 (LCD PWM pin),"TCK MFP 0x3 (reset default). UM Table 2-11 also lists Back Light Dim: PWM0 is MFP 0x2 on this pin, selecting it loses JTAG TCK; board default here keeps JTAG",17,medium
+82,VDD12,VDD12,,,,,DVDD12,,DVDD12 core rail,1.2V core supply,17,high
+83,MVDD,DVDD18,,,,,DVDD18,,DVDD18 DDR rail,DDR IO supply,17,high
+84,MVDD,DVDD18,,,,,DVDD18,,DVDD18 DDR rail,DDR IO supply,17,high
+85,GPG3,SPI1_CS0,G,3,2,spi,GPG3,bidir,CON6.7 SPI2UART connector,SPI1 is MFP 0x2 on GPG2-5 (TRM GPGFUN0). These pads are TVDAC-shared: ShrPin_TVDAC SMTVDAC_AEN (reset 1=analog) must be cleared for digital SPI1; gen_pins.py does not write ShrPin_TVDAC,17,high
+86,GPG5,SPI1_DO,G,5,2,spi,GPG5,bidir,CON6.8 SPI2UART connector,SPI1 is MFP 0x2 on GPG2-5 (TRM GPGFUN0). These pads are TVDAC-shared: ShrPin_TVDAC SMTVDAC_AEN (reset 1=analog) must be cleared for digital SPI1; gen_pins.py does not write ShrPin_TVDAC,17,high
+87,GPG4,SPI1_DI,G,4,2,spi,GPG4,bidir,CON6.10 SPI2UART connector,SPI1 is MFP 0x2 on GPG2-5 (TRM GPGFUN0). These pads are TVDAC-shared: ShrPin_TVDAC SMTVDAC_AEN (reset 1=analog) must be cleared for digital SPI1; gen_pins.py does not write ShrPin_TVDAC,17,high
+88,GPG2,SPI1_CLK,G,2,2,spi,GPG2,bidir,CON6.9 SPI2UART connector,SPI1 is MFP 0x2 on GPG2-5 (TRM GPGFUN0). These pads are TVDAC-shared: ShrPin_TVDAC SMTVDAC_AEN (reset 1=analog) must be cleared for digital SPI1; gen_pins.py does not write ShrPin_TVDAC,17,high
+89,VDD33,DVDD33,,,,,N16251784,,DVDD33 rail (PCB net unnamed N16251784),TVDAC analog 3.3V (UM: TVDAC_AVD33=DVDD33),17,medium
+90,RTC_VDD,RTCVDD33,,,,,RTCVDD33,,TP4 / RTC 3.3V rail,RTC power,17,high
+91,RTC_RPWR,PWR_EN,,,,,PWR_EN,out,TP3,RTC power enable output,17,high
+92,RTC_RWAKE,RTC_WAKE,,,,,RTC_WAKE,in,S7 RTC wakeup key,"RTC wakeup, low active",17,high
+93,RTC_XIN,RTC_XIN,,,,,RTC_XIN,in,X1.1 32.768kHz crystal,,17,high
+94,RTC_XOUT,RTC_XOUT,,,,,RTC_XOUT,out,X1.2 32.768kHz crystal,,18,high
+95,MIC_BIAS,MIC_BIAS,,,,,MIC_BIAS,out,"M1 microphone bias (via R/C, net MIC_BIAS)",Audio ADC mic bias; ShrPin_AUDIO defaults apply,18,high
+96,VMID,ADC_MID,,,,,ADC_MID,in,Mid-rail capacitor to AGND (net ADC_MID),Audio DAC/ADC mid-rail reference,18,high
+97,MIC_IN_P,MIC_P,,,,,MIC_P,in,"M1.1 microphone (via C/R, net MIC_P)",Audio ADC mic input +,18,high
+98,MIC_IN_M,MIC_N,,,,,MIC_N,in,"M1.2 microphone (via C/R, net MIC_N)",Audio ADC mic input -,18,high
+99,ADAC_AVDD33,AVDD33,,,,,N16251482,,AVDD33 rail (PCB net unnamed N16251482),Audio DAC analog power (UM Table 2-11),18,medium
+100,ADAC_HPVSS33,AGND,,,,,AGND,,AGND,Audio DAC/headphone analog ground,18,high
+101,ADAC_HPOUT_R,RHPOUT,,,,,RHPOUT,out,"J2 speaker via U10 amplifier (via C/R, net RHPOUT)",Headphone right output,18,high
+102,ADAC_HPOUT_L,LHPOUT,,,,,LHPOUT,out,"J2 speaker via U10 amplifier (via C/R, net LHPOUT)",Headphone left output,18,high
+103,ADAC_HPVDD33,AVDD33,,,,,N17034252,,AVDD33 rail (PCB net unnamed N17034252),Headphone analog power (UM Table 2-11),18,medium
+104,GPA10,UART0_TXD,A,10,3,uart,URTX,out,U8.11 RS-232 transceiver to CON8 DB9,"URTXD is MFP 0x3 on GPA10 (TRM GPAFUN1), not 0x1/0x2",18,high
+105,GPA11,UART0_RXD,A,11,3,uart,URRX,in,U8.12 RS-232 transceiver from CON8 DB9,URRXD is MFP 0x3 on GPA11 (TRM GPAFUN1),18,high
+106,VDD12,VDD12,,,,,DVDD12,,DVDD12 core rail,1.2V core supply,18,high
+107,ND0,CHIPCFG0_BOOT,,,,,ND0,in,JP1.1 boot jumper (net ND0),"ND0/CHIPCFG0 power-on strap: JP1 short=USB recovery, open=normal SD->SPI->USB boot. No GPIO/MFP field in TRM GPxFUN tables",18,high
+108,ND1,ND1_CHIPCFG1,,,,,,bidir,,"ND1/CHIPCFG1 strap, UM says pull-low; no PCB net in hardware-facts. No GPIO/MFP field",18,medium
+109,ND2,ND2_CHIPCFG2,,,,,,bidir,,"ND2/CHIPCFG2 strap, UM says pull-low; no PCB net in hardware-facts. No GPIO/MFP field",18,medium
+110,GPE12,ND3_CHIPCFG3,E,12,0,gpio,,bidir,,"ND3/CHIPCFG3 strap; GPE12 has an MFP field but no GPIO function (0x0/0x2/0x3=ND3, 0x1=SDDAT2[3]). No PCB net; UM Table 2-11 puts it on JP2.1 but retained PCB JP2.1 is GPA12 (pin 111)",18,low
+111,GPA12,GPA12_GPIO,A,12,2,gpio,GPA12,bidir,JP2.1 expansion header,GPIO expansion on JP2.1 (PCB). GPIO is MFP 0x2 here; 0x0/0x1/0x3 select ND4. Also CHIPCFG4 power-on strap,18,high
+112,GPA13,GPA13_GPIO,A,13,2,gpio,GPA13,bidir,JP2.3 expansion header,GPIO expansion on JP2.3 (PCB). GPIO is MFP 0x2 here; 0x0/0x1/0x3 select ND5. Also CHIPCFG5 power-on strap,18,high
+113,GPA14,GPA14_GPIO,A,14,2,gpio,GPA14,bidir,JP2.5 expansion header,GPIO expansion on JP2.5 (PCB). GPIO is MFP 0x2 here; 0x0/0x1/0x3 select ND6. Also CHIPCFG6 power-on strap,18,high
+114,GPA15,GPA15_GPIO,A,15,2,gpio,GPA15,bidir,JP2.7 expansion header,"GPIO expansion on JP2.7 (PCB). GPIO is MFP 0x2 here; 0x0/0x1/0x3 select ND7. Also CHIPCFG7 power-on strap; UM JP2 table lists pin 7 as GPA14 and no GPA15, retained PCB JP2.7 net is GPA15",18,medium
+115,GPD6,USBH_OV_FLAG,D,6,1,usbh,NBUSY1,in,"USB host power switch fault (via R, net NBUSY1, no other endpoint in hardware-facts)",OV_FLAG is MFP 0x1 on GPD6 (TRM GPDFUN0); NBUSY1 alt is 0x2/0x3 and is the PCB net name. UM Table 2-11 lists NBUSY1_/OV_FLAG for USB host; J1 power-enable text citing GPD6/pin115 disagrees with PCB (J1.3 is pin 116),18,medium
+116,GPD5,USBH_PWEN_GPIO,D,5,0,usbh,NBUSY0,out,J1.3 USB host power select (net NBUSY0),"GPIO output enabling USB host power when J1 2-3 shorted. Chip USB_PWEN function is on GPE9 MFP 0x1, not GPD5; GPD5 alt NBUSY0=0x2/0x3 must not be selected",18,medium
+117,GPD8,GPD8_GPIO,D,8,0,gpio,GPD8,bidir,JP2.4 expansion header,"GPIO; alt NWR=0x2/0x3, SDCMD2=0x1",18,high
+118,GPD7,GPD7_GPIO,D,7,0,gpio,GPD7,bidir,JP2.2 expansion header,"GPIO; alt NRE=0x2/0x3, SDCLK2=0x1",18,high
+119,GPE11,GPE11_GPIO,E,11,0,gpio,GPE11,bidir,JP2.8 expansion header,GPIO; alt NCLE=0x2/0x3,18,high
+120,GPE10,GPE10_GPIO,E,10,0,gpio,GPE10,bidir,JP2.6 expansion header,GPIO; alt NALE=0x2/0x3,18,high
+121,GPE9,SPI0_D3,E,9,4,spi,NCS1,bidir,U6/U7 SPI flash IO3 (via R; PCB nets NCS1 / IO3),"SPI0_D3 quad data is MFP 0x4 on GPE9 (TRM GPEFUN1); 0x1 is USB_PWEN, 0x2/0x3 NCS1. UM Table 2-11 lists SPI0_D3; series element not in hardware-facts",18,medium
+122,GPE8,SPI0_D2,E,8,4,spi,NCS0,bidir,U6/U7 SPI flash IO2 (via R; PCB nets NCS0 / IO2),SPI0_D2 quad data is MFP 0x4 on GPE8; 0x2/0x3 is NCS0. UM Table 2-11 lists SPI0_D2; series element not in hardware-facts,18,medium
+123,VDD33,DVDD33,,,,,DVDD33,,DVDD33 IO rail,3.3V IO supply,18,high
+124,GPD14,SPI0_DI_D1,D,14,2,spi,SPIDI,bidir,U7.2/U6.8 SPI flash DI,SPI0_DI (quad D1) MFP 0x2 (TRM GPDFUN1),18,high
+125,GPD13,SPI0_CS0,D,13,2,spi,SPICS,out,U7.1/U6.7 SPI flash CS,SPI0_CS0 MFP 0x2/0x3; 0x1 is PWM1,18,high
+126,GPD15,SPI0_DO_D0,D,15,2,spi,SPIDO,bidir,U7.5/U6.15 SPI flash DO,SPI0_DO (quad D0) MFP 0x2,19,high
+127,GPD12,SPI0_CLK,D,12,2,spi,SPICLK,out,U7.6/U6.16 SPI flash CLK,SPI0_CLK MFP 0x2/0x3; 0x1 is PWM0,19,high
+128,VSS,GND,,,,,GND,,GND,Ground,19,high

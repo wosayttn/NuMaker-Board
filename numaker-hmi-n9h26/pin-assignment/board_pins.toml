@@ -1,0 +1,1715 @@
+# NuMaker-HMI-N9H26 pin assignment: single source of truth.
+# Physical pin/net: retained PCB build-data/hardware-facts.json (U9, LQFP128, PCB V3.1).
+# Board function: UM_NuMaker-HMI-N9H26_User_Manual_EN_Rev1.00.pdf Table 2-11 (pp.15-19)
+#   + connector tables + schematics (pp.23-29), reconciled against PCB nets (PCB wins).
+# MFP nibble values: N9H26 TRM Rev V1.01 (2018-09-10) GPxFUN0/1 registers, pp.76-93,123-126.
+#   N9H26 has no SYS_GPx_MFPL/MFPH; registers are GPAFUN0/1..GPGFUN0/1 (GCR_BA+0x80..0xEC),
+#   FUN0 = bits 0-7, FUN1 = bits 8-15, one nibble per pin. Values are per-pin, NOT a
+#   function-group code: e.g. UART0=0x3, SD0/LCD/SPI=0x2, JTAG=0x3, SPI0 quad D2/D3=0x4,
+#   GPA12-15 GPIO=0x2 (0x0=ND), GPE12 has no GPIO at all.
+# Regenerate: python3 gen_pins.py board_pins.toml --format all
+
+[board]
+name = "NuMaker-HMI-N9H26"
+mcu = "N9H26K61N"
+package = "LQFP128"
+schematic = "UM_NuMaker-HMI-N9H26_User_Manual_EN_Rev1.00.pdf"
+revision = "UM Rev1.00, PCB V3.1"
+
+[[pins]]
+physical_pin = 1
+pin = "GPE4"
+signal = "SD0_DAT2"
+port = "E"
+bit = 4
+mfp = 0x2
+group = "sdh"
+net = "SDDAT2"
+direction = "bidir"
+connected_to = "CON4.1 microSD"
+notes = "SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 2
+pin = "GPE5"
+signal = "SD0_DAT3"
+port = "E"
+bit = 5
+mfp = 0x2
+group = "sdh"
+net = "SDDAT3"
+direction = "bidir"
+connected_to = "CON4.2 microSD"
+notes = "SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 3
+pin = "GPE6"
+signal = "SD0_CMD"
+port = "E"
+bit = 6
+mfp = 0x2
+group = "sdh"
+net = "SDCMD"
+direction = "bidir"
+connected_to = "CON4.3 microSD"
+notes = "SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 4
+pin = "GPE7"
+signal = "SD0_CLK"
+port = "E"
+bit = 7
+mfp = 0x2
+group = "sdh"
+net = "SDCLK"
+direction = "out"
+connected_to = "CON4.5 microSD (via series R, net SDCLK)"
+notes = "SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 5
+pin = "GPE2"
+signal = "SD0_DAT0"
+port = "E"
+bit = 2
+mfp = 0x2
+group = "sdh"
+net = "SDDAT0"
+direction = "bidir"
+connected_to = "CON4.7 microSD"
+notes = "SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 6
+pin = "GPE3"
+signal = "SD0_DAT1"
+port = "E"
+bit = 3
+mfp = 0x2
+group = "sdh"
+net = "SDDAT1"
+direction = "bidir"
+connected_to = "CON4.8 microSD"
+notes = "SD0 function is MFP 0x2 on GPE2-7 (TRM GPEFUN0); 0x3 also decodes SD0"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 7
+pin = "GPB12"
+signal = "LCD_DATA23"
+port = "B"
+bit = 12
+mfp = 0x2
+group = "vpost"
+net = "LVDATA23"
+direction = "out"
+connected_to = "CON5.9 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 8
+pin = "GPB11"
+signal = "LCD_DATA22"
+port = "B"
+bit = 11
+mfp = 0x2
+group = "vpost"
+net = "LVDATA22"
+direction = "out"
+connected_to = "CON5.10 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 9
+pin = "UD_CDET"
+signal = "USB_DEV_CDET"
+net = "UD_DET"
+direction = "in"
+connected_to = "USB device CON2 area (net UD_DET, no other endpoint in hardware-facts)"
+notes = "Dedicated USB device connect-detect, no MFP"
+source_page = 15
+confidence = "medium"
+
+[[pins]]
+physical_pin = 10
+pin = "VDD12"
+signal = "VDD12"
+net = "DVDD12"
+connected_to = "DVDD12 core rail"
+notes = "1.2V core supply"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 11
+pin = "MVDD"
+signal = "DVDD18"
+net = "DVDD18"
+connected_to = "DVDD18 DDR rail"
+notes = "DDR IO supply (MCP stacked DDR)"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 12
+pin = "MVDD"
+signal = "DVDD18"
+net = "DVDD18"
+connected_to = "DVDD18 DDR rail"
+notes = "DDR IO supply (MCP stacked DDR)"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 13
+pin = "GPB10"
+signal = "LCD_DATA21"
+port = "B"
+bit = 10
+mfp = 0x2
+group = "vpost"
+net = "LVDATA21"
+direction = "out"
+connected_to = "CON5.11 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 14
+pin = "GPB9"
+signal = "LCD_DATA20"
+port = "B"
+bit = 9
+mfp = 0x2
+group = "vpost"
+net = "LVDATA20"
+direction = "out"
+connected_to = "CON5.12 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 15
+pin = "GPB8"
+signal = "LCD_DATA19"
+port = "B"
+bit = 8
+mfp = 0x2
+group = "vpost"
+net = "LVDATA19"
+direction = "out"
+connected_to = "CON5.13 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 16
+pin = "GPB7"
+signal = "LCD_DATA18"
+port = "B"
+bit = 7
+mfp = 0x2
+group = "vpost"
+net = "LVDATA18"
+direction = "out"
+connected_to = "CON5.14 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPBFUN0/1); SPDATA alt is 0x3"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 17
+pin = "GPB6"
+signal = "KEY_ROW3"
+port = "B"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "GPB6"
+direction = "bidir"
+connected_to = "S3/S6 row (via R, ROW3 net)"
+notes = "GPIO key-matrix row; alt SPDATA1=0x2/0x3, I2S_DIN=0x1"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 18
+pin = "GPB5"
+signal = "KEY_ROW2"
+port = "B"
+bit = 5
+mfp = 0x0
+group = "gpio"
+net = "GPB5"
+direction = "bidir"
+connected_to = "S2/S5 row (via R, ROW2 net)"
+notes = "GPIO key-matrix row; alt SPDATA0=0x3, I2S_DOUT=0x1"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 19
+pin = "GPB4"
+signal = "KEY_ROW1"
+port = "B"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = "GPB4"
+direction = "bidir"
+connected_to = "S1/S4 row (via R, ROW1 net)"
+notes = "GPIO key-matrix row; alt SFIELD=0x3, I2S_WS=0x1"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 20
+pin = "GPB3"
+signal = "KEY_COL1"
+port = "B"
+bit = 3
+mfp = 0x0
+group = "gpio"
+net = "GPB3"
+direction = "bidir"
+connected_to = "S1-S3 column (COL1 net)"
+notes = "GPIO key-matrix column; alt SVSYNC=0x3, I2S_BCLK=0x1"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 21
+pin = "GPB2"
+signal = "KEY_COL2"
+port = "B"
+bit = 2
+mfp = 0x0
+group = "gpio"
+net = "GPB2"
+direction = "bidir"
+connected_to = "S4-S6 column (COL2 net)"
+notes = "GPIO key-matrix column; alt SHSYNC=0x3, I2S_MCLK=0x1"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 22
+pin = "GPB1"
+signal = "SPI1_INT_GPIO"
+port = "B"
+bit = 1
+mfp = 0x0
+group = "gpio"
+net = "GPB1"
+direction = "bidir"
+connected_to = "CON6.6 SPI2UART connector"
+notes = "Board signal name SPI1_INT (UM Table 2-11) is a GPIO use, not a chip alt function; alt SPCLK=0x3"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 23
+pin = "GPB0"
+signal = "GPB0_GPIO"
+port = "B"
+bit = 0
+mfp = 0x0
+group = "gpio"
+net = "GPB0"
+direction = "bidir"
+connected_to = "CON5.4 LCM/expansion connector (PCB)"
+notes = "UM Table 2-4 puts GPB0 on CON5.64 and NC on CON5.4; retained PCB net is CON5.4. Alt SCLKO=0x3"
+source_page = 15
+confidence = "medium"
+
+[[pins]]
+physical_pin = 24
+pin = "XOUT"
+signal = "XOUT"
+net = "XOUT"
+direction = "out"
+connected_to = "X2.3 12MHz crystal"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 25
+pin = "XIN"
+signal = "XIN"
+net = "XIN"
+direction = "in"
+connected_to = "X2.1 12MHz crystal"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 26
+pin = "VDD33"
+signal = "DVDD33"
+net = "DVDD33"
+connected_to = "DVDD33 IO rail"
+notes = "3.3V IO supply"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 27
+pin = "VDD12"
+signal = "VDD12"
+net = "DVDD12"
+connected_to = "DVDD12 core rail"
+notes = "1.2V core supply"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 28
+pin = "UD_PLL_VDD12"
+signal = "DVDD12"
+net = "DVDD12"
+connected_to = "DVDD12 rail"
+notes = "USB device PLL/core power"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 29
+pin = "UD_DM"
+signal = "USB_DEV_DM"
+net = "UD_DM"
+direction = "bidir"
+connected_to = "CON2 USB device (via series R/ESD, net UD_DM)"
+notes = "Dedicated USB HS device D-"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 30
+pin = "UD_DP"
+signal = "USB_DEV_DP"
+net = "UD_DP"
+direction = "bidir"
+connected_to = "CON2 USB device (via series R/ESD, net UD_DP)"
+notes = "Dedicated USB HS device D+"
+source_page = 15
+confidence = "high"
+
+[[pins]]
+physical_pin = 31
+pin = "UD_VDD33"
+signal = "DVDD33"
+net = "N17035999"
+connected_to = "DVDD33 rail (PCB net unnamed N17035999)"
+notes = "USB device PHY 3.3V power; UM Table 2-11: UD_VDD33_TRV=DVDD33"
+source_page = 16
+confidence = "medium"
+
+[[pins]]
+physical_pin = 32
+pin = "UD_REXT"
+signal = "UD_REXT"
+net = "UD_REXT"
+direction = "in"
+connected_to = "External resistor to GND (net UD_REXT)"
+notes = "12.1k reference resistor (TRM pin description)"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 33
+pin = "ADC_VDD33"
+signal = "AVDD33"
+net = "AVDD33"
+connected_to = "AVDD33 analog rail"
+notes = "SAR-ADC power"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 34
+pin = "GPG14"
+signal = "TP_XM"
+port = "G"
+bit = 14
+mfp = 0x0
+group = "adc"
+net = "TP_XM"
+direction = "in"
+connected_to = "CON5.43 touch XM"
+notes = "Analog touch pad; keep MFP 0x0 and ShrPin_TOUCH TP_AEN=1 (reset default). Alt SDIO=0x1, SPI1=0x2"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 35
+pin = "GPG15"
+signal = "TP_YM"
+port = "G"
+bit = 15
+mfp = 0x0
+group = "adc"
+net = "TP_YM"
+direction = "in"
+connected_to = "CON5.44 touch YM"
+notes = "Analog touch pad; keep MFP 0x0 and ShrPin_TOUCH TP_AEN=1 (reset default). Alt SDIO=0x1, SPI1=0x2"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 36
+pin = "GPG13"
+signal = "TP_XP"
+port = "G"
+bit = 13
+mfp = 0x0
+group = "adc"
+net = "TP_XP"
+direction = "in"
+connected_to = "CON5.41 touch XP"
+notes = "Analog touch pad; keep MFP 0x0 and ShrPin_TOUCH TP_AEN=1 (reset default). Alt SDIO=0x1, SPI1=0x2"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 37
+pin = "GPG12"
+signal = "TP_YP"
+port = "G"
+bit = 12
+mfp = 0x0
+group = "adc"
+net = "TP_YP"
+direction = "in"
+connected_to = "CON5.46 touch YP"
+notes = "Analog touch pad; keep MFP 0x0 and ShrPin_TOUCH TP_AEN=1 (reset default). Alt SDIO=0x1, SPI1=0x2"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 38
+pin = "GPG7"
+signal = "ADC_VSENSE"
+port = "G"
+bit = 7
+mfp = 0x0
+group = "adc"
+net = "VSENSE"
+direction = "in"
+connected_to = "CON5.42 VSENSE"
+notes = "SAR AIN3 / 5-wire touch VSENSE analog; ShrPin_AUDIO AIN3_AEN=1 reset default. UM also lists TP7, retained PCB has no TP7"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 39
+pin = "GPG9"
+signal = "ADC_AHS_AIN1"
+port = "G"
+bit = 9
+mfp = 0x0
+group = "adc"
+net = "GPG9"
+direction = "in"
+connected_to = "CON5.51 (PCB net GPG9)"
+notes = "SAR AHS/AIN1 analog; ShrPin_TOUCH SAR_AHS_AEN=1 reset default. UM Table 2-11 says PAD1/CON5.42 area, PCB routes it to CON5.51"
+source_page = 16
+confidence = "medium"
+
+[[pins]]
+physical_pin = 40
+pin = "GPG8"
+signal = "ADC_AIN2"
+port = "G"
+bit = 8
+mfp = 0x0
+group = "adc"
+net = "GPG8"
+direction = "in"
+connected_to = "CON5.38 (PCB net GPG8)"
+notes = "SAR AIN2 analog; ShrPin_AUDIO AIN2_AEN=1 reset default. UM lists TP8, retained PCB has no TP8 and routes GPG8 to CON5.38"
+source_page = 16
+confidence = "medium"
+
+[[pins]]
+physical_pin = 41
+pin = "ADC_VSS33"
+signal = "AGND"
+net = "AGND"
+connected_to = "AGND"
+notes = "SAR-ADC ground"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 42
+pin = "UH_REXT"
+signal = "UH_REXT"
+net = "UH_REXT"
+direction = "in"
+connected_to = "External resistor to GND (net UH_REXT)"
+notes = "12.1k reference resistor (TRM pin description)"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 43
+pin = "UH_VDD33"
+signal = "DVDD33"
+net = "N16254724"
+connected_to = "DVDD33 rail (PCB net unnamed N16254724)"
+notes = "USB host PHY 3.3V power per UM Table 2-11 (UH_VDD33)"
+source_page = 16
+confidence = "medium"
+
+[[pins]]
+physical_pin = 44
+pin = "UH_DP"
+signal = "USB_HOST_DP"
+net = "UH_DP"
+direction = "bidir"
+connected_to = "CON1 USB host Type-A (via series R/ESD, net UH_DP)"
+notes = "Dedicated USB HS host D+"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 45
+pin = "UH_DM"
+signal = "USB_HOST_DM"
+net = "UH_DM"
+direction = "bidir"
+connected_to = "CON1 USB host Type-A (via series R/ESD, net UH_DM)"
+notes = "Dedicated USB HS host D-"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 46
+pin = "UH_VDD12"
+signal = "DVDD12A"
+net = "DVDD12A"
+connected_to = "DVDD12A rail"
+notes = "USB host core/PLL power"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 47
+pin = "GPB13"
+signal = "I2C_SCL"
+port = "B"
+bit = 13
+mfp = 0x2
+group = "i2c"
+net = "ISCLK"
+direction = "out"
+connected_to = "CON5.49 ISCLK (PCB)"
+notes = "ISCK is MFP 0x2/0x3 (TRM GPBFUN1). UM Table 2-4 puts GPB13 on CON5.54; retained PCB net ISCLK is CON5.49"
+source_page = 16
+confidence = "medium"
+
+[[pins]]
+physical_pin = 48
+pin = "GPB14"
+signal = "I2C_SDA"
+port = "B"
+bit = 14
+mfp = 0x2
+group = "i2c"
+net = "ISDATA"
+direction = "bidir"
+connected_to = "CON5.50 ISDATA (PCB)"
+notes = "ISDA is MFP 0x2/0x3; 0x1 is LMVSYNC. UM Table 2-4 puts GPB14 on CON5.53; retained PCB net ISDATA is CON5.50"
+source_page = 16
+confidence = "medium"
+
+[[pins]]
+physical_pin = 49
+pin = "GPA1"
+signal = "SD0_CD"
+port = "A"
+bit = 1
+mfp = 0x2
+group = "sdh"
+net = "SDCD"
+direction = "in"
+connected_to = "CON4.9 microSD card detect (net SDCD)"
+notes = "SD_CD is MFP 0x2 on GPA1 (TRM GPAFUN0), not GPIO"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 50
+pin = "GPA0"
+signal = "PA_EN"
+port = "A"
+bit = 0
+mfp = 0x0
+group = "gpio"
+net = "GPA0"
+direction = "out"
+connected_to = "Audio power amplifier U10 CE (via R; PCB nets GPA0 / PA_EN)"
+notes = "GPIO audio PA enable. Alt SD_WP=0x2, LVDE=0x4 must not be selected"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 51
+pin = "RST"
+signal = "RESET"
+net = "NRST"
+direction = "in"
+connected_to = "S8 reset key / CON6.5 / CON7.15 (via R, net NRST)"
+notes = "System reset, low active; no MFP"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 52
+pin = "GPA3"
+signal = "LCD_CS"
+port = "A"
+bit = 3
+mfp = 0x0
+group = "gpio"
+net = "GPA3"
+direction = "out"
+connected_to = "CON5.3 LCS"
+notes = "GPIO LCD chip-select (UM: LCS). Alt KPI_SI0=0x1, UHL_DP0=0x3"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 53
+pin = "GPC0"
+signal = "LCD_DATA0"
+port = "C"
+bit = 0
+mfp = 0x2
+group = "vpost"
+net = "LVDATA0"
+direction = "out"
+connected_to = "CON5.32 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1)"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 54
+pin = "GPC1"
+signal = "LCD_DATA1"
+port = "C"
+bit = 1
+mfp = 0x2
+group = "vpost"
+net = "LVDATA1"
+direction = "out"
+connected_to = "CON5.31 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1)"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 55
+pin = "GPC2"
+signal = "LCD_DATA2"
+port = "C"
+bit = 2
+mfp = 0x2
+group = "vpost"
+net = "LVDATA2"
+direction = "out"
+connected_to = "CON5.30 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1)"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 56
+pin = "GPC3"
+signal = "LCD_DATA3"
+port = "C"
+bit = 3
+mfp = 0x2
+group = "vpost"
+net = "LVDATA3"
+direction = "out"
+connected_to = "CON5.29 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1)"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 57
+pin = "GPC4"
+signal = "LCD_DATA4"
+port = "C"
+bit = 4
+mfp = 0x2
+group = "vpost"
+net = "LVDATA4"
+direction = "out"
+connected_to = "CON5.28 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1)"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 58
+pin = "GPC5"
+signal = "LCD_DATA5"
+port = "C"
+bit = 5
+mfp = 0x2
+group = "vpost"
+net = "LVDATA5"
+direction = "out"
+connected_to = "CON5.27 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG8 power-on strap, sampled at reset"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 59
+pin = "GPC6"
+signal = "LCD_DATA6"
+port = "C"
+bit = 6
+mfp = 0x2
+group = "vpost"
+net = "LVDATA6"
+direction = "out"
+connected_to = "CON5.26 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG9 power-on strap, sampled at reset"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 60
+pin = "GPC7"
+signal = "LCD_DATA7"
+port = "C"
+bit = 7
+mfp = 0x2
+group = "vpost"
+net = "LVDATA7"
+direction = "out"
+connected_to = "CON5.25 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG10 power-on strap, sampled at reset"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 61
+pin = "GPC8"
+signal = "LCD_DATA8"
+port = "C"
+bit = 8
+mfp = 0x2
+group = "vpost"
+net = "LVDATA8"
+direction = "out"
+connected_to = "CON5.24 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG11 power-on strap, sampled at reset"
+source_page = 16
+confidence = "high"
+
+[[pins]]
+physical_pin = 62
+pin = "GPC9"
+signal = "LCD_DATA9"
+port = "C"
+bit = 9
+mfp = 0x2
+group = "vpost"
+net = "LVDATA9"
+direction = "out"
+connected_to = "CON5.23 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG12 power-on strap, sampled at reset"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 63
+pin = "GPC10"
+signal = "LCD_DATA10"
+port = "C"
+bit = 10
+mfp = 0x2
+group = "vpost"
+net = "LVDATA10"
+direction = "out"
+connected_to = "CON5.22 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN0/1); also CHIPCFG13 power-on strap, sampled at reset"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 64
+pin = "VSS"
+signal = "GND"
+net = "GND"
+connected_to = "GND"
+notes = "Ground"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 65
+pin = "VDD33"
+signal = "DVDD33"
+net = "DVDD33"
+connected_to = "DVDD33 IO rail"
+notes = "3.3V IO supply"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 66
+pin = "GPC11"
+signal = "LCD_DATA11"
+port = "C"
+bit = 11
+mfp = 0x2
+group = "vpost"
+net = "LVDATA11"
+direction = "out"
+connected_to = "CON5.21 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN1)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 67
+pin = "GPC12"
+signal = "LCD_DATA12"
+port = "C"
+bit = 12
+mfp = 0x2
+group = "vpost"
+net = "LVDATA12"
+direction = "out"
+connected_to = "CON5.20 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN1)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 68
+pin = "GPC13"
+signal = "LCD_DATA13"
+port = "C"
+bit = 13
+mfp = 0x2
+group = "vpost"
+net = "LVDATA13"
+direction = "out"
+connected_to = "CON5.19 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN1)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 69
+pin = "GPC14"
+signal = "LCD_DATA14"
+port = "C"
+bit = 14
+mfp = 0x2
+group = "vpost"
+net = "LVDATA14"
+direction = "out"
+connected_to = "CON5.18 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN1)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 70
+pin = "GPC15"
+signal = "LCD_DATA15"
+port = "C"
+bit = 15
+mfp = 0x2
+group = "vpost"
+net = "LVDATA15"
+direction = "out"
+connected_to = "CON5.17 LCM connector"
+notes = "LVDATA is MFP 0x2 (TRM GPCFUN1)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 71
+pin = "GPE0"
+signal = "LCD_DATA16"
+port = "E"
+bit = 0
+mfp = 0x2
+group = "vpost"
+net = "LVDATA16"
+direction = "out"
+connected_to = "CON5.16 LCM connector"
+notes = "LVDATA16 MFP 0x2; alt SPI0_D2=0x3 (quad SPI data2 is taken from GPE8 on this board)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 72
+pin = "GPE1"
+signal = "LCD_DATA17"
+port = "E"
+bit = 1
+mfp = 0x2
+group = "vpost"
+net = "LVDATA17"
+direction = "out"
+connected_to = "CON5.15 LCM connector"
+notes = "LVDATA17 MFP 0x2; alt SPI0_D3=0x3 (quad SPI data3 is taken from GPE9 on this board)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 73
+pin = "GPD11"
+signal = "LCD_DEN"
+port = "D"
+bit = 11
+mfp = 0x2
+group = "vpost"
+net = "LVDE"
+direction = "out"
+connected_to = "CON5.5 LVDE"
+notes = "LVDE MFP 0x2/0x3 (TRM GPDFUN1)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 74
+pin = "GPD10"
+signal = "LCD_VSYNC"
+port = "D"
+bit = 10
+mfp = 0x2
+group = "vpost"
+net = "LVSYNC"
+direction = "out"
+connected_to = "CON5.6 LVSYNC"
+notes = "LVSYNC MFP 0x2/0x3"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 75
+pin = "GPD9"
+signal = "LCD_HSYNC"
+port = "D"
+bit = 9
+mfp = 0x2
+group = "vpost"
+net = "LHSYNC"
+direction = "out"
+connected_to = "CON5.7 LHSYNC"
+notes = "LHSYNC MFP 0x2/0x3"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 76
+pin = "GPB15"
+signal = "LCD_PCLK"
+port = "B"
+bit = 15
+mfp = 0x2
+group = "vpost"
+net = "LPCLK"
+direction = "out"
+connected_to = "CON5.8 LPCLK"
+notes = "LPCLK MFP 0x2/0x3 (TRM GPBFUN1)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 77
+pin = "GPD4"
+signal = "JTAG_TRST"
+port = "D"
+bit = 4
+mfp = 0x3
+group = "jtag"
+net = "TRST"
+direction = "bidir"
+connected_to = "CON7.3"
+notes = "TRST MFP 0x3; GPDFUN0 reset 0x00033333 already selects JTAG on GPD0-4"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 78
+pin = "GPD3"
+signal = "JTAG_TDO"
+port = "D"
+bit = 3
+mfp = 0x3
+group = "jtag"
+net = "TDO"
+direction = "bidir"
+connected_to = "CON7.13"
+notes = "TDO MFP 0x3 (reset default)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 79
+pin = "GPD2"
+signal = "JTAG_TDI"
+port = "D"
+bit = 2
+mfp = 0x3
+group = "jtag"
+net = "TDI"
+direction = "bidir"
+connected_to = "CON7.5"
+notes = "TDI MFP 0x3 (reset default)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 80
+pin = "GPD1"
+signal = "JTAG_TMS"
+port = "D"
+bit = 1
+mfp = 0x3
+group = "jtag"
+net = "TMS"
+direction = "bidir"
+connected_to = "CON7.7"
+notes = "TMS MFP 0x3 (reset default)"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 81
+pin = "GPD0"
+signal = "JTAG_TCK"
+port = "D"
+bit = 0
+mfp = 0x3
+group = "jtag"
+net = "TCK"
+direction = "bidir"
+connected_to = "CON7.9 and CON5.37 (LCD PWM pin)"
+notes = "TCK MFP 0x3 (reset default). UM Table 2-11 also lists Back Light Dim: PWM0 is MFP 0x2 on this pin, selecting it loses JTAG TCK; board default here keeps JTAG"
+source_page = 17
+confidence = "medium"
+
+[[pins]]
+physical_pin = 82
+pin = "VDD12"
+signal = "VDD12"
+net = "DVDD12"
+connected_to = "DVDD12 core rail"
+notes = "1.2V core supply"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 83
+pin = "MVDD"
+signal = "DVDD18"
+net = "DVDD18"
+connected_to = "DVDD18 DDR rail"
+notes = "DDR IO supply"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 84
+pin = "MVDD"
+signal = "DVDD18"
+net = "DVDD18"
+connected_to = "DVDD18 DDR rail"
+notes = "DDR IO supply"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 85
+pin = "GPG3"
+signal = "SPI1_CS0"
+port = "G"
+bit = 3
+mfp = 0x2
+group = "spi"
+net = "GPG3"
+direction = "bidir"
+connected_to = "CON6.7 SPI2UART connector"
+notes = "SPI1 is MFP 0x2 on GPG2-5 (TRM GPGFUN0). These pads are TVDAC-shared: ShrPin_TVDAC SMTVDAC_AEN (reset 1=analog) must be cleared for digital SPI1; gen_pins.py does not write ShrPin_TVDAC"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 86
+pin = "GPG5"
+signal = "SPI1_DO"
+port = "G"
+bit = 5
+mfp = 0x2
+group = "spi"
+net = "GPG5"
+direction = "bidir"
+connected_to = "CON6.8 SPI2UART connector"
+notes = "SPI1 is MFP 0x2 on GPG2-5 (TRM GPGFUN0). These pads are TVDAC-shared: ShrPin_TVDAC SMTVDAC_AEN (reset 1=analog) must be cleared for digital SPI1; gen_pins.py does not write ShrPin_TVDAC"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 87
+pin = "GPG4"
+signal = "SPI1_DI"
+port = "G"
+bit = 4
+mfp = 0x2
+group = "spi"
+net = "GPG4"
+direction = "bidir"
+connected_to = "CON6.10 SPI2UART connector"
+notes = "SPI1 is MFP 0x2 on GPG2-5 (TRM GPGFUN0). These pads are TVDAC-shared: ShrPin_TVDAC SMTVDAC_AEN (reset 1=analog) must be cleared for digital SPI1; gen_pins.py does not write ShrPin_TVDAC"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 88
+pin = "GPG2"
+signal = "SPI1_CLK"
+port = "G"
+bit = 2
+mfp = 0x2
+group = "spi"
+net = "GPG2"
+direction = "bidir"
+connected_to = "CON6.9 SPI2UART connector"
+notes = "SPI1 is MFP 0x2 on GPG2-5 (TRM GPGFUN0). These pads are TVDAC-shared: ShrPin_TVDAC SMTVDAC_AEN (reset 1=analog) must be cleared for digital SPI1; gen_pins.py does not write ShrPin_TVDAC"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 89
+pin = "VDD33"
+signal = "DVDD33"
+net = "N16251784"
+connected_to = "DVDD33 rail (PCB net unnamed N16251784)"
+notes = "TVDAC analog 3.3V (UM: TVDAC_AVD33=DVDD33)"
+source_page = 17
+confidence = "medium"
+
+[[pins]]
+physical_pin = 90
+pin = "RTC_VDD"
+signal = "RTCVDD33"
+net = "RTCVDD33"
+connected_to = "TP4 / RTC 3.3V rail"
+notes = "RTC power"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 91
+pin = "RTC_RPWR"
+signal = "PWR_EN"
+net = "PWR_EN"
+direction = "out"
+connected_to = "TP3"
+notes = "RTC power enable output"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 92
+pin = "RTC_RWAKE"
+signal = "RTC_WAKE"
+net = "RTC_WAKE"
+direction = "in"
+connected_to = "S7 RTC wakeup key"
+notes = "RTC wakeup, low active"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 93
+pin = "RTC_XIN"
+signal = "RTC_XIN"
+net = "RTC_XIN"
+direction = "in"
+connected_to = "X1.1 32.768kHz crystal"
+source_page = 17
+confidence = "high"
+
+[[pins]]
+physical_pin = 94
+pin = "RTC_XOUT"
+signal = "RTC_XOUT"
+net = "RTC_XOUT"
+direction = "out"
+connected_to = "X1.2 32.768kHz crystal"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 95
+pin = "MIC_BIAS"
+signal = "MIC_BIAS"
+net = "MIC_BIAS"
+direction = "out"
+connected_to = "M1 microphone bias (via R/C, net MIC_BIAS)"
+notes = "Audio ADC mic bias; ShrPin_AUDIO defaults apply"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 96
+pin = "VMID"
+signal = "ADC_MID"
+net = "ADC_MID"
+direction = "in"
+connected_to = "Mid-rail capacitor to AGND (net ADC_MID)"
+notes = "Audio DAC/ADC mid-rail reference"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 97
+pin = "MIC_IN_P"
+signal = "MIC_P"
+net = "MIC_P"
+direction = "in"
+connected_to = "M1.1 microphone (via C/R, net MIC_P)"
+notes = "Audio ADC mic input +"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 98
+pin = "MIC_IN_M"
+signal = "MIC_N"
+net = "MIC_N"
+direction = "in"
+connected_to = "M1.2 microphone (via C/R, net MIC_N)"
+notes = "Audio ADC mic input -"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 99
+pin = "ADAC_AVDD33"
+signal = "AVDD33"
+net = "N16251482"
+connected_to = "AVDD33 rail (PCB net unnamed N16251482)"
+notes = "Audio DAC analog power (UM Table 2-11)"
+source_page = 18
+confidence = "medium"
+
+[[pins]]
+physical_pin = 100
+pin = "ADAC_HPVSS33"
+signal = "AGND"
+net = "AGND"
+connected_to = "AGND"
+notes = "Audio DAC/headphone analog ground"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 101
+pin = "ADAC_HPOUT_R"
+signal = "RHPOUT"
+net = "RHPOUT"
+direction = "out"
+connected_to = "J2 speaker via U10 amplifier (via C/R, net RHPOUT)"
+notes = "Headphone right output"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 102
+pin = "ADAC_HPOUT_L"
+signal = "LHPOUT"
+net = "LHPOUT"
+direction = "out"
+connected_to = "J2 speaker via U10 amplifier (via C/R, net LHPOUT)"
+notes = "Headphone left output"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 103
+pin = "ADAC_HPVDD33"
+signal = "AVDD33"
+net = "N17034252"
+connected_to = "AVDD33 rail (PCB net unnamed N17034252)"
+notes = "Headphone analog power (UM Table 2-11)"
+source_page = 18
+confidence = "medium"
+
+[[pins]]
+physical_pin = 104
+pin = "GPA10"
+signal = "UART0_TXD"
+port = "A"
+bit = 10
+mfp = 0x3
+group = "uart"
+net = "URTX"
+direction = "out"
+connected_to = "U8.11 RS-232 transceiver to CON8 DB9"
+notes = "URTXD is MFP 0x3 on GPA10 (TRM GPAFUN1), not 0x1/0x2"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 105
+pin = "GPA11"
+signal = "UART0_RXD"
+port = "A"
+bit = 11
+mfp = 0x3
+group = "uart"
+net = "URRX"
+direction = "in"
+connected_to = "U8.12 RS-232 transceiver from CON8 DB9"
+notes = "URRXD is MFP 0x3 on GPA11 (TRM GPAFUN1)"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 106
+pin = "VDD12"
+signal = "VDD12"
+net = "DVDD12"
+connected_to = "DVDD12 core rail"
+notes = "1.2V core supply"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 107
+pin = "ND0"
+signal = "CHIPCFG0_BOOT"
+net = "ND0"
+direction = "in"
+connected_to = "JP1.1 boot jumper (net ND0)"
+notes = "ND0/CHIPCFG0 power-on strap: JP1 short=USB recovery, open=normal SD->SPI->USB boot. No GPIO/MFP field in TRM GPxFUN tables"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 108
+pin = "ND1"
+signal = "ND1_CHIPCFG1"
+direction = "bidir"
+notes = "ND1/CHIPCFG1 strap, UM says pull-low; no PCB net in hardware-facts. No GPIO/MFP field"
+source_page = 18
+confidence = "medium"
+
+[[pins]]
+physical_pin = 109
+pin = "ND2"
+signal = "ND2_CHIPCFG2"
+direction = "bidir"
+notes = "ND2/CHIPCFG2 strap, UM says pull-low; no PCB net in hardware-facts. No GPIO/MFP field"
+source_page = 18
+confidence = "medium"
+
+[[pins]]
+physical_pin = 110
+pin = "GPE12"
+signal = "ND3_CHIPCFG3"
+port = "E"
+bit = 12
+mfp = 0x0
+group = "gpio"
+direction = "bidir"
+notes = "ND3/CHIPCFG3 strap; GPE12 has an MFP field but no GPIO function (0x0/0x2/0x3=ND3, 0x1=SDDAT2[3]). No PCB net; UM Table 2-11 puts it on JP2.1 but retained PCB JP2.1 is GPA12 (pin 111)"
+source_page = 18
+confidence = "low"
+
+[[pins]]
+physical_pin = 111
+pin = "GPA12"
+signal = "GPA12_GPIO"
+port = "A"
+bit = 12
+mfp = 0x2
+group = "gpio"
+net = "GPA12"
+direction = "bidir"
+connected_to = "JP2.1 expansion header"
+notes = "GPIO expansion on JP2.1 (PCB). GPIO is MFP 0x2 here; 0x0/0x1/0x3 select ND4. Also CHIPCFG4 power-on strap"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 112
+pin = "GPA13"
+signal = "GPA13_GPIO"
+port = "A"
+bit = 13
+mfp = 0x2
+group = "gpio"
+net = "GPA13"
+direction = "bidir"
+connected_to = "JP2.3 expansion header"
+notes = "GPIO expansion on JP2.3 (PCB). GPIO is MFP 0x2 here; 0x0/0x1/0x3 select ND5. Also CHIPCFG5 power-on strap"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 113
+pin = "GPA14"
+signal = "GPA14_GPIO"
+port = "A"
+bit = 14
+mfp = 0x2
+group = "gpio"
+net = "GPA14"
+direction = "bidir"
+connected_to = "JP2.5 expansion header"
+notes = "GPIO expansion on JP2.5 (PCB). GPIO is MFP 0x2 here; 0x0/0x1/0x3 select ND6. Also CHIPCFG6 power-on strap"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 114
+pin = "GPA15"
+signal = "GPA15_GPIO"
+port = "A"
+bit = 15
+mfp = 0x2
+group = "gpio"
+net = "GPA15"
+direction = "bidir"
+connected_to = "JP2.7 expansion header"
+notes = "GPIO expansion on JP2.7 (PCB). GPIO is MFP 0x2 here; 0x0/0x1/0x3 select ND7. Also CHIPCFG7 power-on strap; UM JP2 table lists pin 7 as GPA14 and no GPA15, retained PCB JP2.7 net is GPA15"
+source_page = 18
+confidence = "medium"
+
+[[pins]]
+physical_pin = 115
+pin = "GPD6"
+signal = "USBH_OV_FLAG"
+port = "D"
+bit = 6
+mfp = 0x1
+group = "usbh"
+net = "NBUSY1"
+direction = "in"
+connected_to = "USB host power switch fault (via R, net NBUSY1, no other endpoint in hardware-facts)"
+notes = "OV_FLAG is MFP 0x1 on GPD6 (TRM GPDFUN0); NBUSY1 alt is 0x2/0x3 and is the PCB net name. UM Table 2-11 lists NBUSY1_/OV_FLAG for USB host; J1 power-enable text citing GPD6/pin115 disagrees with PCB (J1.3 is pin 116)"
+source_page = 18
+confidence = "medium"
+
+[[pins]]
+physical_pin = 116
+pin = "GPD5"
+signal = "USBH_PWEN_GPIO"
+port = "D"
+bit = 5
+mfp = 0x0
+group = "usbh"
+net = "NBUSY0"
+direction = "out"
+connected_to = "J1.3 USB host power select (net NBUSY0)"
+notes = "GPIO output enabling USB host power when J1 2-3 shorted. Chip USB_PWEN function is on GPE9 MFP 0x1, not GPD5; GPD5 alt NBUSY0=0x2/0x3 must not be selected"
+source_page = 18
+confidence = "medium"
+
+[[pins]]
+physical_pin = 117
+pin = "GPD8"
+signal = "GPD8_GPIO"
+port = "D"
+bit = 8
+mfp = 0x0
+group = "gpio"
+net = "GPD8"
+direction = "bidir"
+connected_to = "JP2.4 expansion header"
+notes = "GPIO; alt NWR=0x2/0x3, SDCMD2=0x1"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 118
+pin = "GPD7"
+signal = "GPD7_GPIO"
+port = "D"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "GPD7"
+direction = "bidir"
+connected_to = "JP2.2 expansion header"
+notes = "GPIO; alt NRE=0x2/0x3, SDCLK2=0x1"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 119
+pin = "GPE11"
+signal = "GPE11_GPIO"
+port = "E"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "GPE11"
+direction = "bidir"
+connected_to = "JP2.8 expansion header"
+notes = "GPIO; alt NCLE=0x2/0x3"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 120
+pin = "GPE10"
+signal = "GPE10_GPIO"
+port = "E"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "GPE10"
+direction = "bidir"
+connected_to = "JP2.6 expansion header"
+notes = "GPIO; alt NALE=0x2/0x3"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 121
+pin = "GPE9"
+signal = "SPI0_D3"
+port = "E"
+bit = 9
+mfp = 0x4
+group = "spi"
+net = "NCS1"
+direction = "bidir"
+connected_to = "U6/U7 SPI flash IO3 (via R; PCB nets NCS1 / IO3)"
+notes = "SPI0_D3 quad data is MFP 0x4 on GPE9 (TRM GPEFUN1); 0x1 is USB_PWEN, 0x2/0x3 NCS1. UM Table 2-11 lists SPI0_D3; series element not in hardware-facts"
+source_page = 18
+confidence = "medium"
+
+[[pins]]
+physical_pin = 122
+pin = "GPE8"
+signal = "SPI0_D2"
+port = "E"
+bit = 8
+mfp = 0x4
+group = "spi"
+net = "NCS0"
+direction = "bidir"
+connected_to = "U6/U7 SPI flash IO2 (via R; PCB nets NCS0 / IO2)"
+notes = "SPI0_D2 quad data is MFP 0x4 on GPE8; 0x2/0x3 is NCS0. UM Table 2-11 lists SPI0_D2; series element not in hardware-facts"
+source_page = 18
+confidence = "medium"
+
+[[pins]]
+physical_pin = 123
+pin = "VDD33"
+signal = "DVDD33"
+net = "DVDD33"
+connected_to = "DVDD33 IO rail"
+notes = "3.3V IO supply"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 124
+pin = "GPD14"
+signal = "SPI0_DI_D1"
+port = "D"
+bit = 14
+mfp = 0x2
+group = "spi"
+net = "SPIDI"
+direction = "bidir"
+connected_to = "U7.2/U6.8 SPI flash DI"
+notes = "SPI0_DI (quad D1) MFP 0x2 (TRM GPDFUN1)"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 125
+pin = "GPD13"
+signal = "SPI0_CS0"
+port = "D"
+bit = 13
+mfp = 0x2
+group = "spi"
+net = "SPICS"
+direction = "out"
+connected_to = "U7.1/U6.7 SPI flash CS"
+notes = "SPI0_CS0 MFP 0x2/0x3; 0x1 is PWM1"
+source_page = 18
+confidence = "high"
+
+[[pins]]
+physical_pin = 126
+pin = "GPD15"
+signal = "SPI0_DO_D0"
+port = "D"
+bit = 15
+mfp = 0x2
+group = "spi"
+net = "SPIDO"
+direction = "bidir"
+connected_to = "U7.5/U6.15 SPI flash DO"
+notes = "SPI0_DO (quad D0) MFP 0x2"
+source_page = 19
+confidence = "high"
+
+[[pins]]
+physical_pin = 127
+pin = "GPD12"
+signal = "SPI0_CLK"
+port = "D"
+bit = 12
+mfp = 0x2
+group = "spi"
+net = "SPICLK"
+direction = "out"
+connected_to = "U7.6/U6.16 SPI flash CLK"
+notes = "SPI0_CLK MFP 0x2/0x3; 0x1 is PWM0"
+source_page = 19
+confidence = "high"
+
+[[pins]]
+physical_pin = 128
+pin = "VSS"
+signal = "GND"
+net = "GND"
+connected_to = "GND"
+notes = "Ground"
+source_page = 19
+confidence = "high"

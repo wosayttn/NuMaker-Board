@@ -1,0 +1,1082 @@
+# MA35H04F764C (LQFP-EP216) chip-level alternate functions, bonded GPIO pins only (154 pins).
+# MFP nibble values from OpenNuvoton pinctrl-ma35h0.c (MA35D1_linux-5.10.y); SYS_GPx_MFPL/MFPH, one nibble per pin.
+# mfp 0x0 = GPIO on every pin (not listed in alt). board_mfp/board_signal = this board's selection.
+# Cross-checked: every board-selected mfp is a legal alt value for that pin (asserted in generator).
+
+[[pins]]
+pin = "PA0"
+physical_pin = 24
+board_signal = "NAND_DATA0"
+board_mfp = 0x6
+alt = { "0x2" = "UART1_nCTS", "0x3" = "UART16_RXD", "0x6" = "NAND_DATA0", "0x7" = "EBI_AD0", "0x9" = "EBI_ADR0" }
+
+[[pins]]
+pin = "PA1"
+physical_pin = 25
+board_signal = "NAND_DATA1"
+board_mfp = 0x6
+alt = { "0x2" = "UART1_nRTS", "0x3" = "UART16_TXD", "0x6" = "NAND_DATA1", "0x7" = "EBI_AD1", "0x9" = "EBI_ADR1" }
+
+[[pins]]
+pin = "PA2"
+physical_pin = 26
+board_signal = "NAND_DATA2"
+board_mfp = 0x6
+alt = { "0x2" = "UART1_RXD", "0x6" = "NAND_DATA2", "0x7" = "EBI_AD2", "0x9" = "EBI_ADR2" }
+
+[[pins]]
+pin = "PA3"
+physical_pin = 27
+board_signal = "NAND_DATA3"
+board_mfp = 0x6
+alt = { "0x2" = "UART1_TXD", "0x6" = "NAND_DATA3", "0x7" = "EBI_AD3", "0x9" = "EBI_ADR3" }
+
+[[pins]]
+pin = "PA4"
+physical_pin = 28
+board_signal = "NAND_DATA4"
+board_mfp = 0x6
+alt = { "0x2" = "UART3_nCTS", "0x3" = "UART2_RXD", "0x6" = "NAND_DATA4", "0x7" = "EBI_AD4", "0x9" = "EBI_ADR4" }
+
+[[pins]]
+pin = "PA5"
+physical_pin = 29
+board_signal = "NAND_DATA5"
+board_mfp = 0x6
+alt = { "0x2" = "UART3_nRTS", "0x3" = "UART2_TXD", "0x6" = "NAND_DATA5", "0x7" = "EBI_AD5", "0x9" = "EBI_ADR5" }
+
+[[pins]]
+pin = "PA6"
+physical_pin = 30
+board_signal = "NAND_DATA6"
+board_mfp = 0x6
+alt = { "0x2" = "UART3_RXD", "0x6" = "NAND_DATA6", "0x7" = "EBI_AD6", "0x9" = "EBI_ADR6" }
+
+[[pins]]
+pin = "PA7"
+physical_pin = 31
+board_signal = "NAND_DATA7"
+board_mfp = 0x6
+alt = { "0x2" = "UART3_TXD", "0x6" = "NAND_DATA7", "0x7" = "EBI_AD7", "0x9" = "EBI_ADR7" }
+
+[[pins]]
+pin = "PA8"
+physical_pin = 32
+board_signal = "NAND_RDY"
+board_mfp = 0x6
+alt = { "0x2" = "UART5_nCTS", "0x3" = "UART4_RXD", "0x6" = "NAND_RDY0", "0x7" = "EBI_AD8", "0x9" = "EBI_ADR8" }
+
+[[pins]]
+pin = "PA9"
+physical_pin = 33
+board_signal = "NAND_nRE"
+board_mfp = 0x6
+alt = { "0x2" = "UART5_nRTS", "0x3" = "UART4_TXD", "0x6" = "NAND_nRE", "0x7" = "EBI_AD9", "0x9" = "EBI_ADR9" }
+
+[[pins]]
+pin = "PA10"
+physical_pin = 34
+board_signal = "NAND_nWE"
+board_mfp = 0x6
+alt = { "0x2" = "UART5_RXD", "0x6" = "NAND_nWE", "0x7" = "EBI_AD10", "0x9" = "EBI_ADR10" }
+
+[[pins]]
+pin = "PA11"
+physical_pin = 35
+board_signal = "NAND_CLE"
+board_mfp = 0x6
+alt = { "0x2" = "UART5_TXD", "0x6" = "NAND_CLE", "0x7" = "EBI_AD11", "0x9" = "EBI_ADR11" }
+
+[[pins]]
+pin = "PA12"
+physical_pin = 36
+board_signal = "NAND_ALE"
+board_mfp = 0x6
+alt = { "0x2" = "UART7_nCTS", "0x3" = "UART8_RXD", "0x6" = "NAND_ALE", "0x7" = "EBI_AD12", "0x9" = "EBI_ADR12" }
+
+[[pins]]
+pin = "PA13"
+physical_pin = 37
+board_signal = "NAND_nCS"
+board_mfp = 0x6
+alt = { "0x2" = "UART7_nRTS", "0x3" = "UART8_TXD", "0x6" = "NAND_nCS0", "0x7" = "EBI_AD13", "0x9" = "EBI_ADR13" }
+
+[[pins]]
+pin = "PA14"
+physical_pin = 39
+board_signal = "NAND_nWP"
+board_mfp = 0x6
+alt = { "0x2" = "UART7_RXD", "0x3" = "CAN3_RXD", "0x6" = "NAND_nWP", "0x7" = "EBI_AD14", "0x9" = "EBI_ADR14" }
+
+[[pins]]
+pin = "PA15"
+physical_pin = 41
+board_signal = "LCM_BLEN"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM0_CH2", "0x2" = "UART9_nCTS", "0x3" = "UART6_RXD", "0x4" = "I2C4_SDA", "0x5" = "CAN2_RXD", "0x7" = "EBI_ALE", "0x9" = "QEI0_A", "0xB" = "TM1", "0xE" = "RGMII0_PPS", "0xF" = "RMII0_PPS" }
+
+[[pins]]
+pin = "PB8"
+physical_pin = 204
+board_signal = "PB8"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM2_BRAKE0", "0x2" = "UART2_nCTS", "0x3" = "UART1_RXD", "0x4" = "I2C2_SDA", "0x5" = "SPI0_SS1", "0x6" = "SPI0_I2SMCLK", "0x8" = "ADC0_CH0", "0x9" = "EBI_nCS0", "0xB" = "TM4", "0xE" = "QEI2_INDEX", "0xF" = "KPI_ROW6" }
+
+[[pins]]
+pin = "PB9"
+physical_pin = 205
+board_signal = "PB9"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM2_CH4", "0x2" = "UART2_nRTS", "0x3" = "UART1_TXD", "0x4" = "I2C2_SCL", "0x5" = "SPI0_CLK", "0x6" = "I2S0_MCLK", "0x7" = "CCAP1_HSYNC", "0x8" = "ADC0_CH1", "0x9" = "EBI_ALE", "0xA" = "EBI_AD13", "0xB" = "TM0_EXT", "0xC" = "I2S1_MCLK", "0xD" = "SC0_nCD", "0xE" = "QEI2_A", "0xF" = "KPI_ROW7" }
+
+[[pins]]
+pin = "PB10"
+physical_pin = 206
+board_signal = "ADC0_CH2"
+board_mfp = 0x8
+alt = { "0x1" = "EPWM2_CH5", "0x2" = "UART2_RXD", "0x3" = "CAN0_RXD", "0x5" = "SPI0_MOSI", "0x6" = "EBI_MCLK", "0x7" = "CCAP1_VSYNC", "0x8" = "ADC0_CH2", "0x9" = "EBI_ADR15", "0xA" = "EBI_AD14", "0xB" = "TM5", "0xC" = "I2C1_SDA", "0xD" = "INT1", "0xE" = "QEI2_B" }
+
+[[pins]]
+pin = "PB11"
+physical_pin = 207
+board_signal = "ADC0_CH3"
+board_mfp = 0x8
+alt = { "0x1" = "EPWM2_BRAKE1", "0x2" = "UART2_TXD", "0x3" = "CAN0_TXD", "0x5" = "SPI0_MISO", "0x6" = "I2S1_MCLK", "0x7" = "CCAP1_SFIELD", "0x8" = "ADC0_CH3", "0x9" = "EBI_nCS2", "0xA" = "EBI_ALE", "0xB" = "TM5_EXT", "0xC" = "I2C1_SCL", "0xD" = "INT2", "0xE" = "QEI2_INDEX" }
+
+[[pins]]
+pin = "PB12"
+physical_pin = 211
+board_signal = "ADC0_CH4"
+board_mfp = 0x8
+alt = { "0x1" = "EPWM2_CH0", "0x2" = "UART4_nCTS", "0x3" = "UART3_RXD", "0x4" = "I2C3_SDA", "0x5" = "CAN2_RXD", "0x6" = "I2S1_LRCK", "0x8" = "ADC0_CH4", "0x9" = "EBI_ADR16", "0xE" = "ECAP2_IC0" }
+
+[[pins]]
+pin = "PB13"
+physical_pin = 212
+board_signal = "ADC0_CH5"
+board_mfp = 0x8
+alt = { "0x1" = "EPWM2_CH1", "0x2" = "UART4_nRTS", "0x3" = "UART3_TXD", "0x4" = "I2C3_SCL", "0x5" = "CAN2_TXD", "0x6" = "I2S1_BCLK", "0x8" = "ADC0_CH5", "0x9" = "EBI_ADR17", "0xE" = "ECAP2_IC1" }
+
+[[pins]]
+pin = "PB14"
+physical_pin = 213
+board_signal = "ADC0_CH6"
+board_mfp = 0x8
+alt = { "0x1" = "EPWM2_CH2", "0x2" = "UART4_RXD", "0x3" = "CAN1_RXD", "0x5" = "I2C4_SDA", "0x6" = "I2S1_DI", "0x8" = "ADC0_CH6", "0x9" = "EBI_ADR18", "0xE" = "ECAP2_IC2" }
+
+[[pins]]
+pin = "PB15"
+physical_pin = 214
+board_signal = "ADC0_CH7"
+board_mfp = 0x8
+alt = { "0x1" = "EPWM2_CH3", "0x2" = "UART4_TXD", "0x3" = "CAN1_TXD", "0x5" = "I2C4_SCL", "0x6" = "I2S1_DO", "0x8" = "ADC0_CH7", "0x9" = "EBI_ADR19" }
+
+[[pins]]
+pin = "PC0"
+physical_pin = 142
+board_signal = "SD0_CMD"
+board_mfp = 0x6
+alt = { "0x4" = "I2C4_SDA", "0x6" = "SD0_CMD/eMMC0_CMD" }
+
+[[pins]]
+pin = "PC1"
+physical_pin = 143
+board_signal = "SD0_CLK"
+board_mfp = 0x6
+alt = { "0x4" = "I2C4_SCL", "0x6" = "SD0_CLK/eMMC0_CLK" }
+
+[[pins]]
+pin = "PC2"
+physical_pin = 144
+board_signal = "SD0_DAT0"
+board_mfp = 0x6
+alt = { "0x3" = "CAN0_RXD", "0x6" = "SD0_DAT0/eMMC0_DAT0" }
+
+[[pins]]
+pin = "PC3"
+physical_pin = 145
+board_signal = "SD0_DAT1"
+board_mfp = 0x6
+alt = { "0x3" = "CAN0_TXD", "0x6" = "SD0_DAT1/eMMC0_DAT1" }
+
+[[pins]]
+pin = "PC4"
+physical_pin = 146
+board_signal = "SD0_DAT2"
+board_mfp = 0x6
+alt = { "0x4" = "I2C5_SDA", "0x6" = "SD0_DAT2/eMMC0_DAT2" }
+
+[[pins]]
+pin = "PC5"
+physical_pin = 147
+board_signal = "SD0_DAT3"
+board_mfp = 0x6
+alt = { "0x4" = "I2C5_SCL", "0x6" = "SD0_DAT3/eMMC0_DAT3" }
+
+[[pins]]
+pin = "PC6"
+physical_pin = 149
+board_signal = "SD0_nCD"
+board_mfp = 0x6
+alt = { "0x3" = "CAN1_RXD", "0x6" = "SD0_nCD" }
+
+[[pins]]
+pin = "PC7"
+physical_pin = 150
+board_signal = "SD0_WP"
+board_mfp = 0x6
+alt = { "0x3" = "CAN1_TXD", "0x6" = "SD0_WP" }
+
+[[pins]]
+pin = "PC12"
+physical_pin = 112
+board_signal = "LCM_DATA16"
+board_mfp = 0x6
+alt = { "0x2" = "UART12_nCTS", "0x3" = "UART11_RXD", "0x6" = "LCM_DATA16" }
+
+[[pins]]
+pin = "PC13"
+physical_pin = 113
+board_signal = "LCM_DATA17"
+board_mfp = 0x6
+alt = { "0x2" = "UART12_nRTS", "0x3" = "UART11_TXD", "0x6" = "LCM_DATA17" }
+
+[[pins]]
+pin = "PC14"
+physical_pin = 114
+board_signal = "LCM_DATA18"
+board_mfp = 0x6
+alt = { "0x2" = "UART12_RXD", "0x6" = "LCM_DATA18" }
+
+[[pins]]
+pin = "PC15"
+physical_pin = 115
+board_signal = "LCM_DATA19"
+board_mfp = 0x6
+alt = { "0x2" = "UART12_TXD", "0x6" = "LCM_DATA19", "0x7" = "LCM_MPU_TE", "0x8" = "LCM_MPU_VSYNC" }
+
+[[pins]]
+pin = "PD0"
+physical_pin = 122
+board_signal = "QSPI0_SS0"
+board_mfp = 0x5
+alt = { "0x2" = "UART3_nCTS", "0x3" = "UART4_RXD", "0x5" = "QSPI0_SS0" }
+
+[[pins]]
+pin = "PD1"
+physical_pin = 123
+board_signal = "QSPI0_CLK"
+board_mfp = 0x5
+alt = { "0x2" = "UART3_nRTS", "0x3" = "UART4_TXD", "0x5" = "QSPI0_CLK" }
+
+[[pins]]
+pin = "PD2"
+physical_pin = 124
+board_signal = "QSPI0_MOSI0"
+board_mfp = 0x5
+alt = { "0x2" = "UART3_RXD", "0x5" = "QSPI0_MOSI0" }
+
+[[pins]]
+pin = "PD3"
+physical_pin = 125
+board_signal = "QSPI0_MISO0"
+board_mfp = 0x5
+alt = { "0x2" = "UART3_TXD", "0x5" = "QSPI0_MISO0" }
+
+[[pins]]
+pin = "PD4"
+physical_pin = 126
+board_signal = "QSPI0_MOSI1"
+board_mfp = 0x5
+alt = { "0x2" = "UART1_nCTS", "0x3" = "UART2_RXD", "0x4" = "I2C2_SDA", "0x5" = "QSPI0_MOSI1" }
+
+[[pins]]
+pin = "PD5"
+physical_pin = 127
+board_signal = "QSPI0_MISO1"
+board_mfp = 0x5
+alt = { "0x2" = "UART1_nRTS", "0x3" = "UART2_TXD", "0x4" = "I2C2_SCL", "0x5" = "QSPI0_MISO1" }
+
+[[pins]]
+pin = "PD6"
+physical_pin = 58
+board_signal = "PD6"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM0_SYNC_IN", "0x2" = "UART1_RXD", "0x5" = "QSPI1_MOSI1", "0x6" = "I2C0_SDA", "0x7" = "I2S0_MCLK", "0x8" = "EPWM0_CH0", "0x9" = "EBI_AD5", "0xA" = "SPI3_SS1", "0xB" = "TRACE_CLK" }
+
+[[pins]]
+pin = "PD7"
+physical_pin = 59
+board_signal = "EPWM0_CH1"
+board_mfp = 0x8
+alt = { "0x1" = "EPWM0_SYNC_OUT", "0x2" = "UART1_TXD", "0x5" = "QSPI1_MISO1", "0x6" = "I2C0_SCL", "0x7" = "I2S1_MCLK", "0x8" = "EPWM0_CH1", "0x9" = "EBI_AD6", "0xA" = "SC1_nCD", "0xB" = "EADC0_ST" }
+
+[[pins]]
+pin = "PD8"
+physical_pin = 60
+board_signal = "UART16_nCTS"
+board_mfp = 0x2
+alt = { "0x1" = "EPWM0_BRAKE0", "0x2" = "UART16_nCTS", "0x3" = "UART15_RXD", "0x5" = "QSPI1_SS0", "0x7" = "I2S1_LRCK", "0x8" = "EPWM0_CH2", "0x9" = "EBI_AD7", "0xA" = "SC1_CLK", "0xB" = "TM0" }
+
+[[pins]]
+pin = "PD9"
+physical_pin = 61
+board_signal = "UART16_nRTS"
+board_mfp = 0x2
+alt = { "0x1" = "EPWM0_BRAKE1", "0x2" = "UART16_nRTS", "0x3" = "UART15_TXD", "0x5" = "QSPI1_CLK", "0x7" = "I2S1_BCLK", "0x8" = "EPWM0_CH3", "0x9" = "EBI_AD8", "0xA" = "SC1_DAT", "0xB" = "TM0_EXT" }
+
+[[pins]]
+pin = "PD10"
+physical_pin = 62
+board_signal = "UART16_RXD"
+board_mfp = 0x2
+alt = { "0x1" = "EPWM1_BRAKE0", "0x2" = "UART16_RXD", "0x5" = "QSPI1_MOSI0", "0x7" = "I2S1_DI", "0x8" = "EPWM0_CH4", "0x9" = "EBI_AD9", "0xA" = "SC1_RST", "0xB" = "TM2" }
+
+[[pins]]
+pin = "PD11"
+physical_pin = 63
+board_signal = "UART16_TXD"
+board_mfp = 0x2
+alt = { "0x1" = "EPWM1_BRAKE1", "0x2" = "UART16_TXD", "0x5" = "QSPI1_MISO0", "0x7" = "I2S1_DO", "0x8" = "EPWM0_CH5", "0x9" = "EBI_AD10", "0xA" = "SC1_PWR", "0xB" = "TM2_EXT" }
+
+[[pins]]
+pin = "PE0"
+physical_pin = 175
+board_signal = "RMII0_MDC"
+board_mfp = 0x9
+alt = { "0x2" = "UART9_nCTS", "0x3" = "UART8_RXD", "0x7" = "CCAP1_DATA0", "0x8" = "RGMII0_MDC", "0x9" = "RMII0_MDC" }
+
+[[pins]]
+pin = "PE1"
+physical_pin = 176
+board_signal = "RMII0_MDIO"
+board_mfp = 0x9
+alt = { "0x2" = "UART9_nRTS", "0x3" = "UART8_TXD", "0x7" = "CCAP1_DATA1", "0x8" = "RGMII0_MDIO", "0x9" = "RMII0_MDIO" }
+
+[[pins]]
+pin = "PE2"
+physical_pin = 177
+board_signal = "RMII0_TXEN"
+board_mfp = 0x9
+alt = { "0x2" = "UART9_RXD", "0x7" = "CCAP1_DATA2", "0x8" = "RGMII0_TXCTL", "0x9" = "RMII0_TXEN" }
+
+[[pins]]
+pin = "PE3"
+physical_pin = 178
+board_signal = "RMII0_TXD0"
+board_mfp = 0x9
+alt = { "0x2" = "UART9_TXD", "0x7" = "CCAP1_DATA3", "0x8" = "RGMII0_TXD0", "0x9" = "RMII0_TXD0" }
+
+[[pins]]
+pin = "PE4"
+physical_pin = 181
+board_signal = "RMII0_TXD1"
+board_mfp = 0x9
+alt = { "0x2" = "UART4_nCTS", "0x3" = "UART3_RXD", "0x7" = "CCAP1_DATA4", "0x8" = "RGMII0_TXD1", "0x9" = "RMII0_TXD1" }
+
+[[pins]]
+pin = "PE5"
+physical_pin = 182
+board_signal = "RMII0_REFCLK"
+board_mfp = 0x9
+alt = { "0x2" = "UART4_nRTS", "0x3" = "UART3_TXD", "0x7" = "CCAP1_DATA5", "0x8" = "RGMII0_RXCLK", "0x9" = "RMII0_REFCLK" }
+
+[[pins]]
+pin = "PE6"
+physical_pin = 183
+board_signal = "RMII0_CRSDV"
+board_mfp = 0x9
+alt = { "0x2" = "UART4_RXD", "0x7" = "CCAP1_DATA6", "0x8" = "RGMII0_RXCTL", "0x9" = "RMII0_CRSDV" }
+
+[[pins]]
+pin = "PE7"
+physical_pin = 184
+board_signal = "RMII0_RXD0"
+board_mfp = 0x9
+alt = { "0x2" = "UART4_TXD", "0x7" = "CCAP1_DATA7", "0x8" = "RGMII0_RXD0", "0x9" = "RMII0_RXD0" }
+
+[[pins]]
+pin = "PE8"
+physical_pin = 185
+board_signal = "RMII0_RXD1"
+board_mfp = 0x9
+alt = { "0x2" = "UART13_nCTS", "0x3" = "UART12_RXD", "0x7" = "CCAP1_SCLK", "0x8" = "RGMII0_RXD1", "0x9" = "RMII0_RXD1" }
+
+[[pins]]
+pin = "PE9"
+physical_pin = 186
+board_signal = "RMII0_RXERR"
+board_mfp = 0x9
+alt = { "0x2" = "UART13_nRTS", "0x3" = "UART12_TXD", "0x7" = "CCAP1_PIXCLK", "0x8" = "RGMII0_RXD2", "0x9" = "RMII0_RXERR" }
+
+[[pins]]
+pin = "PE10"
+physical_pin = 187
+board_signal = "PE10"
+board_mfp = 0x0
+alt = { "0x2" = "UART15_nCTS", "0x3" = "UART14_RXD", "0x5" = "SPI1_SS0", "0x7" = "CCAP1_HSYNC", "0x8" = "RGMII0_RXD3" }
+
+[[pins]]
+pin = "PE11"
+physical_pin = 188
+board_signal = "PE11"
+board_mfp = 0x0
+alt = { "0x2" = "UART15_nRTS", "0x3" = "UART14_TXD", "0x5" = "SPI1_CLK", "0x7" = "CCAP1_VSYNC", "0x8" = "RGMII0_TXCLK" }
+
+[[pins]]
+pin = "PE12"
+physical_pin = 189
+board_signal = "PE12"
+board_mfp = 0x0
+alt = { "0x2" = "UART15_RXD", "0x5" = "SPI1_MOSI", "0x7" = "CCAP1_DATA8", "0x8" = "RGMII0_TXD2" }
+
+[[pins]]
+pin = "PE13"
+physical_pin = 190
+board_signal = "PE13"
+board_mfp = 0x0
+alt = { "0x2" = "UART15_TXD", "0x5" = "SPI1_MISO", "0x7" = "CCAP1_DATA9", "0x8" = "RGMII0_TXD3" }
+
+[[pins]]
+pin = "PE14"
+physical_pin = 56
+board_signal = "UART0_TXD"
+board_mfp = 0x1
+alt = { "0x1" = "UART0_TXD" }
+
+[[pins]]
+pin = "PE15"
+physical_pin = 57
+board_signal = "UART0_RXD"
+board_mfp = 0x1
+alt = { "0x1" = "UART0_RXD" }
+
+[[pins]]
+pin = "PF0"
+physical_pin = 192
+board_signal = "LCM_CS"
+board_mfp = 0x0
+alt = { "0x2" = "UART2_nCTS", "0x3" = "UART1_RXD", "0x6" = "RGMII0_RXD3", "0x8" = "RGMII1_MDC", "0x9" = "RMII1_MDC", "0xE" = "KPI_COL0" }
+
+[[pins]]
+pin = "PF1"
+physical_pin = 193
+board_signal = "LCM_RST"
+board_mfp = 0x0
+alt = { "0x2" = "UART2_nRTS", "0x3" = "UART1_TXD", "0x6" = "RGMII0_TXCLK", "0x8" = "RGMII1_MDIO", "0x9" = "RMII1_MDIO", "0xE" = "KPI_COL1" }
+
+[[pins]]
+pin = "PF2"
+physical_pin = 194
+board_signal = "PF2"
+board_mfp = 0x0
+alt = { "0x2" = "UART2_RXD", "0x6" = "RGMII0_TXD2", "0x8" = "RGMII1_TXCTL", "0x9" = "RMII1_TXEN", "0xE" = "KPI_COL2" }
+
+[[pins]]
+pin = "PF3"
+physical_pin = 195
+board_signal = "PF3"
+board_mfp = 0x0
+alt = { "0x2" = "UART2_TXD", "0x6" = "RGMII0_TXD3", "0x8" = "RGMII1_TXD0", "0x9" = "RMII1_TXD0", "0xE" = "KPI_COL3" }
+
+[[pins]]
+pin = "PF4"
+physical_pin = 196
+board_signal = "PF4"
+board_mfp = 0x0
+alt = { "0x2" = "UART11_nCTS", "0x3" = "UART10_RXD", "0x4" = "I2S0_LRCK", "0x5" = "SPI1_SS0", "0x8" = "RGMII1_TXD1", "0x9" = "RMII1_TXD1", "0xD" = "CAN2_RXD", "0xE" = "KPI_ROW0" }
+
+[[pins]]
+pin = "PF5"
+physical_pin = 197
+board_signal = "PF5"
+board_mfp = 0x0
+alt = { "0x2" = "UART11_nRTS", "0x3" = "UART10_TXD", "0x4" = "I2S0_BCLK", "0x5" = "SPI1_CLK", "0x8" = "RGMII1_RXCLK", "0x9" = "RMII1_REFCLK", "0xD" = "CAN2_TXD", "0xE" = "KPI_ROW1" }
+
+[[pins]]
+pin = "PF6"
+physical_pin = 198
+board_signal = "PF6"
+board_mfp = 0x0
+alt = { "0x2" = "UART11_RXD", "0x4" = "I2S0_DI", "0x5" = "SPI1_MOSI", "0x8" = "RGMII1_RXCTL", "0x9" = "RMII1_CRSDV", "0xA" = "I2C4_SDA", "0xD" = "SC0_CLK", "0xE" = "KPI_ROW2" }
+
+[[pins]]
+pin = "PF7"
+physical_pin = 199
+board_signal = "PF7"
+board_mfp = 0x0
+alt = { "0x2" = "UART11_TXD", "0x4" = "I2S0_DO", "0x5" = "SPI1_MISO", "0x8" = "RGMII1_RXD0", "0x9" = "RMII1_RXD0", "0xA" = "I2C4_SCL", "0xD" = "SC0_DAT", "0xE" = "KPI_ROW3" }
+
+[[pins]]
+pin = "PF8"
+physical_pin = 200
+board_signal = "PF8"
+board_mfp = 0x0
+alt = { "0x2" = "UART13_RXD", "0x4" = "I2C5_SDA", "0x5" = "SPI0_SS0", "0x8" = "RGMII1_RXD1", "0x9" = "RMII1_RXD1", "0xD" = "SC0_RST", "0xE" = "KPI_COL4" }
+
+[[pins]]
+pin = "PF9"
+physical_pin = 201
+board_signal = "PF9"
+board_mfp = 0x0
+alt = { "0x2" = "UART13_TXD", "0x4" = "I2C5_SCL", "0x5" = "SPI0_SS1", "0x8" = "RGMII1_RXD2", "0x9" = "RMII1_RXERR", "0xD" = "SC0_PWR", "0xE" = "KPI_COL5" }
+
+[[pins]]
+pin = "PF15"
+physical_pin = 3
+board_signal = "HSUSB0_VBUSVLD"
+board_mfp = 0x1
+alt = { "0x1" = "HSUSB0_VBUSVLD" }
+
+[[pins]]
+pin = "PG0"
+physical_pin = 40
+board_signal = "PG0"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM0_CH0", "0x2" = "UART7_TXD", "0x3" = "CAN3_TXD", "0x5" = "SPI0_SS0", "0x6" = "EADC0_ST", "0x7" = "EBI_AD15", "0x9" = "I2S1_MCLK", "0xA" = "QEI0_INDEX", "0xB" = "TM1", "0xC" = "CLKO", "0xD" = "INT0", "0xF" = "EBI_ADR15" }
+
+[[pins]]
+pin = "PG1"
+physical_pin = 42
+board_signal = "PG1"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM0_CH3", "0x2" = "UART9_nRTS", "0x3" = "UART6_TXD", "0x4" = "I2C4_SCL", "0x5" = "CAN2_TXD", "0x7" = "EBI_nCS0", "0x9" = "QEI0_B", "0xB" = "TM1_EXT", "0xE" = "RGMII1_PPS", "0xF" = "RMII1_PPS" }
+
+[[pins]]
+pin = "PG2"
+physical_pin = 43
+board_signal = "PG2"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM0_CH4", "0x2" = "UART9_RXD", "0x3" = "CAN0_RXD", "0x5" = "SPI0_SS1", "0x7" = "EBI_ADR16", "0x8" = "EBI_nCS2", "0xA" = "QEI0_A", "0xB" = "TM3", "0xD" = "INT1" }
+
+[[pins]]
+pin = "PG3"
+physical_pin = 44
+board_signal = "PG3"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM0_CH5", "0x2" = "UART9_TXD", "0x3" = "CAN0_TXD", "0x5" = "SPI0_I2SMCLK", "0x7" = "EBI_ADR17", "0x8" = "EBI_nCS1", "0x9" = "EBI_MCLK", "0xA" = "QEI0_B", "0xB" = "TM3_EXT", "0xC" = "I2S1_MCLK" }
+
+[[pins]]
+pin = "PG4"
+physical_pin = 45
+board_signal = "PG4"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM1_CH0", "0x2" = "UART5_nCTS", "0x3" = "UART6_RXD", "0x5" = "SPI3_SS0", "0x6" = "QEI1_INDEX", "0x7" = "EBI_ADR18", "0x8" = "EBI_nCS0", "0x9" = "I2S1_DO", "0xA" = "SC1_CLK", "0xB" = "TM4", "0xD" = "INT2", "0xE" = "ECAP1_IC2" }
+
+[[pins]]
+pin = "PG5"
+physical_pin = 46
+board_signal = "PG5"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM1_CH1", "0x2" = "UART5_nRTS", "0x3" = "UART6_TXD", "0x5" = "SPI3_CLK", "0x6" = "ECAP0_IC0", "0x7" = "EBI_ADR19", "0x8" = "EBI_ALE", "0x9" = "I2S1_DI", "0xA" = "SC1_DAT", "0xB" = "TM4_EXT" }
+
+[[pins]]
+pin = "PG6"
+physical_pin = 47
+board_signal = "PG6"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM1_CH2", "0x2" = "UART5_RXD", "0x3" = "CAN1_RXD", "0x5" = "SPI3_MOSI", "0x6" = "ECAP0_IC1", "0x7" = "EBI_nRD", "0x9" = "I2S1_BCLK", "0xA" = "SC1_RST", "0xB" = "TM7", "0xD" = "INT3" }
+
+[[pins]]
+pin = "PG7"
+physical_pin = 48
+board_signal = "PG7"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM1_CH3", "0x2" = "UART5_TXD", "0x3" = "CAN1_TXD", "0x5" = "SPI3_MISO", "0x6" = "ECAP0_IC2", "0x7" = "EBI_nWR", "0x9" = "I2S1_LRCK", "0xA" = "SC1_PWR", "0xB" = "TM7_EXT" }
+
+[[pins]]
+pin = "PG8"
+physical_pin = 91
+board_signal = "LCM_VSYNC"
+board_mfp = 0x6
+alt = { "0x1" = "EPWM1_CH4", "0x2" = "UART12_RXD", "0x3" = "CAN3_RXD", "0x5" = "SPI2_SS0", "0x6" = "LCM_VSYNC", "0x7" = "I2C3_SDA", "0xC" = "EBI_AD7", "0xD" = "EBI_nCS0" }
+
+[[pins]]
+pin = "PG9"
+physical_pin = 92
+board_signal = "LCM_HSYNC"
+board_mfp = 0x6
+alt = { "0x1" = "EPWM1_CH5", "0x2" = "UART12_TXD", "0x3" = "CAN3_TXD", "0x5" = "SPI2_CLK", "0x6" = "LCM_HSYNC", "0x7" = "I2C3_SCL", "0xC" = "EBI_AD8", "0xD" = "EBI_nCS1" }
+
+[[pins]]
+pin = "PG10"
+physical_pin = 93
+board_signal = "LCM_CLK"
+board_mfp = 0x6
+alt = { "0x2" = "UART12_nRTS", "0x3" = "UART13_TXD", "0x5" = "SPI2_MOSI", "0x6" = "LCM_CLK", "0xC" = "EBI_AD9", "0xD" = "EBI_nWRH" }
+
+[[pins]]
+pin = "PG11"
+physical_pin = 50
+board_signal = "I2S0_MCLK"
+board_mfp = 0x5
+alt = { "0x3" = "JTAG_TDO", "0x5" = "I2S0_MCLK", "0x6" = "NAND_RDY1", "0x7" = "EBI_nWRH", "0x8" = "EBI_nCS1", "0xA" = "EBI_AD0" }
+
+[[pins]]
+pin = "PG12"
+physical_pin = 51
+board_signal = "I2S0_LRCK"
+board_mfp = 0x5
+alt = { "0x3" = "JTAG_TCK/SW_CLK", "0x5" = "I2S0_LRCK", "0x7" = "EBI_nWRL", "0xA" = "EBI_AD1" }
+
+[[pins]]
+pin = "PG13"
+physical_pin = 52
+board_signal = "I2S0_BCLK"
+board_mfp = 0x5
+alt = { "0x3" = "JTAG_TMS/SW_DIO", "0x5" = "I2S0_BCLK", "0x7" = "EBI_MCLK", "0xA" = "EBI_AD2" }
+
+[[pins]]
+pin = "PG14"
+physical_pin = 53
+board_signal = "I2S0_DI"
+board_mfp = 0x5
+alt = { "0x3" = "JTAG_TDI", "0x5" = "I2S0_DI", "0x6" = "NAND_nCS1", "0x7" = "EBI_ALE", "0xA" = "EBI_AD3" }
+
+[[pins]]
+pin = "PG15"
+physical_pin = 54
+board_signal = "I2S0_DO"
+board_mfp = 0x5
+alt = { "0x3" = "JTAG_nTRST", "0x5" = "I2S0_DO", "0x7" = "EBI_nCS0", "0xA" = "EBI_AD4" }
+
+[[pins]]
+pin = "PH0"
+physical_pin = 103
+board_signal = "LCM_DATA8"
+board_mfp = 0x6
+alt = { "0x2" = "UART8_nCTS", "0x3" = "UART7_RXD", "0x6" = "LCM_DATA8" }
+
+[[pins]]
+pin = "PH1"
+physical_pin = 104
+board_signal = "LCM_DATA9"
+board_mfp = 0x6
+alt = { "0x2" = "UART8_nRTS", "0x3" = "UART7_TXD", "0x6" = "LCM_DATA9" }
+
+[[pins]]
+pin = "PH2"
+physical_pin = 105
+board_signal = "LCM_DATA10"
+board_mfp = 0x6
+alt = { "0x2" = "UART8_RXD", "0x6" = "LCM_DATA10" }
+
+[[pins]]
+pin = "PH3"
+physical_pin = 107
+board_signal = "LCM_DATA11"
+board_mfp = 0x6
+alt = { "0x2" = "UART8_TXD", "0x6" = "LCM_DATA11" }
+
+[[pins]]
+pin = "PH4"
+physical_pin = 108
+board_signal = "LCM_DATA12"
+board_mfp = 0x6
+alt = { "0x2" = "UART10_nCTS", "0x3" = "UART9_RXD", "0x6" = "LCM_DATA12" }
+
+[[pins]]
+pin = "PH5"
+physical_pin = 109
+board_signal = "LCM_DATA13"
+board_mfp = 0x6
+alt = { "0x2" = "UART10_nRTS", "0x3" = "UART9_TXD", "0x6" = "LCM_DATA13" }
+
+[[pins]]
+pin = "PH6"
+physical_pin = 110
+board_signal = "LCM_DATA14"
+board_mfp = 0x6
+alt = { "0x2" = "UART10_RXD", "0x6" = "LCM_DATA14" }
+
+[[pins]]
+pin = "PH7"
+physical_pin = 111
+board_signal = "LCM_DATA15"
+board_mfp = 0x6
+alt = { "0x2" = "UART10_TXD", "0x6" = "LCM_DATA15" }
+
+[[pins]]
+pin = "PH12"
+physical_pin = 116
+board_signal = "LCM_DATA20"
+board_mfp = 0x6
+alt = { "0x2" = "UART14_nCTS", "0x3" = "UART13_RXD", "0x6" = "LCM_DATA20" }
+
+[[pins]]
+pin = "PH13"
+physical_pin = 117
+board_signal = "LCM_DATA21"
+board_mfp = 0x6
+alt = { "0x2" = "UART14_nRTS", "0x3" = "UART13_TXD", "0x6" = "LCM_DATA21" }
+
+[[pins]]
+pin = "PH14"
+physical_pin = 118
+board_signal = "LCM_DATA22"
+board_mfp = 0x6
+alt = { "0x2" = "UART14_RXD", "0x6" = "LCM_DATA22" }
+
+[[pins]]
+pin = "PH15"
+physical_pin = 119
+board_signal = "LCM_DATA23"
+board_mfp = 0x6
+alt = { "0x2" = "UART14_TXD", "0x6" = "LCM_DATA23" }
+
+[[pins]]
+pin = "PI8"
+physical_pin = 95
+board_signal = "LCM_DATA0"
+board_mfp = 0x6
+alt = { "0x2" = "UART4_nCTS", "0x3" = "UART3_RXD", "0x6" = "LCM_DATA0", "0xC" = "EBI_AD11" }
+
+[[pins]]
+pin = "PI9"
+physical_pin = 96
+board_signal = "LCM_DATA1"
+board_mfp = 0x6
+alt = { "0x2" = "UART4_nRTS", "0x3" = "UART3_TXD", "0x6" = "LCM_DATA1", "0xC" = "EBI_AD12" }
+
+[[pins]]
+pin = "PI10"
+physical_pin = 97
+board_signal = "LCM_DATA2"
+board_mfp = 0x6
+alt = { "0x2" = "UART4_RXD", "0x6" = "LCM_DATA2", "0xC" = "EBI_AD13" }
+
+[[pins]]
+pin = "PI11"
+physical_pin = 98
+board_signal = "LCM_DATA3"
+board_mfp = 0x6
+alt = { "0x2" = "UART4_TXD", "0x6" = "LCM_DATA3", "0xC" = "EBI_AD14" }
+
+[[pins]]
+pin = "PI12"
+physical_pin = 99
+board_signal = "LCM_DATA4"
+board_mfp = 0x6
+alt = { "0x2" = "UART6_nCTS", "0x3" = "UART5_RXD", "0x6" = "LCM_DATA4" }
+
+[[pins]]
+pin = "PI13"
+physical_pin = 100
+board_signal = "LCM_DATA5"
+board_mfp = 0x6
+alt = { "0x2" = "UART6_nRTS", "0x3" = "UART5_TXD", "0x6" = "LCM_DATA5" }
+
+[[pins]]
+pin = "PI14"
+physical_pin = 101
+board_signal = "LCM_DATA6"
+board_mfp = 0x6
+alt = { "0x2" = "UART6_RXD", "0x6" = "LCM_DATA6" }
+
+[[pins]]
+pin = "PI15"
+physical_pin = 102
+board_signal = "LCM_DATA7"
+board_mfp = 0x6
+alt = { "0x2" = "UART6_TXD", "0x6" = "LCM_DATA7" }
+
+[[pins]]
+pin = "PJ4"
+physical_pin = 82
+board_signal = "SD1_WP"
+board_mfp = 0x6
+alt = { "0x4" = "I2C3_SDA", "0x6" = "SD1_WP" }
+
+[[pins]]
+pin = "PJ5"
+physical_pin = 83
+board_signal = "SD1_nCD"
+board_mfp = 0x6
+alt = { "0x4" = "I2C3_SCL", "0x6" = "SD1_nCD" }
+
+[[pins]]
+pin = "PJ6"
+physical_pin = 85
+board_signal = "SD1_CMD"
+board_mfp = 0x6
+alt = { "0x3" = "CAN3_RXD", "0x6" = "SD1_CMD/eMMC1_CMD" }
+
+[[pins]]
+pin = "PJ7"
+physical_pin = 86
+board_signal = "SD1_CLK"
+board_mfp = 0x6
+alt = { "0x3" = "CAN3_TXD", "0x6" = "SD1_CLK/eMMC1_CLK" }
+
+[[pins]]
+pin = "PJ8"
+physical_pin = 87
+board_signal = "SD1_DAT0"
+board_mfp = 0x6
+alt = { "0x4" = "I2C4_SDA", "0x6" = "SD1_DAT0/eMMC1_DAT0" }
+
+[[pins]]
+pin = "PJ9"
+physical_pin = 88
+board_signal = "SD1_DAT1"
+board_mfp = 0x6
+alt = { "0x4" = "I2C4_SCL", "0x6" = "SD1_DAT1/eMMC1_DAT1" }
+
+[[pins]]
+pin = "PJ10"
+physical_pin = 89
+board_signal = "SD1_DAT2"
+board_mfp = 0x6
+alt = { "0x3" = "CAN0_RXD", "0x6" = "SD1_DAT2/eMMC1_DAT2" }
+
+[[pins]]
+pin = "PJ11"
+physical_pin = 90
+board_signal = "SD1_DAT3"
+board_mfp = 0x6
+alt = { "0x3" = "CAN0_TXD", "0x6" = "SD1_DAT3/eMMC1_DAT3" }
+
+[[pins]]
+pin = "PK4"
+physical_pin = 94
+board_signal = "LCM_DEN"
+board_mfp = 0x6
+alt = { "0x2" = "UART12_nCTS", "0x3" = "UART13_RXD", "0x5" = "SPI2_MISO", "0x6" = "LCM_DEN", "0xC" = "EBI_AD10", "0xD" = "EBI_nWRL" }
+
+[[pins]]
+pin = "PK9"
+physical_pin = 65
+board_signal = "SD_NRST"
+board_mfp = 0x0
+alt = { "0x4" = "I2C3_SCL", "0x6" = "CCAP0_SCLK", "0x8" = "EBI_AD0", "0xA" = "EBI_ADR0" }
+
+[[pins]]
+pin = "PK10"
+physical_pin = 66
+board_signal = "KEY0"
+board_mfp = 0x0
+alt = { "0x3" = "CAN1_RXD", "0x6" = "CCAP0_PIXCLK", "0x8" = "EBI_AD1", "0xA" = "EBI_ADR1" }
+
+[[pins]]
+pin = "PK11"
+physical_pin = 67
+board_signal = "KEY1"
+board_mfp = 0x0
+alt = { "0x3" = "CAN1_TXD", "0x6" = "CCAP0_HSYNC", "0x8" = "EBI_AD2", "0xA" = "EBI_ADR2" }
+
+[[pins]]
+pin = "PK12"
+physical_pin = 167
+board_signal = "INT2"
+board_mfp = 0xD
+alt = { "0x1" = "EPWM2_CH0", "0x2" = "UART1_nCTS", "0x3" = "UART13_RXD", "0x4" = "I2C4_SDA", "0x5" = "I2S0_LRCK", "0x6" = "SPI1_SS0", "0x8" = "SC0_CLK", "0xB" = "TM10", "0xD" = "INT2" }
+
+[[pins]]
+pin = "PL12"
+physical_pin = 4
+board_signal = "HSUSBH_PWREN"
+board_mfp = 0x9
+alt = { "0x1" = "EPWM0_SYNC_IN", "0x2" = "UART7_nCTS", "0x3" = "ECAP1_IC0", "0x4" = "UART14_RXD", "0x5" = "SPI0_SS0", "0x6" = "I2S1_LRCK", "0x7" = "SC1_CLK", "0x8" = "EBI_AD0", "0x9" = "HSUSBH_PWREN", "0xA" = "I2C2_SDA", "0xB" = "TM0", "0xC" = "EPWM0_CH2", "0xD" = "EBI_AD11", "0xE" = "RGMII0_PPS", "0xF" = "RMII0_PPS" }
+
+[[pins]]
+pin = "PL13"
+physical_pin = 5
+board_signal = "HSUSBH_OVC"
+board_mfp = 0x9
+alt = { "0x1" = "EPWM0_SYNC_OUT", "0x2" = "UART7_nRTS", "0x3" = "ECAP1_IC1", "0x4" = "UART14_TXD", "0x5" = "SPI0_CLK", "0x6" = "I2S1_BCLK", "0x7" = "SC1_DAT", "0x8" = "EBI_AD1", "0x9" = "HSUSBH_OVC", "0xA" = "I2C2_SCL", "0xB" = "TM0_EXT", "0xC" = "EPWM0_CH3", "0xD" = "EBI_AD12", "0xE" = "RGMII1_PPS", "0xF" = "RMII1_PPS" }
+
+[[pins]]
+pin = "PL14"
+physical_pin = 6
+board_signal = "PL14"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM0_CH2", "0x2" = "UART7_RXD", "0x4" = "CAN1_RXD", "0x5" = "SPI0_MOSI", "0x6" = "I2S1_DI", "0x7" = "SC1_RST", "0x8" = "EBI_AD2", "0xB" = "TM2", "0xC" = "INT0", "0xD" = "EBI_AD13" }
+
+[[pins]]
+pin = "PL15"
+physical_pin = 7
+board_signal = "PL15"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM0_CH1", "0x2" = "UART7_TXD", "0x3" = "TRACE_CLK", "0x4" = "CAN1_TXD", "0x5" = "SPI0_MISO", "0x6" = "I2S1_DO", "0x7" = "SC1_PWR", "0x8" = "EBI_AD3", "0xB" = "TM2_EXT", "0xC" = "INT2", "0xD" = "EBI_AD14" }
+
+[[pins]]
+pin = "PM0"
+physical_pin = 68
+board_signal = "I2C4_SDA"
+board_mfp = 0x4
+alt = { "0x4" = "I2C4_SDA", "0x6" = "CCAP0_VSYNC", "0x8" = "EBI_AD3", "0xA" = "EBI_ADR3" }
+
+[[pins]]
+pin = "PM1"
+physical_pin = 69
+board_signal = "I2C4_SCL"
+board_mfp = 0x4
+alt = { "0x4" = "I2C4_SCL", "0x5" = "SPI3_I2SMCLK", "0x6" = "CCAP0_SFIELD", "0x8" = "EBI_AD4", "0xA" = "EBI_ADR4" }
+
+[[pins]]
+pin = "PM2"
+physical_pin = 70
+board_signal = "KEY2"
+board_mfp = 0x0
+alt = { "0x3" = "CAN3_RXD", "0x6" = "CCAP0_DATA0", "0x8" = "EBI_AD5", "0xA" = "EBI_ADR5" }
+
+[[pins]]
+pin = "PM3"
+physical_pin = 71
+board_signal = "PM3"
+board_mfp = 0x0
+alt = { "0x3" = "CAN3_TXD", "0x6" = "CCAP0_DATA1", "0x8" = "EBI_AD6", "0xA" = "EBI_ADR6" }
+
+[[pins]]
+pin = "PM4"
+physical_pin = 72
+board_signal = "I2C5_SDA"
+board_mfp = 0x4
+alt = { "0x4" = "I2C5_SDA", "0x6" = "CCAP0_DATA2", "0x8" = "EBI_AD7", "0xA" = "EBI_ADR7" }
+
+[[pins]]
+pin = "PM5"
+physical_pin = 73
+board_signal = "I2C5_SCL"
+board_mfp = 0x4
+alt = { "0x4" = "I2C5_SCL", "0x6" = "CCAP0_DATA3", "0x8" = "EBI_AD8", "0xA" = "EBI_ADR8" }
+
+[[pins]]
+pin = "PM6"
+physical_pin = 74
+board_signal = "AUDIO_JKEN"
+board_mfp = 0x0
+alt = { "0x3" = "CAN0_RXD", "0x6" = "CCAP0_DATA4", "0x8" = "EBI_AD9", "0xA" = "EBI_ADR9" }
+
+[[pins]]
+pin = "PM7"
+physical_pin = 75
+board_signal = "AUDIO_JKDET"
+board_mfp = 0x0
+alt = { "0x3" = "CAN0_TXD", "0x6" = "CCAP0_DATA5", "0x8" = "EBI_AD10", "0xA" = "EBI_ADR10" }
+
+[[pins]]
+pin = "PM8"
+physical_pin = 77
+board_signal = "I2C0_SDA"
+board_mfp = 0x4
+alt = { "0x4" = "I2C0_SDA", "0x6" = "CCAP0_DATA6", "0x8" = "EBI_AD11", "0xA" = "EBI_ADR11" }
+
+[[pins]]
+pin = "PM9"
+physical_pin = 78
+board_signal = "I2C0_SCL"
+board_mfp = 0x4
+alt = { "0x4" = "I2C0_SCL", "0x6" = "CCAP0_DATA7", "0x8" = "EBI_AD12", "0xA" = "EBI_ADR12" }
+
+[[pins]]
+pin = "PM10"
+physical_pin = 79
+board_signal = "SD0_PWR_CTRL"
+board_mfp = 0x0
+alt = { "0x1" = "EPWM1_CH2", "0x3" = "CAN2_RXD", "0x5" = "SPI3_SS0", "0x6" = "CCAP0_DATA8", "0x7" = "SPI2_I2SMCLK", "0x8" = "EBI_AD13", "0xA" = "EBI_ADR13" }
+
+[[pins]]
+pin = "PM11"
+physical_pin = 80
+board_signal = "EPWM1_CH3"
+board_mfp = 0x1
+alt = { "0x1" = "EPWM1_CH3", "0x3" = "CAN2_TXD", "0x5" = "SPI3_SS1", "0x6" = "CCAP0_DATA9", "0x7" = "SPI2_SS1", "0x8" = "EBI_AD14", "0xA" = "EBI_ADR14" }
+
+[[pins]]
+pin = "PN0"
+physical_pin = 152
+board_signal = "PN0"
+board_mfp = 0x0
+alt = { "0x4" = "I2C2_SDA", "0x6" = "CCAP1_DATA0" }
+
+[[pins]]
+pin = "PN1"
+physical_pin = 153
+board_signal = "PN1"
+board_mfp = 0x0
+alt = { "0x4" = "I2C2_SCL", "0x6" = "CCAP1_DATA1" }
+
+[[pins]]
+pin = "PN2"
+physical_pin = 154
+board_signal = "CAN0_RXD"
+board_mfp = 0x3
+alt = { "0x3" = "CAN0_RXD", "0x6" = "CCAP1_DATA2" }
+
+[[pins]]
+pin = "PN3"
+physical_pin = 155
+board_signal = "CAN0_TXD"
+board_mfp = 0x3
+alt = { "0x3" = "CAN0_TXD", "0x6" = "CCAP1_DATA3" }
+
+[[pins]]
+pin = "PN4"
+physical_pin = 156
+board_signal = "PN4"
+board_mfp = 0x0
+alt = { "0x4" = "I2C1_SDA", "0x6" = "CCAP1_DATA4" }
+
+[[pins]]
+pin = "PN5"
+physical_pin = 157
+board_signal = "PN5"
+board_mfp = 0x0
+alt = { "0x4" = "I2C1_SCL", "0x6" = "CCAP1_DATA5" }
+
+[[pins]]
+pin = "PN6"
+physical_pin = 159
+board_signal = "LED0"
+board_mfp = 0x0
+alt = { "0x3" = "CAN1_RXD", "0x6" = "CCAP1_DATA6" }
+
+[[pins]]
+pin = "PN7"
+physical_pin = 160
+board_signal = "LED1"
+board_mfp = 0x0
+alt = { "0x3" = "CAN1_TXD", "0x6" = "CCAP1_DATA7" }
+
+[[pins]]
+pin = "PN10"
+physical_pin = 161
+board_signal = "LED2"
+board_mfp = 0x0
+alt = { "0x3" = "CAN2_RXD", "0x4" = "USBHL2_DM", "0x6" = "CCAP1_SCLK" }
+
+[[pins]]
+pin = "PN11"
+physical_pin = 162
+board_signal = "SD_LP"
+board_mfp = 0x0
+alt = { "0x3" = "CAN2_TXD", "0x6" = "CCAP1_PIXCLK" }
+
+[[pins]]
+pin = "PN12"
+physical_pin = 163
+board_signal = "UART6_nCTS"
+board_mfp = 0x2
+alt = { "0x2" = "UART6_nCTS", "0x3" = "UART12_RXD", "0x4" = "I2C5_SDA", "0x6" = "CCAP1_HSYNC" }
+
+[[pins]]
+pin = "PN13"
+physical_pin = 164
+board_signal = "UART6_nRTS"
+board_mfp = 0x2
+alt = { "0x2" = "UART6_nRTS", "0x3" = "UART12_TXD", "0x4" = "I2C5_SCL", "0x6" = "CCAP1_VSYNC" }
+
+[[pins]]
+pin = "PN14"
+physical_pin = 165
+board_signal = "UART6_RXD"
+board_mfp = 0x2
+alt = { "0x2" = "UART6_RXD", "0x3" = "CAN3_RXD", "0x4" = "USBHL3_DM", "0x5" = "SPI1_SS1", "0x6" = "CCAP1_SFIELD", "0x7" = "SPI1_I2SMCLK" }
+
+[[pins]]
+pin = "PN15"
+physical_pin = 166
+board_signal = "UART6_TXD"
+board_mfp = 0x2
+alt = { "0x1" = "EPWM2_CH4", "0x2" = "UART6_TXD", "0x3" = "CAN3_TXD", "0x4" = "USBHL3_DP", "0x5" = "I2S0_MCLK", "0x6" = "SPI1_SS1", "0x7" = "SPI1_I2SMCLK", "0x8" = "SC0_nCD", "0x9" = "EADC0_ST", "0xA" = "CLKO", "0xB" = "TM6" }

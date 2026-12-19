@@ -1,0 +1,535 @@
+# N9H20K51N (LQFP128) chip-level alternate functions, bonded GP pins only.
+# Alt function names: N9H20 datasheet Rev1.29 LQFP128 pin list (pp.16-23),
+# plus CMOS sensor names from UM Table 2-13 (pp.21-24).
+# MFP is a 2-bit field per pin in REG_GPAFUN..REG_GPEFUN (GCR+0x80..0x90,
+# MF_GPxN = bits [2N+1:2N]); 0 = GPIO on every pin (BSP libgpio clears the
+# field for GPIO). Values in alt{} are verified from OpenNuvoton
+# N9H20_emWin_NonOS BSP driver sources; functions whose 2-bit value was not
+# found in any BSP driver are listed in alt_unknown[] instead of guessed.
+# board_mfp/board_signal = this board's selection (board_mfp omitted where
+# the board function's value is unverified: GPA5, GPD0-GPD4).
+
+[[pins]]
+pin = "GPA0"
+physical_pin = 75
+board_signal = "SD0_CD"
+board_mfp = 0
+alt = {}
+
+[[pins]]
+pin = "GPA1"
+physical_pin = 74
+board_signal = "LCD_BL_CTRL"
+board_mfp = 0
+alt = { "3" = "SD_CD_N" }
+
+[[pins]]
+pin = "GPA2"
+physical_pin = 73
+board_signal = "KEY_GPA2"
+board_mfp = 0
+alt = {}
+alt_unknown = ["LMVSYNC", "LFMARK", "KPI_SO0"]
+
+[[pins]]
+pin = "GPA3"
+physical_pin = 72
+board_signal = "KEY_GPA3"
+board_mfp = 0
+alt = {}
+alt_unknown = ["UHL_DP1", "KPI_SO1"]
+
+[[pins]]
+pin = "GPA4"
+physical_pin = 71
+board_signal = "KEY_GPA4"
+board_mfp = 0
+alt = {}
+alt_unknown = ["UHL_DM1", "KPI_SO2"]
+
+[[pins]]
+pin = "GPA5"
+physical_pin = 70
+board_signal = "SPI0_CS1N"
+alt = {}
+alt_unknown = ["SPI0_CS1N", "KPI_SO3"]
+
+[[pins]]
+pin = "GPA6"
+physical_pin = 69
+board_signal = "LCD_BL_EN"
+board_mfp = 0
+alt = {}
+alt_unknown = ["SPI1_CS1N", "KPI_SO4"]
+
+[[pins]]
+pin = "GPA7"
+physical_pin = 98
+board_signal = "NAND_WP_KEY"
+board_mfp = 0
+alt = {}
+alt_unknown = ["KPI_SO5"]
+
+[[pins]]
+pin = "GPA10"
+physical_pin = 117
+board_signal = "UART0_TXD"
+board_mfp = 3
+alt = { "3" = "URTXD" }
+alt_unknown = ["SPI1_CS1N"]
+
+[[pins]]
+pin = "GPA11"
+physical_pin = 118
+board_signal = "UART0_RXD"
+board_mfp = 3
+alt = { "3" = "URRXD" }
+alt_unknown = ["LMVSYNC", "LFMARK"]
+
+[[pins]]
+pin = "GPB0"
+physical_pin = 3
+board_signal = "CMOS_SP_CLKO"
+board_mfp = 0
+alt = { "2" = "SD1_DAT1" }
+alt_unknown = ["UHL_DP1", "CMOS_SP_CLKO"]
+
+[[pins]]
+pin = "GPB1"
+physical_pin = 2
+board_signal = "CMOS_SP_PCLK"
+board_mfp = 0
+alt = { "2" = "SD1_DAT0" }
+alt_unknown = ["UHL_DM1", "CMOS_SP_PCLK"]
+
+[[pins]]
+pin = "GPB2"
+physical_pin = 1
+board_signal = "I2S_MCLK"
+board_mfp = 1
+alt = { "1" = "I2S_MCLK", "2" = "SD1_CLK" }
+alt_unknown = ["CMOS_SP_HSYNC"]
+
+[[pins]]
+pin = "GPB3"
+physical_pin = 128
+board_signal = "I2S_BCLK"
+board_mfp = 1
+alt = { "1" = "I2S_BCLK", "2" = "SD1_CMD" }
+alt_unknown = ["CMOS_SP_VSYNC"]
+
+[[pins]]
+pin = "GPB4"
+physical_pin = 127
+board_signal = "I2S_LRCLK"
+board_mfp = 1
+alt = { "1" = "I2S_WS", "2" = "SD1_DAT3" }
+alt_unknown = ["CMOS_PWR_DN"]
+
+[[pins]]
+pin = "GPB5"
+physical_pin = 126
+board_signal = "I2S_DO"
+board_mfp = 1
+alt = { "1" = "I2S_DOUT", "2" = "SD1_DAT2" }
+alt_unknown = ["CMOS_SP_D0"]
+
+[[pins]]
+pin = "GPB6"
+physical_pin = 125
+board_signal = "I2S_DI"
+board_mfp = 1
+alt = { "1" = "I2S_DIN" }
+alt_unknown = ["CMOS_SP_D1"]
+
+[[pins]]
+pin = "GPB7"
+physical_pin = 124
+board_signal = "LCD_DATA18"
+board_mfp = 2
+alt = { "2" = "LVDATA18" }
+alt_unknown = ["CMOS_SP_D2"]
+
+[[pins]]
+pin = "GPB8"
+physical_pin = 123
+board_signal = "LCD_DATA19"
+board_mfp = 2
+alt = { "2" = "LVDATA19" }
+alt_unknown = ["CMOS_SP_D3"]
+
+[[pins]]
+pin = "GPB9"
+physical_pin = 122
+board_signal = "LCD_DATA20"
+board_mfp = 2
+alt = { "1" = "SPI1_CLK", "2" = "LVDATA20" }
+alt_unknown = ["CMOS_SP_D4"]
+
+[[pins]]
+pin = "GPB10"
+physical_pin = 121
+board_signal = "LCD_DATA21"
+board_mfp = 2
+alt = { "1" = "SPI1_CS0N", "2" = "LVDATA21" }
+alt_unknown = ["CMOS_SP_D5"]
+
+[[pins]]
+pin = "GPB11"
+physical_pin = 120
+board_signal = "LCD_DATA22"
+board_mfp = 2
+alt = { "1" = "SPI1_DI", "2" = "LVDATA22" }
+alt_unknown = ["CMOS_SP_D6"]
+
+[[pins]]
+pin = "GPB12"
+physical_pin = 119
+board_signal = "LCD_DATA23"
+board_mfp = 2
+alt = { "1" = "SPI1_DO", "2" = "LVDATA23" }
+alt_unknown = ["CMOS_SP_D7"]
+
+[[pins]]
+pin = "GPB13"
+physical_pin = 5
+board_signal = "I2C_SCL"
+board_mfp = 3
+alt = { "3" = "ISCK" }
+
+[[pins]]
+pin = "GPB14"
+physical_pin = 4
+board_signal = "I2C_SDA"
+board_mfp = 3
+alt = { "3" = "ISDA" }
+alt_unknown = ["LFMARK", "LMVSYNC"]
+
+[[pins]]
+pin = "GPB15"
+physical_pin = 54
+board_signal = "LCD_PCLK"
+board_mfp = 3
+alt = { "3" = "LPCLK" }
+alt_unknown = ["LCS"]
+
+[[pins]]
+pin = "GPC0"
+physical_pin = 48
+board_signal = "LCD_DATA0"
+board_mfp = 3
+alt = { "3" = "LVDATA0" }
+
+[[pins]]
+pin = "GPC1"
+physical_pin = 47
+board_signal = "LCD_DATA1"
+board_mfp = 3
+alt = { "3" = "LVDATA1" }
+
+[[pins]]
+pin = "GPC2"
+physical_pin = 46
+board_signal = "LCD_DATA2"
+board_mfp = 3
+alt = { "3" = "LVDATA2" }
+
+[[pins]]
+pin = "GPC3"
+physical_pin = 45
+board_signal = "LCD_DATA3"
+board_mfp = 3
+alt = { "3" = "LVDATA3" }
+
+[[pins]]
+pin = "GPC4"
+physical_pin = 44
+board_signal = "LCD_DATA4"
+board_mfp = 3
+alt = { "3" = "LVDATA4" }
+
+[[pins]]
+pin = "GPC5"
+physical_pin = 43
+board_signal = "LCD_DATA5"
+board_mfp = 3
+alt = { "3" = "LVDATA5" }
+
+[[pins]]
+pin = "GPC6"
+physical_pin = 42
+board_signal = "LCD_DATA6"
+board_mfp = 3
+alt = { "3" = "LVDATA6" }
+
+[[pins]]
+pin = "GPC7"
+physical_pin = 41
+board_signal = "LCD_DATA7"
+board_mfp = 3
+alt = { "3" = "LVDATA7" }
+
+[[pins]]
+pin = "GPC8"
+physical_pin = 40
+board_signal = "LCD_DATA8"
+board_mfp = 3
+alt = { "3" = "LVDATA8" }
+alt_unknown = ["KPI_SI0", "CMOS_SP_D0"]
+
+[[pins]]
+pin = "GPC9"
+physical_pin = 39
+board_signal = "LCD_DATA9"
+board_mfp = 3
+alt = { "3" = "LVDATA9" }
+alt_unknown = ["KPI_SI1", "CMOS_SP_D1"]
+
+[[pins]]
+pin = "GPC10"
+physical_pin = 38
+board_signal = "LCD_DATA10"
+board_mfp = 3
+alt = { "3" = "LVDATA10" }
+alt_unknown = ["KPI_SI2", "CMOS_SP_D2"]
+
+[[pins]]
+pin = "GPC11"
+physical_pin = 37
+board_signal = "LCD_DATA11"
+board_mfp = 3
+alt = { "3" = "LVDATA11" }
+alt_unknown = ["KPI_SI3", "CMOS_SP_D3"]
+
+[[pins]]
+pin = "GPC12"
+physical_pin = 36
+board_signal = "LCD_DATA12"
+board_mfp = 3
+alt = { "3" = "LVDATA12" }
+alt_unknown = ["KPI_SI4", "CMOS_SP_D4"]
+
+[[pins]]
+pin = "GPC13"
+physical_pin = 35
+board_signal = "LCD_DATA13"
+board_mfp = 3
+alt = { "3" = "LVDATA13" }
+alt_unknown = ["KPI_SI5", "CMOS_SP_D5"]
+
+[[pins]]
+pin = "GPC14"
+physical_pin = 34
+board_signal = "LCD_DATA14"
+board_mfp = 3
+alt = { "3" = "LVDATA14" }
+alt_unknown = ["KPI_SI6", "CMOS_SP_D6"]
+
+[[pins]]
+pin = "GPC15"
+physical_pin = 33
+board_signal = "LCD_DATA15"
+board_mfp = 3
+alt = { "3" = "LVDATA15" }
+alt_unknown = ["KPI_SI7", "CMOS_SP_D7"]
+
+[[pins]]
+pin = "GPD0"
+physical_pin = 77
+board_signal = "JTAG_TCK"
+alt = { "2" = "PWM0" }
+alt_unknown = ["TCK", "SPI1_CS1N"]
+
+[[pins]]
+pin = "GPD1"
+physical_pin = 78
+board_signal = "JTAG_TMS"
+alt = { "1" = "HUR_TXD", "2" = "PWM1" }
+alt_unknown = ["TMS"]
+
+[[pins]]
+pin = "GPD2"
+physical_pin = 79
+board_signal = "JTAG_TDI"
+alt = { "1" = "HUR_RXD", "2" = "PWM2" }
+alt_unknown = ["TDI"]
+
+[[pins]]
+pin = "GPD3"
+physical_pin = 80
+board_signal = "JTAG_TDO"
+alt = { "2" = "PWM3" }
+alt_unknown = ["TDO", "HUR_CTS"]
+
+[[pins]]
+pin = "GPD4"
+physical_pin = 81
+board_signal = "JTAG_NTRST"
+alt = {}
+alt_unknown = ["TRSTN", "HUR_RTS", "SPI0_CS1N"]
+
+[[pins]]
+pin = "GPD5"
+physical_pin = 108
+board_signal = "NAND_RB0N"
+board_mfp = 3
+alt = { "1" = "SD2_DAT3", "3" = "NBUSY0N" }
+
+[[pins]]
+pin = "GPD6"
+physical_pin = 107
+board_signal = "NAND_RB1N"
+board_mfp = 3
+alt = { "1" = "SD2_DAT2", "3" = "NBUSY1N" }
+
+[[pins]]
+pin = "GPD7"
+physical_pin = 110
+board_signal = "NAND_REN"
+board_mfp = 3
+alt = { "1" = "SD2_CLK", "3" = "NREN" }
+
+[[pins]]
+pin = "GPD8"
+physical_pin = 109
+board_signal = "NAND_WRN"
+board_mfp = 3
+alt = { "1" = "SD2_CMD", "3" = "NWRN" }
+
+[[pins]]
+pin = "GPD9"
+physical_pin = 52
+board_signal = "LCD_HSYNC"
+board_mfp = 3
+alt = { "3" = "LHSYNC" }
+alt_unknown = ["LWR", "LRW"]
+
+[[pins]]
+pin = "GPD10"
+physical_pin = 50
+board_signal = "LCD_VSYNC"
+board_mfp = 3
+alt = { "3" = "LVSYNC" }
+alt_unknown = ["LRD", "LEN"]
+
+[[pins]]
+pin = "GPD11"
+physical_pin = 49
+board_signal = "LCD_DEN"
+board_mfp = 3
+alt = { "3" = "LVDE" }
+alt_unknown = ["LRS"]
+
+[[pins]]
+pin = "GPD12"
+physical_pin = 6
+board_signal = "SPI0_CLK"
+board_mfp = 3
+alt = { "3" = "SPI0_CLK" }
+
+[[pins]]
+pin = "GPD13"
+physical_pin = 7
+board_signal = "SPI0_CS0N"
+board_mfp = 3
+alt = { "3" = "SPI0_CS0N" }
+
+[[pins]]
+pin = "GPD14"
+physical_pin = 8
+board_signal = "SPI0_DI"
+board_mfp = 3
+alt = { "3" = "SPI0_DI" }
+
+[[pins]]
+pin = "GPD15"
+physical_pin = 9
+board_signal = "SPI0_DO"
+board_mfp = 3
+alt = { "3" = "SPI0_DO" }
+
+[[pins]]
+pin = "GPE0"
+physical_pin = 32
+board_signal = "LCD_DATA16"
+board_mfp = 3
+alt = { "3" = "LVDATA16" }
+alt_unknown = ["CMOS_SP_HSYNC"]
+
+[[pins]]
+pin = "GPE1"
+physical_pin = 31
+board_signal = "LCD_DATA17"
+board_mfp = 3
+alt = { "3" = "LVDATA17" }
+alt_unknown = ["CMOS_SP_VSYNC"]
+
+[[pins]]
+pin = "GPE2"
+physical_pin = 14
+board_signal = "SD0_DAT0"
+board_mfp = 2
+alt = { "2" = "SD0_DAT0" }
+
+[[pins]]
+pin = "GPE3"
+physical_pin = 15
+board_signal = "SD0_DAT1"
+board_mfp = 2
+alt = { "2" = "SD0_DAT1" }
+
+[[pins]]
+pin = "GPE4"
+physical_pin = 10
+board_signal = "SD0_DAT2"
+board_mfp = 2
+alt = { "2" = "SD0_DAT2" }
+
+[[pins]]
+pin = "GPE5"
+physical_pin = 11
+board_signal = "SD0_DAT3"
+board_mfp = 2
+alt = { "2" = "SD0_DAT3" }
+
+[[pins]]
+pin = "GPE6"
+physical_pin = 12
+board_signal = "SD0_CMD"
+board_mfp = 2
+alt = { "2" = "SD0_CMD" }
+
+[[pins]]
+pin = "GPE7"
+physical_pin = 13
+board_signal = "SD0_CLK"
+board_mfp = 2
+alt = { "2" = "SD0_CLK" }
+
+[[pins]]
+pin = "GPE8"
+physical_pin = 115
+board_signal = "NAND_CS0N"
+board_mfp = 3
+alt = { "1" = "SD2_DAT1", "3" = "NCS0N" }
+
+[[pins]]
+pin = "GPE9"
+physical_pin = 113
+board_signal = "NAND_CS1N"
+board_mfp = 3
+alt = { "1" = "SD2_DAT0", "3" = "NCS1N" }
+
+[[pins]]
+pin = "GPE10"
+physical_pin = 112
+board_signal = "NAND_ALE"
+board_mfp = 3
+alt = { "3" = "NALE" }
+
+[[pins]]
+pin = "GPE11"
+physical_pin = 111
+board_signal = "NAND_CLE"
+board_mfp = 3
+alt = { "3" = "NCLE" }

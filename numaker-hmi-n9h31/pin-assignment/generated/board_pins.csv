@@ -1,0 +1,129 @@
+physical_pin,pin,signal,port,bit,mfp,group,net,direction,connected_to,notes,source_page,confidence
+1,USB0_ID,USB0_ID,,,,,,in,USB0 Type-C CC/ID (sheet 10),"Dedicated USB pin, no MFP",4,high
+2,PG1,I2C0_SDA,G,1,8,i2c,,bidir,"NAU88C22 codec / LCD touch (sheets 7, 11)",,4,high
+3,PG0,I2C0_SCL,G,0,8,i2c,,out,"NAU88C22 codec / LCD touch (sheets 7, 11)",,4,high
+4,PG14,I2S_LRCK,G,14,8,i2s,,out,NAU88C22 (sheet 7),,4,high
+5,PG13,I2S_BCLK,G,13,8,i2s,,out,NAU88C22 (sheet 7),,4,high
+6,PG12,I2S_DI,G,12,8,i2s,,in,NAU88C22 (sheet 7),,4,high
+7,PG11,I2S_DO,G,11,8,i2s,,out,NAU88C22 (sheet 7),,4,high
+8,PG10,I2S_MCLK,G,10,8,i2s,,out,NAU88C22 (sheet 7),,4,high
+9,VDD33,VDD33,,,,,,,,3.3V IO supply,4,high
+10,VDD12,VDD12,,,,,,,,1.2V core supply,4,high
+11,MVDD,VDD18,,,,,VDD18,,,DDR IO supply,4,high
+12,MVDD,VDD18,,,,,VDD18,,,DDR IO supply,4,high
+13,VDD12,VDD12,,,,,,,,1.2V core supply,4,high
+14,PG9,LCD_DEN,G,9,2,vpost,,out,LCD connector (sheet 11),,4,high
+15,PG8,LCD_VSYNC,G,8,2,vpost,,out,LCD connector (sheet 11),,4,high
+16,PG7,LCD_HSYNC,G,7,2,vpost,,out,LCD connector (sheet 11),,4,high
+17,PG6,LCD_CLK,G,6,2,vpost,,out,LCD connector (sheet 11),,4,high
+18,PD15,LCD_DATA23,D,15,2,vpost,,out,LCD connector (sheet 11),,4,high
+19,PD14,LCD_DATA22,D,14,2,vpost,,out,LCD connector (sheet 11),,4,high
+20,PD13,LCD_DATA21,D,13,2,vpost,,out,LCD connector (sheet 11),,4,high
+21,PD12,LCD_DATA20,D,12,2,vpost,,out,LCD connector (sheet 11),,4,high
+22,PD11,LCD_DATA19,D,11,2,vpost,,out,LCD connector (sheet 11),,4,high
+23,PD10,LCD_DATA18,D,10,2,vpost,,out,LCD connector (sheet 11),,4,high
+24,PD9,LCD_DATA17,D,9,2,vpost,,out,LCD connector (sheet 11),,4,high
+25,PD8,LCD_DATA16,D,8,2,vpost,,out,LCD connector (sheet 11),,4,high
+26,PA15,LCD_DATA15,A,15,2,vpost,,out,LCD connector (sheet 11),,4,high
+27,PA14,LCD_DATA14,A,14,2,vpost,,out,LCD connector (sheet 11),,4,high
+28,PA13,LCD_DATA13,A,13,2,vpost,,out,LCD connector (sheet 11),,4,high
+29,PA12,LCD_DATA12,A,12,2,vpost,,out,LCD connector (sheet 11),,4,high
+30,PA11,LCD_DATA11,A,11,2,vpost,,out,LCD connector (sheet 11),,4,high
+31,PA10,LCD_DATA10,A,10,2,vpost,,out,LCD connector (sheet 11),,4,high
+32,VDD33,VDD33,,,,,,,,3.3V IO supply,4,high
+33,PA9,LCD_DATA9,A,9,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet9 sampled at reset (sheet 5); LCD function after boot,4,high
+34,PA8,LCD_DATA8,A,8,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet8 sampled at reset (sheet 5); LCD function after boot,4,high
+35,PA7,LCD_DATA7,A,7,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet7 sampled at reset (sheet 5); LCD function after boot,4,high
+36,PA6,LCD_DATA6,A,6,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet6 sampled at reset (sheet 5); LCD function after boot,4,high
+37,PA5,LCD_DATA5,A,5,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet5 sampled at reset (sheet 5); LCD function after boot,4,high
+38,PA4,LCD_DATA4,A,4,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet4 sampled at reset (sheet 5); LCD function after boot,4,high
+39,PA3,LCD_DATA3,A,3,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet3 sampled at reset (sheet 5); LCD function after boot,4,high
+40,PA2,LCD_DATA2,A,2,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet2 sampled at reset (sheet 5); LCD function after boot,4,high
+41,PA1,LCD_DATA1,A,1,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet1 sampled at reset (sheet 5); LCD function after boot,4,high
+42,PA0,LCD_DATA0,A,0,2,vpost,,out,LCD connector (sheet 11),Power-on strap PwrOnSet0 sampled at reset (sheet 5); LCD function after boot,4,high
+43,ADC6,TP_XM,,,,,,analog,Resistive touch panel (sheet 11),"Analog ADC input, no MFP",4,high
+44,ADC4,TP_YM,,,,,,analog,Resistive touch panel (sheet 11),"Analog ADC input, no MFP",4,high
+45,AVDD,ADC_VDD33,,,,,ADC_VDD33,,,ADC analog supply via R16 0 ohm from VDD33,4,high
+46,ADC7,TP_XP,,,,,,analog,Resistive touch panel (sheet 11),"Analog ADC input, no MFP",4,high
+47,ADC5,TP_YP,,,,,,analog,Resistive touch panel (sheet 11),"Analog ADC input, no MFP",4,high
+48,RTC_VDD,RTC_VDD33,,,,,RTC_VDD33,,,RTC supply,4,high
+49,RTCXi,RTC_XI,,,,,RTC_XI,in,32.768kHz crystal (sheet 5),,4,high
+50,RTCXo,RTC_XO,,,,,RTC_XO,out,32.768kHz crystal (sheet 5),,4,high
+51,VDD12,VDD12,,,,,,,,1.2V core supply,4,high
+52,PI1,LCD_INT,I,1,0,gpio,,in,LCD touch interrupt TOUCH_INT (sheet 11),GPIO input; alt function Int6 (MFP 0xF) if EINT is wanted,4,medium
+53,PI3,CAN0_RXD,I,3,12,can,,in,SN65HVD230 CAN transceiver (sheet 8),,4,high
+54,PI4,CAN0_TXD,I,4,12,can,,out,SN65HVD230 CAN transceiver (sheet 8),,4,high
+55,PI5,UART1_TXD,I,5,9,uart,,out,RS232/RS485 port 1 (sheet 9),"GPIO List: RS232_1_TXD / RS485_1_TXD; symbol name lists SD1CMD, MFP 0x9 selects UART1 (BSP UART sample)",4,high
+56,PI6,UART1_RXD,I,6,9,uart,,in,RS232/RS485 port 1 (sheet 9),GPIO List: RS232_1_RXD / RS485_1_RXD,4,high
+57,PI7,UART1_RTS,I,7,9,uart,,out,RS232/RS485 port 1 (sheet 9),GPIO List: RS232_1_RTS / RS485_1_/RE (RS485 direction control),4,high
+58,PI8,UART1_CTS,I,8,9,uart,,in,RS232 port 1 (sheet 9),GPIO List: RS232_1_CTS,4,high
+59,PI9,KEY1,I,9,0,gpio,,in,Key switch (sheet 8),,4,high
+60,PI10,LED1,I,10,0,gpio,,out,LED (sheet 8),,4,high
+61,PI11,LCD_RST,I,11,0,gpio,,out,LCD connector (sheet 11),,4,high
+62,PI12,UART8_TXD,I,12,9,uart,,out,RS232/RS485 port 8 (sheet 9),GPIO List: RS232_8_TXD,4,high
+63,PI13,UART8_RXD,I,13,9,uart,,in,RS232/RS485 port 8 (sheet 9),GPIO List: RS232_8_RXD,4,high
+64,VSS,VSS,,,,,,,,Ground,4,high
+65,PI14,UART8_RTS,I,14,9,uart,,out,RS232/RS485 port 8 (sheet 9),GPIO List: RS232_8_RTS,4,high
+66,PI15,UART8_CTS,I,15,9,uart,,in,RS232 port 8 (sheet 9),GPIO List: RS232_8_CTS,4,high
+67,VDD33,VDD33,,,,,,,,3.3V IO supply,4,high
+68,PB6,SPI0_SS0,B,6,11,spi,,out,W25Q256 SPI flash CS (sheet 6),,4,high
+69,PB7,SPI0_CLK,B,7,11,spi,,out,W25Q256 SPI flash CLK (sheet 6),,4,high
+70,PB8,SPI0_DO,B,8,11,spi,,out,W25Q256 SPI flash DI/DATA0 (sheet 6),GPIO List: SPI0_DO(DATA0),4,high
+71,PB9,SPI0_DI,B,9,11,spi,,in,W25Q256 SPI flash DO/DATA1 (sheet 6),GPIO List: SPI0_DI(DATA1),4,high
+72,PB10,SPI0_DATA2,B,10,11,spi,,bidir,W25Q256 SPI flash WP/DATA2 (sheet 6),Quad mode DATA2; symbol also lists UR10Tx,4,high
+73,PB11,SPI0_DATA3,B,11,11,spi,,bidir,W25Q256 SPI flash HOLD/DATA3 (sheet 6),Quad mode DATA3; symbol also lists UR10Rx,4,high
+74,PB12,UART10_TXD,B,12,9,uart,,out,Extend port (sheet 8),GPIO List: RS232_10_TXD; symbol also lists SPI1CS0,4,high
+75,PB13,UART10_RXD,B,13,9,uart,,in,Extend port (sheet 8),GPIO List: RS232_10_RXD; symbol also lists SPI1Clk,4,high
+76,PJ3,JTAG_TDO,,,,,,out,ICE/JTAG header (sheet 5),"CON2 pin 11; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated",4,high
+77,PJ0,JTAG_TCK,,,,,,in,ICE/JTAG header (sheet 5),"CON2 pin 7; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated",4,high
+78,PJ1,JTAG_TMS,,,,,,in,ICE/JTAG header (sheet 5),"CON2 pin 5; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated",4,high
+79,PJ2,JTAG_TDI,,,,,,in,ICE/JTAG header (sheet 5),"CON2 pin 3; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated",4,high
+80,PJ4,JTAG_NTRST,,,,,,in,ICE/JTAG header (sheet 5),"CON2 pin 1; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated",4,high
+81,nRESET,nRST,,,,,nRST,in,Reset circuit (sheet 5),Symbol: nRESET/WDT_nRST,4,high
+82,VDD12,VDD12,,,,,,,,1.2V core supply,4,high
+83,MVDD,VDD18,,,,,VDD18,,,DDR IO supply,4,high
+84,MVDD,VDD18,,,,,VDD18,,,DDR IO supply,4,high
+85,VDD33,VDD33,,,,,,,,3.3V IO supply,4,high
+86,PD0,SD0_CMD,D,0,6,sdh,,bidir,SD card slot (sheet 6),,4,high
+87,PD1,SD0_CLK,D,1,6,sdh,,out,SD card slot (sheet 6),,4,high
+88,PD2,SD0_DATA0,D,2,6,sdh,,bidir,SD card slot (sheet 6),,4,high
+89,PD3,SD0_DATA1,D,3,6,sdh,,bidir,SD card slot (sheet 6),,4,high
+90,PD4,SD0_DATA2,D,4,6,sdh,,bidir,SD card slot (sheet 6),,4,high
+91,PD5,SD0_DATA3,D,5,6,sdh,,bidir,SD card slot (sheet 6),,4,high
+92,PD6,SD0_CD,D,6,6,sdh,,in,SD card slot card-detect (sheet 6),,4,high
+93,PD7,LCD_CS,D,7,0,gpio,,out,LCD connector (sheet 11),"Symbol alt function is SD0PWR; board uses GPIO LCD_CS, so PD7 must stay MFP 0 (BSP SD sample sets PD0-7=0x6, do not copy blindly)",4,high
+94,PLL_VDD12,VDD12,,,,,VDD12,,,PLL supply,4,high
+95,PLL_VSS,VSS,,,,,VSS,,,PLL ground,4,high
+96,PH3,BUZZER,H,3,13,pwm,,out,Buzzer BZ1 via Q1 S8550 PNP + R18 10K (sheet 4),PWM3 output; GPIO toggling (MFP 0) also possible,4,medium
+97,PH2,LCD_PWM,H,2,13,pwm,,out,LCD backlight (sheet 11),PWM2 output; N9H31 ST70 LCD sample drives PH2 as GPIO instead,4,medium
+98,PE13,UART3_RXD,E,13,10,uart,,in,Extend port (sheet 8),"GPIO List: RS232_3_RXD; TRM: PE13 1001=UR8_CTS, 1010=UR3_RXD (UART3 is 0xA here, not 0x9)",4,high
+99,PE12,UART3_TXD,E,12,10,uart,,out,Extend port (sheet 8),"GPIO List: RS232_3_TXD; TRM: PE12 1001=UR8_RTS, 1010=UR3_TXD (UART3 is 0xA here, not 0x9)",4,high
+100,PE1,UART0_RXD,E,1,9,uart,,in,Debug UART / USB VCOM (sheet 5),GPIO List: RS232_0_RXD,4,high
+101,PE0,UART0_TXD,E,0,9,uart,,out,Debug UART / USB VCOM (sheet 5),GPIO List: RS232_0_TXD,4,high
+102,VDD33,VDD33,,,,,,,,3.3V IO supply,4,high
+103,MainXi,12M_XI,,,,,12M_XI,in,12MHz crystal (sheet 5),,4,high
+104,MainXo,12M_XO,,,,,12M_XO,out,12MHz crystal (sheet 5),,4,high
+105,PF9,RMII0_RXERR,F,9,1,emac,,in,IP101GR Ethernet PHY (sheet 12),,4,high
+106,PF8,RMII0_CRSDV,F,8,1,emac,,in,IP101GR Ethernet PHY (sheet 12),,4,high
+107,PF7,RMII0_RX1,F,7,1,emac,,in,IP101GR Ethernet PHY (sheet 12),,4,high
+108,PF6,RMII0_RX0,F,6,1,emac,,in,IP101GR Ethernet PHY (sheet 12),,4,high
+109,PF5,RMII0_REFCLK,F,5,1,emac,,in,IP101GR Ethernet PHY (sheet 12),,4,high
+110,PF4,RMII0_TXEN,F,4,1,emac,,out,IP101GR Ethernet PHY (sheet 12),,4,high
+111,PF3,RMII0_TX1,F,3,1,emac,,out,IP101GR Ethernet PHY (sheet 12),,4,high
+112,PF2,RMII0_TX0,F,2,1,emac,,out,IP101GR Ethernet PHY (sheet 12),,4,high
+113,PF1,RMII0_MDIO,F,1,1,emac,,bidir,IP101GR Ethernet PHY (sheet 12),,4,high
+114,PF0,RMII0_MDC,F,0,1,emac,,out,IP101GR Ethernet PHY (sheet 12),,4,high
+115,PH1,KEY2,H,1,0,gpio,,in,Key switch (sheet 8),GPIO input; alt function USBOC/Int1 (MFP 0xF) if EINT is wanted,4,medium
+116,PH0,USB0_VBUSVLD,H,0,7,usbd,,in,USB0 VBUS detect (sheet 10),,4,high
+117,PF10,LED2,F,10,0,gpio,,out,LED (sheet 8),"Symbol alt function is USBPWREn/WDT_nRst; board uses GPIO LED2, keep MFP 0",4,high
+118,USBPLL1_VDD,VDD12,,,,,VDD12,,,USB1 PLL supply,4,high
+119,USB1_DM,USB1_DM,,,,,,bidir,USB1 host port (sheet 10),"Dedicated USB pin, no MFP",4,high
+120,USB1_DP,USB1_DP,,,,,,bidir,USB1 host port (sheet 10),"Dedicated USB pin, no MFP",4,high
+121,USB1_VDD,USB_VDD33,,,,,USB_VDD33,,,USB1 PHY supply,4,high
+122,USB1_Rext,USB1_REXT,,,,,,analog,12.1K resistor to VSS (sheet 4),USB PHY reference resistor,4,high
+123,USBPLL0_VDD,VDD12,,,,,VDD12,,,USB0 PLL supply,4,high
+124,USB0_DM,USB0_DM,,,,,,bidir,USB0 device port (sheet 10),"Dedicated USB pin, no MFP",4,high
+125,USB0_DP,USB0_DP,,,,,,bidir,USB0 device port (sheet 10),"Dedicated USB pin, no MFP",4,high
+126,USB0_VDD,USB_VDD33,,,,,USB_VDD33,,,USB0 PHY supply,4,high
+127,USB0_Rext,USB0_REXT,,,,,,analog,12.1K resistor to VSS (sheet 4),USB PHY reference resistor,4,high
+128,VSS,VSS,,,,,,,,Ground,4,high

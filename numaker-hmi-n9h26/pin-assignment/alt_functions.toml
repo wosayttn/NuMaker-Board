@@ -1,0 +1,575 @@
+# N9H26K61N (LQFP128) chip-level alternate functions, bonded MFP pins only (81).
+# Source: N9H26 TRM Rev V1.01, GPxFUN0/1 register descriptions, pp.76-93 (GPA-GPE)
+# and pp.123-126 (GPG). Reserved values omitted.
+# mfp 0x0 = GPIO on every pin EXCEPT GPA12-15 (0x0/0x1/0x3=ND4-7, GPIO=0x2)
+# and GPE12 (no GPIO; 0x0/0x2/0x3=ND3). Those list 0x0 explicitly below.
+# Analog functions (touch/ADC on GPG7-9,12-15) are selected by ShrPin_TOUCH/
+# ShrPin_AUDIO analog-enable bits at MFP 0x0, not by an MFP value.
+# board_mfp/board_signal = this board's selection (board_pins.toml).
+
+[[pins]]
+pin = "GPA0"
+physical_pin = 50
+board_signal = "PA_EN"
+board_mfp = 0x0
+alt = { "0x1" = "SCLKO_2", "0x2" = "SD_WP", "0x3" = "SPI0_D2", "0x4" = "LVDE" }
+
+[[pins]]
+pin = "GPA1"
+physical_pin = 49
+board_signal = "SD0_CD"
+board_mfp = 0x2
+alt = { "0x1" = "SPCLK_2", "0x2" = "SD_CD", "0x3" = "SPI0_D3", "0x4" = "LVSYNC" }
+
+[[pins]]
+pin = "GPA3"
+physical_pin = 52
+board_signal = "LCD_CS"
+board_mfp = 0x0
+alt = { "0x1" = "KPI_SI0", "0x3" = "UHL_DP0" }
+
+[[pins]]
+pin = "GPA10"
+physical_pin = 104
+board_signal = "UART0_TXD"
+board_mfp = 0x3
+alt = { "0x1" = "SPI1_CS1", "0x2" = "ISCK", "0x3" = "URTXD", "0x4" = "UHL_DP1" }
+
+[[pins]]
+pin = "GPA11"
+physical_pin = 105
+board_signal = "UART0_RXD"
+board_mfp = 0x3
+alt = { "0x1" = "LMVSYNC", "0x2" = "ISDA", "0x3" = "URRXD", "0x4" = "UHL_DM1", "0x5" = "SFIELD_2" }
+
+[[pins]]
+pin = "GPA12"
+physical_pin = 111
+board_signal = "GPA12_GPIO"
+board_mfp = 0x2
+alt = { "0x0" = "ND4", "0x1" = "ND4", "0x2" = "GPIOA12", "0x3" = "ND4" }
+
+[[pins]]
+pin = "GPA13"
+physical_pin = 112
+board_signal = "GPA13_GPIO"
+board_mfp = 0x2
+alt = { "0x0" = "ND5", "0x1" = "ND5", "0x2" = "GPIOA13", "0x3" = "ND5" }
+
+[[pins]]
+pin = "GPA14"
+physical_pin = 113
+board_signal = "GPA14_GPIO"
+board_mfp = 0x2
+alt = { "0x0" = "ND6", "0x1" = "ND6", "0x2" = "GPIOA14", "0x3" = "ND6" }
+
+[[pins]]
+pin = "GPA15"
+physical_pin = 114
+board_signal = "GPA15_GPIO"
+board_mfp = 0x2
+alt = { "0x0" = "ND7", "0x1" = "ND7", "0x2" = "GPIOA15", "0x3" = "ND7" }
+
+[[pins]]
+pin = "GPB0"
+physical_pin = 23
+board_signal = "GPB0_GPIO"
+board_mfp = 0x0
+alt = { "0x2" = "SDDAT1_1", "0x3" = "SCLKO" }
+
+[[pins]]
+pin = "GPB1"
+physical_pin = 22
+board_signal = "SPI1_INT_GPIO"
+board_mfp = 0x0
+alt = { "0x2" = "SDDAT1_0", "0x3" = "SPCLK" }
+
+[[pins]]
+pin = "GPB2"
+physical_pin = 21
+board_signal = "KEY_COL2"
+board_mfp = 0x0
+alt = { "0x1" = "I2S_MCLK", "0x2" = "SDCLK1", "0x3" = "SHSYNC" }
+
+[[pins]]
+pin = "GPB3"
+physical_pin = 20
+board_signal = "KEY_COL1"
+board_mfp = 0x0
+alt = { "0x1" = "I2S_BCLK", "0x2" = "SDCMD1", "0x3" = "SVSYNC" }
+
+[[pins]]
+pin = "GPB4"
+physical_pin = 19
+board_signal = "KEY_ROW1"
+board_mfp = 0x0
+alt = { "0x1" = "I2S_WS", "0x2" = "SDDAT1_3", "0x3" = "SFIELD" }
+
+[[pins]]
+pin = "GPB5"
+physical_pin = 18
+board_signal = "KEY_ROW2"
+board_mfp = 0x0
+alt = { "0x1" = "I2S_DOUT", "0x2" = "SDDAT1_2", "0x3" = "SPDATA0", "0x4" = "DLL_TEST_IN0" }
+
+[[pins]]
+pin = "GPB6"
+physical_pin = 17
+board_signal = "KEY_ROW3"
+board_mfp = 0x0
+alt = { "0x1" = "I2S_DIN", "0x2" = "SPDATA1", "0x3" = "SPDATA1", "0x4" = "DLL_TEST_IN1" }
+
+[[pins]]
+pin = "GPB7"
+physical_pin = 16
+board_signal = "LCD_DATA18"
+board_mfp = 0x2
+alt = { "0x2" = "LVDATA18", "0x3" = "SPDATA2", "0x4" = "DLL_TEST_OUT0" }
+
+[[pins]]
+pin = "GPB8"
+physical_pin = 15
+board_signal = "LCD_DATA19"
+board_mfp = 0x2
+alt = { "0x2" = "LVDATA19", "0x3" = "SPDATA3", "0x4" = "DLL_TEST_OUT1" }
+
+[[pins]]
+pin = "GPB9"
+physical_pin = 14
+board_signal = "LCD_DATA20"
+board_mfp = 0x2
+alt = { "0x1" = "SPI1_CLK", "0x2" = "LVDATA20", "0x3" = "SPDATA4", "0x4" = "DLL_TESTER_R0" }
+
+[[pins]]
+pin = "GPB10"
+physical_pin = 13
+board_signal = "LCD_DATA21"
+board_mfp = 0x2
+alt = { "0x1" = "SPI1_CS0", "0x2" = "LVDATA21", "0x3" = "SPDATA5", "0x4" = "DLL_TESTER_R1" }
+
+[[pins]]
+pin = "GPB11"
+physical_pin = 8
+board_signal = "LCD_DATA22"
+board_mfp = 0x2
+alt = { "0x1" = "SPI1_DI", "0x2" = "LVDATA22", "0x3" = "SPDATA6", "0x4" = "DLL_TCLKS" }
+
+[[pins]]
+pin = "GPB12"
+physical_pin = 7
+board_signal = "LCD_DATA23"
+board_mfp = 0x2
+alt = { "0x1" = "SPI1_DO", "0x2" = "LVDATA23", "0x3" = "SPDATA7", "0x4" = "DLL_TCLKM" }
+
+[[pins]]
+pin = "GPB13"
+physical_pin = 47
+board_signal = "I2C_SCL"
+board_mfp = 0x2
+alt = { "0x2" = "ISCK", "0x3" = "ISCK" }
+
+[[pins]]
+pin = "GPB14"
+physical_pin = 48
+board_signal = "I2C_SDA"
+board_mfp = 0x2
+alt = { "0x1" = "LMVSYNC", "0x2" = "ISDA", "0x3" = "ISDA" }
+
+[[pins]]
+pin = "GPB15"
+physical_pin = 76
+board_signal = "LCD_PCLK"
+board_mfp = 0x2
+alt = { "0x2" = "LPCLK", "0x3" = "LPCLK" }
+
+[[pins]]
+pin = "GPC0"
+physical_pin = 53
+board_signal = "LCD_DATA0"
+board_mfp = 0x2
+alt = { "0x1" = "SDRM_TBUSY", "0x2" = "LVDATA0", "0x3" = "KPI_SO0" }
+
+[[pins]]
+pin = "GPC1"
+physical_pin = 54
+board_signal = "LCD_DATA1"
+board_mfp = 0x2
+alt = { "0x1" = "SDRM_CBUSY", "0x2" = "LVDATA1", "0x3" = "KPI_SO1" }
+
+[[pins]]
+pin = "GPC2"
+physical_pin = 55
+board_signal = "LCD_DATA2"
+board_mfp = 0x2
+alt = { "0x1" = "SDRM_BBUSY", "0x2" = "LVDATA2", "0x3" = "KPI_SO2" }
+
+[[pins]]
+pin = "GPC3"
+physical_pin = 56
+board_signal = "LCD_DATA3"
+board_mfp = 0x2
+alt = { "0x1" = "SDRM_TFAIL", "0x2" = "LVDATA3", "0x3" = "KPI_SO3" }
+
+[[pins]]
+pin = "GPC4"
+physical_pin = 57
+board_signal = "LCD_DATA4"
+board_mfp = 0x2
+alt = { "0x1" = "SDRM_CFAIL", "0x2" = "LVDATA4", "0x3" = "KPI_SO4" }
+
+[[pins]]
+pin = "GPC5"
+physical_pin = 58
+board_signal = "LCD_DATA5"
+board_mfp = 0x2
+alt = { "0x1" = "SDRM_BFAIL", "0x2" = "LVDATA5", "0x3" = "KPI_SO5" }
+
+[[pins]]
+pin = "GPC6"
+physical_pin = 59
+board_signal = "LCD_DATA6"
+board_mfp = 0x2
+alt = { "0x2" = "LVDATA6", "0x3" = "KPI_SO6" }
+
+[[pins]]
+pin = "GPC7"
+physical_pin = 60
+board_signal = "LCD_DATA7"
+board_mfp = 0x2
+alt = { "0x2" = "LVDATA7", "0x3" = "KPI_SO7" }
+
+[[pins]]
+pin = "GPC8"
+physical_pin = 61
+board_signal = "LCD_DATA8"
+board_mfp = 0x2
+alt = { "0x1" = "SPDATA0", "0x2" = "LVDATA8", "0x3" = "KPI_SO8", "0x4" = "REFCLK", "0x5" = "SDIO_D0" }
+
+[[pins]]
+pin = "GPC9"
+physical_pin = 62
+board_signal = "LCD_DATA9"
+board_mfp = 0x2
+alt = { "0x1" = "SPDATA1", "0x2" = "LVDATA9", "0x3" = "KPI_SO9", "0x4" = "MDC", "0x5" = "SDIO_D1" }
+
+[[pins]]
+pin = "GPC10"
+physical_pin = 63
+board_signal = "LCD_DATA10"
+board_mfp = 0x2
+alt = { "0x1" = "SPDATA2", "0x2" = "LVDATA10", "0x3" = "KPI_SO10", "0x4" = "MDIO", "0x5" = "SDIO_D2" }
+
+[[pins]]
+pin = "GPC11"
+physical_pin = 66
+board_signal = "LCD_DATA11"
+board_mfp = 0x2
+alt = { "0x1" = "SPDATA3", "0x2" = "LVDATA11", "0x3" = "KPI_SO11", "0x4" = "TXD0", "0x5" = "SDIO_D3" }
+
+[[pins]]
+pin = "GPC12"
+physical_pin = 67
+board_signal = "LCD_DATA12"
+board_mfp = 0x2
+alt = { "0x1" = "SPDATA4", "0x2" = "LVDATA12", "0x3" = "KPI_SO12", "0x4" = "TXD1", "0x5" = "SDIO_CMD" }
+
+[[pins]]
+pin = "GPC13"
+physical_pin = 68
+board_signal = "LCD_DATA13"
+board_mfp = 0x2
+alt = { "0x1" = "SPDATA5", "0x2" = "LVDATA13", "0x3" = "KPI_SO13", "0x4" = "TXEN", "0x5" = "SDIO_CLK" }
+
+[[pins]]
+pin = "GPC14"
+physical_pin = 69
+board_signal = "LCD_DATA14"
+board_mfp = 0x2
+alt = { "0x1" = "SPDATA6", "0x2" = "LVDATA14", "0x3" = "KPI_SO14", "0x4" = "CRSDV", "0x5" = "SDIO_CD" }
+
+[[pins]]
+pin = "GPC15"
+physical_pin = 70
+board_signal = "LCD_DATA15"
+board_mfp = 0x2
+alt = { "0x1" = "SPDATA7", "0x2" = "LVDATA15", "0x3" = "KPI_SO15", "0x4" = "RXD0" }
+
+[[pins]]
+pin = "GPD0"
+physical_pin = 81
+board_signal = "JTAG_TCK"
+board_mfp = 0x3
+alt = { "0x1" = "SPI1_CS1", "0x2" = "PWM0", "0x3" = "TCK", "0x8" = "S2DATA3", "0xe" = "TXEN" }
+
+[[pins]]
+pin = "GPD1"
+physical_pin = 80
+board_signal = "JTAG_TMS"
+board_mfp = 0x3
+alt = { "0x1" = "HUR_TXD", "0x2" = "PWM1", "0x3" = "TMS", "0x4" = "TIC_CLK", "0x8" = "S2DATA2", "0xe" = "TXD1" }
+
+[[pins]]
+pin = "GPD2"
+physical_pin = 79
+board_signal = "JTAG_TDI"
+board_mfp = 0x3
+alt = { "0x1" = "HUR_RXD", "0x2" = "PWM2", "0x3" = "TDI", "0x4" = "TIC_CS", "0x8" = "SCLKO_2", "0xe" = "TXD0" }
+
+[[pins]]
+pin = "GPD3"
+physical_pin = 78
+board_signal = "JTAG_TDO"
+board_mfp = 0x3
+alt = { "0x1" = "HUR_CTS", "0x2" = "PWM3", "0x3" = "TDO", "0x4" = "TIC_DI", "0x8" = "SVSYNC_2", "0xc" = "UHL_DP0", "0xd" = "LVD_OUT", "0xe" = "MDIO" }
+
+[[pins]]
+pin = "GPD4"
+physical_pin = 77
+board_signal = "JTAG_TRST"
+board_mfp = 0x3
+alt = { "0x1" = "HUR_RTS", "0x2" = "SPI0_CS1", "0x3" = "TRST", "0x4" = "TIC_DO", "0x8" = "SHSYNC_2", "0xc" = "UHL_DM0" }
+
+[[pins]]
+pin = "GPD5"
+physical_pin = 116
+board_signal = "USBH_PWEN_GPIO"
+board_mfp = 0x0
+alt = { "0x1" = "SDDAT2_2", "0x2" = "NBUSY0", "0x3" = "NBUSY0" }
+
+[[pins]]
+pin = "GPD6"
+physical_pin = 115
+board_signal = "USBH_OV_FLAG"
+board_mfp = 0x1
+alt = { "0x1" = "OV_FLAG", "0x2" = "NBUSY1", "0x3" = "NBUSY1", "0x4" = "SD_CD2", "0x8" = "SPCLK_2" }
+
+[[pins]]
+pin = "GPD7"
+physical_pin = 118
+board_signal = "GPD7_GPIO"
+board_mfp = 0x0
+alt = { "0x1" = "SDCLK2", "0x2" = "NRE", "0x3" = "NRE" }
+
+[[pins]]
+pin = "GPD8"
+physical_pin = 117
+board_signal = "GPD8_GPIO"
+board_mfp = 0x0
+alt = { "0x1" = "SDCMD2", "0x2" = "NWR", "0x3" = "NWR" }
+
+[[pins]]
+pin = "GPD9"
+physical_pin = 75
+board_signal = "LCD_HSYNC"
+board_mfp = 0x2
+alt = { "0x2" = "LHSYNC", "0x3" = "LHSYNC" }
+
+[[pins]]
+pin = "GPD10"
+physical_pin = 74
+board_signal = "LCD_VSYNC"
+board_mfp = 0x2
+alt = { "0x2" = "LVSYNC", "0x3" = "LVSYNC", "0x8" = "S2DATA1", "0xe" = "MDC" }
+
+[[pins]]
+pin = "GPD11"
+physical_pin = 73
+board_signal = "LCD_DEN"
+board_mfp = 0x2
+alt = { "0x2" = "LVDE", "0x3" = "LVDE", "0x8" = "S2DATA0", "0xe" = "REFCLK" }
+
+[[pins]]
+pin = "GPD12"
+physical_pin = 127
+board_signal = "SPI0_CLK"
+board_mfp = 0x2
+alt = { "0x1" = "PWM0", "0x2" = "SPI0_CLK", "0x3" = "SPI0_CLK", "0x4" = "DM_CLK" }
+
+[[pins]]
+pin = "GPD13"
+physical_pin = 125
+board_signal = "SPI0_CS0"
+board_mfp = 0x2
+alt = { "0x1" = "PWM1", "0x2" = "SPI0_CS0", "0x3" = "SPI0_CS0" }
+
+[[pins]]
+pin = "GPD14"
+physical_pin = 124
+board_signal = "SPI0_DI_D1"
+board_mfp = 0x2
+alt = { "0x1" = "KPI_SI0", "0x2" = "SPI0_DI", "0x3" = "UHL_DP0", "0x4" = "DM_DIN" }
+
+[[pins]]
+pin = "GPD15"
+physical_pin = 126
+board_signal = "SPI0_DO_D0"
+board_mfp = 0x2
+alt = { "0x1" = "KPI_SI1", "0x2" = "SPI0_DO", "0x3" = "UHL_DM0" }
+
+[[pins]]
+pin = "GPE0"
+physical_pin = 71
+board_signal = "LCD_DATA16"
+board_mfp = 0x2
+alt = { "0x1" = "SHSYNC", "0x2" = "LVDATA16", "0x3" = "SPI0_D2", "0x4" = "RMII_RXD1" }
+
+[[pins]]
+pin = "GPE1"
+physical_pin = 72
+board_signal = "LCD_DATA17"
+board_mfp = 0x2
+alt = { "0x1" = "SVSYNC", "0x2" = "LVDATA17", "0x3" = "SPI0_D3", "0x4" = "RMII_RXERR" }
+
+[[pins]]
+pin = "GPE2"
+physical_pin = 5
+board_signal = "SD0_DAT0"
+board_mfp = 0x2
+alt = { "0x1" = "TDI_b", "0x2" = "SDDAT0", "0x3" = "SDDAT0" }
+
+[[pins]]
+pin = "GPE3"
+physical_pin = 6
+board_signal = "SD0_DAT1"
+board_mfp = 0x2
+alt = { "0x1" = "TDO_b", "0x2" = "SDDAT1", "0x3" = "SDDAT1" }
+
+[[pins]]
+pin = "GPE4"
+physical_pin = 1
+board_signal = "SD0_DAT2"
+board_mfp = 0x2
+alt = { "0x1" = "TRST_b", "0x2" = "SDDAT2", "0x3" = "SDDAT2", "0x4" = "LVD_O" }
+
+[[pins]]
+pin = "GPE5"
+physical_pin = 2
+board_signal = "SD0_DAT3"
+board_mfp = 0x2
+alt = { "0x1" = "TIC_DO3", "0x2" = "SDDAT3", "0x3" = "SDDAT3", "0x4" = "POR_O" }
+
+[[pins]]
+pin = "GPE6"
+physical_pin = 3
+board_signal = "SD0_CMD"
+board_mfp = 0x2
+alt = { "0x1" = "TMS_b", "0x2" = "SDCMD", "0x3" = "SDCMD" }
+
+[[pins]]
+pin = "GPE7"
+physical_pin = 4
+board_signal = "SD0_CLK"
+board_mfp = 0x2
+alt = { "0x1" = "TCK_b", "0x2" = "SDCLK", "0x3" = "SDCLK" }
+
+[[pins]]
+pin = "GPE8"
+physical_pin = 122
+board_signal = "SPI0_D2"
+board_mfp = 0x4
+alt = { "0x2" = "NCS0", "0x3" = "NCS0", "0x4" = "SPI0_D2" }
+
+[[pins]]
+pin = "GPE9"
+physical_pin = 121
+board_signal = "SPI0_D3"
+board_mfp = 0x4
+alt = { "0x1" = "USB_PWEN", "0x2" = "NCS1", "0x3" = "NCS1", "0x4" = "SPI0_D3" }
+
+[[pins]]
+pin = "GPE10"
+physical_pin = 120
+board_signal = "GPE10_GPIO"
+board_mfp = 0x0
+alt = { "0x1" = "SDDAT2_0", "0x2" = "NALE", "0x3" = "NALE" }
+
+[[pins]]
+pin = "GPE11"
+physical_pin = 119
+board_signal = "GPE11_GPIO"
+board_mfp = 0x0
+alt = { "0x1" = "SDDAT2_1", "0x2" = "NCLE", "0x3" = "NCLE" }
+
+[[pins]]
+pin = "GPE12"
+physical_pin = 110
+board_signal = "ND3_CHIPCFG3"
+board_mfp = 0x0
+alt = { "0x0" = "ND3", "0x1" = "SDDAT2_3", "0x2" = "ND3", "0x3" = "ND3" }
+
+[[pins]]
+pin = "GPG2"
+physical_pin = 88
+board_signal = "SPI1_CLK"
+board_mfp = 0x2
+alt = { "0x1" = "SDIO_CMD", "0x2" = "SPI1_CLK", "0x3" = "I2S_DOUT", "0x4" = "ISCK", "0x8" = "S2DATA7", "0xe" = "RXERR" }
+
+[[pins]]
+pin = "GPG3"
+physical_pin = 85
+board_signal = "SPI1_CS0"
+board_mfp = 0x2
+alt = { "0x1" = "SDIO_CLK", "0x2" = "SPI1_CS0", "0x3" = "I2S_BCLK", "0x8" = "S2DATA6", "0xe" = "CRSDV" }
+
+[[pins]]
+pin = "GPG4"
+physical_pin = 87
+board_signal = "SPI1_DI"
+board_mfp = 0x2
+alt = { "0x1" = "SDIO_CD", "0x2" = "SPI1_DI", "0x3" = "I2S_WS", "0x8" = "S2DATA5", "0xe" = "RXD1" }
+
+[[pins]]
+pin = "GPG5"
+physical_pin = 86
+board_signal = "SPI1_DO"
+board_mfp = 0x2
+alt = { "0x1" = "ISDA", "0x2" = "SPI1_DO", "0x3" = "I2S_MCLK", "0x4" = "ISDA", "0x8" = "S2DATA4", "0xe" = "RXD0" }
+
+[[pins]]
+pin = "GPG7"
+physical_pin = 38
+board_signal = "ADC_VSENSE"
+board_mfp = 0x0
+alt = { "0x1" = "KPI_SI0" }
+
+[[pins]]
+pin = "GPG8"
+physical_pin = 40
+board_signal = "ADC_AIN2"
+board_mfp = 0x0
+alt = {}
+
+[[pins]]
+pin = "GPG9"
+physical_pin = 39
+board_signal = "ADC_AHS_AIN1"
+board_mfp = 0x0
+alt = { "0x1" = "KPI_SI1", "0x2" = "I2S_DI" }
+
+[[pins]]
+pin = "GPG12"
+physical_pin = 37
+board_signal = "TP_YP"
+board_mfp = 0x0
+alt = { "0x1" = "SDIO_D0", "0x2" = "SPI1_CLK" }
+
+[[pins]]
+pin = "GPG13"
+physical_pin = 36
+board_signal = "TP_XP"
+board_mfp = 0x0
+alt = { "0x1" = "SDIO_D1", "0x2" = "SPI1_CS0" }
+
+[[pins]]
+pin = "GPG14"
+physical_pin = 34
+board_signal = "TP_XM"
+board_mfp = 0x0
+alt = { "0x1" = "SDIO_D2", "0x2" = "SPI1_DI" }
+
+[[pins]]
+pin = "GPG15"
+physical_pin = 35
+board_signal = "TP_YM"
+board_mfp = 0x0
+alt = { "0x1" = "SDIO_D3", "0x2" = "SPI1_DO" }

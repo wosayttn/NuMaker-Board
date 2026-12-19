@@ -1,0 +1,129 @@
+physical_pin,pin,signal,port,bit,mfp,group,net,direction,connected_to,notes,source_page,confidence
+1,USB0_ID,USB0_ID,,,,,USB0_ID,bidir,,"Dedicated/power pin, no MFP",31,high
+2,PA0,I2C0_SDA,A,0,3,i2c,PA0,bidir,NAU88C22 codec; JP7 CAN3_RXD alt,"JP7(1-2)=I2C0, JP7(2-3)=CAN3_RXD (mfp 0x7)",31,medium
+3,PA1,I2C0_SCL,A,1,3,i2c,PA1,bidir,NAU88C22 codec; JP8 CAN3_TXD alt,"JP8(1-2)=I2C0, JP8(2-3)=CAN3_TXD (mfp 0x7)",31,medium
+4,PA2,I2S_LRCK,A,2,2,i2s,PA2,out,NAU88C22YG codec U11,,31,high
+5,PA3,I2S_BCLK,A,3,2,i2s,PA3,out,NAU88C22YG codec U11,,31,high
+6,PA4,I2S_DI,A,4,2,i2s,PA4,in,NAU88C22YG codec U11,,31,high
+7,PA5,I2S_DO,A,5,2,i2s,PA5,out,NAU88C22YG codec U11,,31,high
+8,PA6,I2S_MCLK,A,6,2,i2s,PA6,out,NAU88C22YG codec U11,,31,high
+9,VD33,VD33,,,,,VD33,power,,"Dedicated/power pin, no MFP",31,high
+10,VD12,VD12,,,,,VD12,power,,"Dedicated/power pin, no MFP",31,high
+11,VD18,VD18,,,,,VD18,power,,"Dedicated/power pin, no MFP",31,high
+12,VD18,VD18,,,,,VD18,power,,"Dedicated/power pin, no MFP",31,high
+13,VD12,VD12,,,,,VD12,power,,"Dedicated/power pin, no MFP",31,high
+14,PA7,EBI_nWE,A,7,1,ebi,PA7,out,CON11 EBI expansion,,31,high
+15,PA8,EBI_nRE,A,8,1,ebi,PA8,out,CON11 EBI expansion,,31,high
+16,PA9,EBI_nCS0,A,9,1,ebi,PA9,out,CON11 EBI expansion,,31,high
+17,PA10,EBI_ADDR10,A,10,1,ebi,PA10,out,CON11 EBI expansion,,31,high
+18,PA11,EBI_ADDR9,A,11,1,ebi,PA11,out,CON11 EBI expansion,,31,high
+19,PA12,EBI_ADDR8,A,12,1,ebi,PA12,out,CON11 EBI expansion,,31,high
+20,VD33,VD33,,,,,VD33,power,,"Dedicated/power pin, no MFP",31,high
+21,PG9,CFG9,G,9,0,gpio,PG9,in,Power-on setting strap,"R27 QSPI subtype strap PwrOnSet9; sampled at reset, GPIO after",31,high
+22,PG8,CFG8,G,8,0,gpio,PG8,in,Power-on setting strap,"R26 QSPI subtype strap PwrOnSet8; sampled at reset, GPIO after",31,high
+23,PG7,UART5_TXD,G,7,2,uart,PG7,out,NU4.8,Alt PWM11 mfp 0x6,31,medium
+24,PG6,UART5_RXD,G,6,2,uart,PG6,in,NU4.7,Alt PWM10 mfp 0x6,31,medium
+25,PG5,CFG5,G,5,0,gpio,PG5,in,Power-on setting strap,"R25 UART0 boot message strap PwrOnSet5; sampled at reset, GPIO after",31,high
+26,PG3,CFG3,G,3,0,gpio,PG3,in,Power-on setting strap,"R24 watchdog strap PwrOnSet3; sampled at reset, GPIO after",31,high
+27,PG1,CFG1,G,1,0,gpio,PG1,in,Power-on setting strap,"SW1.2 boot strap PwrOnSet1; sampled at reset, GPIO after",31,high
+28,PG0,CFG0,G,0,0,gpio,PG0,in,Power-on setting strap,"SW1.1 boot strap PwrOnSet0; sampled at reset, GPIO after",31,high
+29,PB0,ADC_AIN0,B,0,8,adc,PB0,bidir,NU3.4 / CON11.23,GPIO list ADC only,31,high
+30,PB6,I2C1_SDA,B,6,2,i2c,PB6,bidir,NU3.5 UART7_TXD / CON11.26 ADC_AIN6 alt,"Alt UART7_TXD mfp 0x5, ADC_AIN6 mfp 0x8",31,medium
+31,PB4,I2C1_SCL,B,4,2,i2c,PB4,bidir,NU3.6 UART7_RXD / CON11.25 ADC_AIN4 alt,"Alt UART7_RXD mfp 0x5, ADC_AIN4 mfp 0x8",31,medium
+32,VSS_ADC,VSS_ADC,,,,,VSS_ADC,power,,"Dedicated/power pin, no MFP",31,high
+33,VD33_ADC,VD33_ADC,,,,,VD33_ADC,power,,"Dedicated/power pin, no MFP",31,high
+34,PB7,I2C2_SDA,B,7,2,i2c,PB7,bidir,NU2.9,Alt ADC_AIN7 mfp 0x8,31,medium
+35,PB5,I2C2_SCL,B,5,2,i2c,PB5,bidir,NU2.10,Alt ADC_AIN5 mfp 0x8,31,medium
+36,PB1,ADC_AIN1,B,1,8,adc,PB1,bidir,NU3.1 UART9_TXD alt,Alt UART9_TXD mfp 0x7 on NU3; primary per GPIO list order,31,medium
+37,PB3,ADC_AIN3,B,3,8,adc,PB3,bidir,NU3.2 UART9_RXD alt,Alt UART9_RXD mfp 0x7 on NU3,31,medium
+38,PB2,ADC_AIN2,B,2,8,adc,PB2,bidir,NU3.3 / CON11.24,,31,high
+39,VD33_RTC,VD33_RTC,,,,,VD33_RTC,power,,"Dedicated/power pin, no MFP",31,high
+40,32K_IN,32K_IN,,,,,32K_IN,bidir,,"Dedicated/power pin, no MFP",31,high
+41,32K_OUT,32K_OUT,,,,,32K_OUT,bidir,,"Dedicated/power pin, no MFP",31,high
+42,PB8,LED_Y,B,8,0,gpio,PB8,out,LED3 yellow via JP3; CAN2_RXD alt,"JP3(1-2)=LED, JP3(2-3)=CAN2_RXD mfp 0x3",31,medium
+43,VD12,VD12,,,,,VD12,power,,"Dedicated/power pin, no MFP",31,high
+44,PC0,EBI_DATA0,C,0,1,ebi,PC0,bidir,CON11 EBI expansion,JP12(2-3)=CAN2_TXD mfp 0x3,31,medium
+45,PC1,EBI_DATA1,C,1,1,ebi,PC1,bidir,CON11 EBI expansion,,31,high
+46,PC2,EBI_DATA2,C,2,1,ebi,PC2,bidir,CON11 EBI expansion,,31,high
+47,PC3,EBI_DATA3,C,3,1,ebi,PC3,bidir,CON11 EBI expansion,JP10(2-3)=CAN0_RXD mfp 0x7,31,medium
+48,PC4,EBI_DATA4,C,4,1,ebi,PC4,bidir,CON11 EBI expansion,JP11(2-3)=CAN0_TXD mfp 0x7,31,medium
+49,PC5,EBI_DATA5,C,5,1,ebi,PC5,bidir,CON11 EBI expansion,,31,high
+50,PC6,EBI_DATA6,C,6,1,ebi,PC6,bidir,CON11 EBI expansion,,31,high
+51,PC7,EBI_DATA7,C,7,1,ebi,PC7,bidir,CON11 EBI expansion,,31,high
+52,PC8,EBI_DATA8,C,8,1,ebi,PC8,bidir,CON11 EBI expansion,,31,high
+53,PC9,EBI_DATA9,C,9,1,ebi,PC9,bidir,CON11 EBI expansion,,31,high
+54,PC10,EBI_DATA10,C,10,1,ebi,PC10,bidir,CON11 EBI expansion,,31,high
+55,PC11,EBI_DATA11,C,11,1,ebi,PC11,bidir,CON11 EBI expansion,,31,high
+56,PC12,EBI_DATA12,C,12,1,ebi,PC12,bidir,CON11 EBI expansion,,31,high
+57,PC13,EBI_DATA13,C,13,1,ebi,PC13,bidir,CON11 EBI expansion,,31,high
+58,PC14,EBI_DATA14,C,14,1,ebi,PC14,bidir,CON11 EBI expansion,,31,high
+59,PC15,EBI_DATA15,C,15,1,ebi,PC15,bidir,CON11 EBI expansion,,31,high
+60,VD33,VD33,,,,,VD33,power,,"Dedicated/power pin, no MFP",31,high
+61,PD2,QSPI0_SS0,D,2,1,qspi,PD2,out,U7/U8 SPI NAND/NOR flash (mutually exclusive),,31,high
+62,PD3,QSPI0_CLK,D,3,1,qspi,PD3,out,U7/U8 SPI NAND/NOR flash (mutually exclusive),,31,high
+63,PD4,QSPI0_DO,D,4,1,qspi,PD4,out,U7/U8 SPI NAND/NOR flash (mutually exclusive),,31,high
+64,VSS,VSS,,,,,VSS,power,,"Dedicated/power pin, no MFP",31,high
+65,PD5,QSPI0_DI,D,5,1,qspi,PD5,in,U7/U8 SPI NAND/NOR flash (mutually exclusive),,31,high
+66,PD6,QSPI0_D2,D,6,1,qspi,PD6,bidir,U7/U8 SPI NAND/NOR flash (mutually exclusive),,31,high
+67,PD7,QSPI0_D3,D,7,1,qspi,PD7,bidir,U7/U8 SPI NAND/NOR flash (mutually exclusive),,31,high
+68,PD8,SPI0_SS0,D,8,1,spi,PD8,out,NU5 Arduino SPI header,Alt UART6 on PD10/PD11,31,high
+69,PD9,SPI0_CLK,D,9,1,spi,PD9,out,NU5 Arduino SPI header,Alt UART6 on PD10/PD11,31,high
+70,PD10,SPI0_DO,D,10,1,spi,PD10,out,NU5 Arduino SPI header,Alt UART6 on PD10/PD11,31,high
+71,PD11,SPI0_DI,D,11,1,spi,PD11,in,NU5 Arduino SPI header,Alt UART6 on PD10/PD11,31,high
+72,PD12,UART4_TXD,D,12,1,uart,PD12,out,NU4.3,Alt PWM00 mfp 0x6,31,medium
+73,PD13,UART4_RXD,D,13,1,uart,PD13,in,NU4.4,Alt PWM01 mfp 0x6,31,medium
+74,PD14,I2C3_SCL,D,14,3,i2c,PD14,bidir,NU4.6,Alt PWM02 mfp 0x6,31,medium
+75,PD15,I2C3_SDA,D,15,3,i2c,PD15,bidir,NU4.5,Alt PWM03 mfp 0x6,31,medium
+76,PG11,JTAG0_TDO,G,11,7,jtag,PG11,out,CON12.6,Alt SPI1_SS0 mfp 0x2 on NU2.3,31,medium
+77,PG12,JTAG0_TCK,G,12,7,jtag,PG12,in,CON12.5,Alt SPI1_CLK mfp 0x2 on NU2.6,31,medium
+78,PG13,JTAG0_TMS,G,13,7,jtag,PG13,in,CON12.4 via JP4,JP4(2-3)=CAN1_RXD mfp 0x4; alt SPI1_MOSI/UART5_RXD,31,medium
+79,PG14,JTAG0_TDI,G,14,7,jtag,PG14,in,CON12.3 via JP5,JP5(2-3)=CAN1_TXD mfp 0x4; alt SPI1_MISO/UART5_TXD,31,medium
+80,PG15,LED_G,G,15,0,gpio,PG15,out,LED4 green; CON12.2 nTRST,Conflict: GPIO list LED_G and JTAG0_nTRST (mfp 0x7) share PG15; generated as GPIO,31,medium
+81,NRST,NRST,,,,,NRST,bidir,,"Dedicated/power pin, no MFP",31,high
+82,VD12,VD12,,,,,VD12,power,,"Dedicated/power pin, no MFP",31,high
+83,VD18,VD18,,,,,VD18,power,,"Dedicated/power pin, no MFP",31,high
+84,VD18,VD18,,,,,VD18,power,,"Dedicated/power pin, no MFP",31,high
+85,VD33,VD33,,,,,VD33,power,,"Dedicated/power pin, no MFP",31,high
+86,PF0,SD1_CMD,F,0,2,sdh,PF0,bidir,CON8 microSD / eMMC1,,31,high
+87,PF1,SD1_CLK,F,1,2,sdh,PF1,out,CON8 microSD / eMMC1,,31,high
+88,PF2,SD1_DATA0,F,2,2,sdh,PF2,bidir,CON8 microSD / eMMC1,,31,high
+89,PF3,SD1_DATA1,F,3,2,sdh,PF3,bidir,CON8 microSD / eMMC1,,31,high
+90,PF4,SD1_DATA2,F,4,2,sdh,PF4,bidir,CON8 microSD / eMMC1,,31,high
+91,PF5,SD1_DATA3,F,5,2,sdh,PF5,bidir,CON8 microSD / eMMC1,,31,high
+92,PF6,SD1_nCD,F,6,2,sdh,PF6,in,CON8 microSD / eMMC1,,31,high
+93,PB13,LED_R,B,13,0,gpio,PB13,out,LED5 red,,31,high
+94,VD12,VD12,,,,,VD12,power,,"Dedicated/power pin, no MFP",31,high
+95,VSS,VSS,,,,,VSS,power,,"Dedicated/power pin, no MFP",31,high
+96,PF7,PWM02,F,7,4,pwm,PF7,out,NU2.1 (UM calls it PWM2),,31,high
+97,PF8,PWM03,F,8,4,pwm,PF8,out,NU2.2 (UM calls it PWM3),,31,high
+98,PF9,UART1_RXD,F,9,2,uart,PF9,in,NU4.1,Alt PWM10 mfp 0x4,31,medium
+99,PF10,UART1_TXD,F,10,2,uart,PF10,out,NU4.2,Alt PWM11 mfp 0x4,31,medium
+100,PF11,UART0_RXD,F,11,1,uart,PF11,in,CON12.9 / NUC123 VCOM,,31,high
+101,PF12,UART0_TXD,F,12,1,uart,PF12,out,CON12.8 / NUC123 VCOM,,31,high
+102,VD33,VD33,,,,,VD33,power,,"Dedicated/power pin, no MFP",31,high
+103,12M_IN,12M_IN,,,,,12M_IN,bidir,,"Dedicated/power pin, no MFP",31,high
+104,12M_OUT,12M_OUT,,,,,12M_OUT,bidir,,"Dedicated/power pin, no MFP",31,high
+105,PE0,RMII0_RXERR,E,0,1,emac,PE0,in,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+106,PE1,RMII0_CRSDV,E,1,1,emac,PE1,in,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+107,PE2,RMII0_RXD1,E,2,1,emac,PE2,in,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+108,PE3,RMII0_RXD0,E,3,1,emac,PE3,in,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+109,PE4,RMII0_REFCLK,E,4,1,emac,PE4,in,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+110,PE5,RMII0_TXEN,E,5,1,emac,PE5,out,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+111,PE6,RMII0_TXD1,E,6,1,emac,PE6,out,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+112,PE7,RMII0_TXD0,E,7,1,emac,PE7,out,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+113,PE8,RMII0_MDIO,E,8,1,emac,PE8,bidir,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+114,PE9,RMII0_MDC,E,9,1,emac,PE9,out,IP101GR Ethernet PHY U9 / CON5 RJ45,,31,high
+115,PE10,KEY1,E,10,0,gpio,PE10,in,K1 user key,,31,high
+116,PE11,USB0_VBUSVLD,E,11,1,usbd,PE11,in,USB0 CON9 VBUS detect,,31,high
+117,PE12,KEY2,E,12,0,gpio,PE12,in,K2 user key (not reset; K3 is NRESET),,31,high
+118,VD12,VD12,,,,,VD12,power,,"Dedicated/power pin, no MFP",31,high
+119,USB1_DM,USB1_DM,,,,,USB1_DM,bidir,,"Dedicated/power pin, no MFP",31,high
+120,USB1_DP,USB1_DP,,,,,USB1_DP,bidir,,"Dedicated/power pin, no MFP",31,high
+121,VD33,VD33,,,,,VD33,power,,"Dedicated/power pin, no MFP",31,high
+122,USB1_REXT,USB1_REXT,,,,,USB1_REXT,bidir,,"Dedicated/power pin, no MFP",31,high
+123,VD12,VD12,,,,,VD12,power,,"Dedicated/power pin, no MFP",31,high
+124,USB0_DM,USB0_DM,,,,,USB0_DM,bidir,,"Dedicated/power pin, no MFP",31,high
+125,USB0_DP,USB0_DP,,,,,USB0_DP,bidir,,"Dedicated/power pin, no MFP",31,high
+126,VD33,VD33,,,,,VD33,power,,"Dedicated/power pin, no MFP",31,high
+127,USB0_REXT,USB0_REXT,,,,,USB0_REXT,bidir,,"Dedicated/power pin, no MFP",31,high
+128,VSS,VSS,,,,,VSS,power,,"Dedicated/power pin, no MFP",31,high

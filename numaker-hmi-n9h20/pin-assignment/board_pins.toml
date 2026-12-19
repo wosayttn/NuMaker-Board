@@ -1,0 +1,1550 @@
+# NuMaker-HMI-N9H20 pin assignment: single source of truth.
+# Physical pin/net: UM Rev1.01 MPU circuit (p.31) + hardware-facts.json U1 (132 pads:
+# 128 LQFP pins + 4 footprint corner marker pads 129-132 with no net).
+# Board function: UM connector tables (pp.10-17), Table 2-13 (pp.21-24),
+# schematic figures (pp.31-38) and net tracing in hardware-facts.json.
+# Chip alt functions: N9H20 datasheet Rev1.29 LQFP128 pin list (pp.16-23).
+# MFP is a 2-bit field per pin in REG_GPxFUN (GCR+0x80..0x90), NOT the
+# N9H31-style 4-bit SYS_GPx_MFPL/MFPH nibble. Values verified from
+# OpenNuvoton/N9H20_emWin_NonOS BSP driver sources (see README.md).
+# Pins whose board-function MFP value could not be verified have no mfp
+# field (gen_pins.py generates no write for them) and confidence low/medium.
+# Regenerate with: python3 gen_pins.py board_pins.toml --format all
+
+[board]
+name = "NuMaker-HMI-N9H20"
+mcu = "N9H20K51N"
+package = "LQFP128"
+schematic = "UM_NuMaker-HMI-N9H20_User_Manual_EN_Rev1.01.pdf"
+revision = "1.01"
+
+[[pins]]
+physical_pin = 1
+pin = "GPB2"
+signal = "I2S_MCLK"
+port = "B"
+bit = 2
+mfp = 1
+group = "i2s"
+direction = "out"
+connected_to = "NAU8822 codec U10 MCLK via IMCLK net (UM p.38)"
+notes = "Alt: SD1_CLK=2 (S8 mux to CON7), CMOS SP_HSYNC to CON1.62 (value unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 2
+pin = "GPB1"
+signal = "CMOS_SP_PCLK"
+port = "B"
+bit = 1
+mfp = 0
+group = "gpio"
+direction = "in"
+connected_to = "CON1.63 LCD/CMOS expansion; S9 mux to CON7 SD2_DAT0"
+notes = "GPIO default; alt SD1_DAT0=2, UHL_DM1 (value unverified), CMOS SP_PCLK (value unverified)"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 3
+pin = "GPB0"
+signal = "CMOS_SP_CLKO"
+port = "B"
+bit = 0
+mfp = 0
+group = "gpio"
+direction = "out"
+connected_to = "CON1.64 LCD/CMOS expansion; S10 mux to CON7 SD2_DAT1"
+notes = "GPIO default; alt SD1_DAT1=2, UHL_DP1 (value unverified), CMOS SP_CLKO (value unverified)"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 4
+pin = "GPB14"
+signal = "I2C_SDA"
+port = "B"
+bit = 14
+mfp = 3
+group = "i2c"
+direction = "bidir"
+connected_to = "NAU8822 U10 SDIO; CON1.53"
+notes = "Alt LFMARK/LMVSYNC (value unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 5
+pin = "GPB13"
+signal = "I2C_SCL"
+port = "B"
+bit = 13
+mfp = 3
+group = "i2c"
+direction = "out"
+connected_to = "NAU8822 U10 SCLK via ISCLK net; CON1.54"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 6
+pin = "GPD12"
+signal = "SPI0_CLK"
+port = "D"
+bit = 12
+mfp = 3
+group = "spi"
+direction = "out"
+connected_to = "SPI flash U5/U7 CLK; CON2.9 SPI expansion"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 7
+pin = "GPD13"
+signal = "SPI0_CS0N"
+port = "D"
+bit = 13
+mfp = 3
+group = "spi"
+direction = "out"
+connected_to = "SPI flash U5/U7 CS"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 8
+pin = "GPD14"
+signal = "SPI0_DI"
+port = "D"
+bit = 14
+mfp = 3
+group = "spi"
+direction = "in"
+connected_to = "SPI flash U5/U7 DO; CON2.10"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 9
+pin = "GPD15"
+signal = "SPI0_DO"
+port = "D"
+bit = 15
+mfp = 3
+group = "spi"
+direction = "out"
+connected_to = "SPI flash U5/U7 DI; CON2.8"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 10
+pin = "GPE4"
+signal = "SD0_DAT2"
+port = "E"
+bit = 4
+mfp = 2
+group = "sdh"
+direction = "bidir"
+connected_to = "CON8 microSD DAT2"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 11
+pin = "GPE5"
+signal = "SD0_DAT3"
+port = "E"
+bit = 5
+mfp = 2
+group = "sdh"
+direction = "bidir"
+connected_to = "CON8 microSD DAT3"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 12
+pin = "GPE6"
+signal = "SD0_CMD"
+port = "E"
+bit = 6
+mfp = 2
+group = "sdh"
+direction = "bidir"
+connected_to = "CON8 microSD CMD"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 13
+pin = "GPE7"
+signal = "SD0_CLK"
+port = "E"
+bit = 7
+mfp = 2
+group = "sdh"
+direction = "out"
+connected_to = "CON8 microSD CLK via R43/ISD_CLK net"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 14
+pin = "GPE2"
+signal = "SD0_DAT0"
+port = "E"
+bit = 2
+mfp = 2
+group = "sdh"
+direction = "bidir"
+connected_to = "CON8 microSD DAT0"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 15
+pin = "GPE3"
+signal = "SD0_DAT1"
+port = "E"
+bit = 3
+mfp = 2
+group = "sdh"
+direction = "bidir"
+connected_to = "CON8 microSD DAT1"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 16
+pin = "XIN"
+signal = "XTAL_IN"
+net = "X11"
+direction = "in"
+connected_to = "X2 crystal"
+notes = "Datasheet: 12MHz; UM/README note X2 part type contains 27M, fitted frequency unverified"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 17
+pin = "XOUT"
+signal = "XTAL_OUT"
+net = "X12"
+direction = "out"
+connected_to = "X2 crystal"
+notes = "See pin 16 note"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 18
+pin = "VDD18"
+signal = "VDD18"
+notes = "1.8V core supply"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 19
+pin = "VSSQ"
+signal = "MVSS"
+net = "MVSS"
+notes = "SDRAM I/F ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 20
+pin = "VDDQ"
+signal = "MVDD"
+net = "MVDD"
+notes = "SDRAM I/F power (DDR2 1.8V)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 21
+pin = "VSSQ"
+signal = "MVSS"
+net = "MVSS"
+notes = "SDRAM I/F ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 22
+pin = "MVDD"
+signal = "MVDD"
+notes = "SDRAM power"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 23
+pin = "VSS"
+signal = "MVSS"
+net = "MVSS"
+notes = "Ground (datasheet VSS; board net MVSS)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 24
+pin = "MVREF"
+signal = "MVREF"
+notes = "DDR VREF = 1/2 MVDD on N9H20K51N"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 25
+pin = "PLL_UD_VDD18"
+signal = "USBVDD18"
+net = "USBVDD18"
+notes = "USB PLL / USB device core 1.8V"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 26
+pin = "UD_VSS"
+signal = "USBVSS"
+net = "USBVSS"
+notes = "USB device ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 27
+pin = "UD_DM"
+signal = "USB_DM"
+net = "USBDM"
+direction = "bidir"
+connected_to = "CON6 micro-USB DM (USB2.0 HS device)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 28
+pin = "UD_DP"
+signal = "USB_DP"
+net = "USBDP"
+direction = "bidir"
+connected_to = "CON6 micro-USB DP (USB2.0 HS device)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 29
+pin = "UD_VDD33"
+signal = "USBVDD33"
+net = "USBVDD33"
+notes = "USB PHY 3.3V"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 30
+pin = "UD_REXT"
+signal = "USB_REXT"
+net = "USBREXT"
+direction = "analog"
+connected_to = "12.1K resistor to ground (UM p.31)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 31
+pin = "GPE1"
+signal = "LCD_DATA17"
+port = "E"
+bit = 1
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.15 LCD expansion; S15 mux (HP_DET/speaker-amp related net)"
+notes = "S15 selects between GPE1 and GPD4 for a net also tied to U8; exact default unverified"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 32
+pin = "GPE0"
+signal = "LCD_DATA16"
+port = "E"
+bit = 0
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.16 LCD expansion; S14 HP_DET mux vs GPD3"
+notes = "UM p.36: S14 HP_DET 1/2=GPE0, 2/3=GPD3; LCD use conflicts with HP detect"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 33
+pin = "GPC15"
+signal = "LCD_DATA15"
+port = "C"
+bit = 15
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.17 LCD expansion"
+notes = "Alt KPI_SI[7] and CMOS SP_D7 (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 34
+pin = "GPC14"
+signal = "LCD_DATA14"
+port = "C"
+bit = 14
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.18 LCD expansion"
+notes = "Alt KPI_SI[6] and CMOS SP_D6 (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 35
+pin = "GPC13"
+signal = "LCD_DATA13"
+port = "C"
+bit = 13
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.19 LCD expansion"
+notes = "Alt KPI_SI[5] and CMOS SP_D5 (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 36
+pin = "GPC12"
+signal = "LCD_DATA12"
+port = "C"
+bit = 12
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.20 LCD expansion"
+notes = "Alt KPI_SI[4] and CMOS SP_D4 (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 37
+pin = "GPC11"
+signal = "LCD_DATA11"
+port = "C"
+bit = 11
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.21 LCD expansion"
+notes = "Alt KPI_SI[3] and CMOS SP_D3 (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 38
+pin = "GPC10"
+signal = "LCD_DATA10"
+port = "C"
+bit = 10
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.22 LCD expansion"
+notes = "Alt KPI_SI[2] and CMOS SP_D2 (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 39
+pin = "GPC9"
+signal = "LCD_DATA9"
+port = "C"
+bit = 9
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.23 LCD expansion"
+notes = "Alt KPI_SI[1] and CMOS SP_D1 (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 40
+pin = "GPC8"
+signal = "LCD_DATA8"
+port = "C"
+bit = 8
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.24 LCD expansion"
+notes = "Alt KPI_SI[0] and CMOS SP_D0 (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 41
+pin = "GPC7"
+signal = "LCD_DATA7"
+port = "C"
+bit = 7
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.25 LCD expansion"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 42
+pin = "GPC6"
+signal = "LCD_DATA6"
+port = "C"
+bit = 6
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.26 LCD expansion"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 43
+pin = "GPC5"
+signal = "LCD_DATA5"
+port = "C"
+bit = 5
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.27 LCD expansion"
+notes = "Power-on strap CFG[9] / RS2 sampled at reset (UM p.33); LCD function after boot"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 44
+pin = "GPC4"
+signal = "LCD_DATA4"
+port = "C"
+bit = 4
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.28 LCD expansion"
+notes = "Power-on strap CFG[8] / RS1 sampled at reset (UM p.33); LCD function after boot"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 45
+pin = "GPC3"
+signal = "LCD_DATA3"
+port = "C"
+bit = 3
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.29 LCD expansion"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 46
+pin = "GPC2"
+signal = "LCD_DATA2"
+port = "C"
+bit = 2
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.30 LCD expansion"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 47
+pin = "GPC1"
+signal = "LCD_DATA1"
+port = "C"
+bit = 1
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.31 LCD expansion"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 48
+pin = "GPC0"
+signal = "LCD_DATA0"
+port = "C"
+bit = 0
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.32 LCD expansion"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 49
+pin = "GPD11"
+signal = "LCD_DEN"
+port = "D"
+bit = 11
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.5 LCD data enable"
+notes = "Alt LRS (MPU LCD, value unverified); datasheet: GPD11 disabled when SPI1 used"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 50
+pin = "GPD10"
+signal = "LCD_VSYNC"
+port = "D"
+bit = 10
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.6 LCD VSYNC"
+notes = "Alt LRD/LEN MPU LCD (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 51
+pin = "VSS"
+signal = "VSS"
+notes = "Ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 52
+pin = "GPD9"
+signal = "LCD_HSYNC"
+port = "D"
+bit = 9
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.7 LCD HSYNC"
+notes = "Alt LWR/LR-W MPU LCD (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 53
+pin = "VDD18"
+signal = "VDD18"
+notes = "1.8V core supply"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 54
+pin = "GPB15"
+signal = "LCD_PCLK"
+port = "B"
+bit = 15
+mfp = 3
+group = "vpost"
+direction = "out"
+connected_to = "CON1.8 LCD pixel clock"
+notes = "Alt LCS MPU LCD (value unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 55
+pin = "VDD33"
+signal = "VDD33"
+notes = "3.3V I/O supply"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 56
+pin = "ADC_VSS33"
+signal = "ADC_VSS"
+net = "ADCVSS"
+notes = "ADC ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 57
+pin = "ADC_TP_YM"
+signal = "TP_YM"
+net = "TP2"
+direction = "analog"
+connected_to = "CON1.44 resistive touch YM"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 58
+pin = "ADC_TP_XM"
+signal = "TP_XM"
+net = "TP4"
+direction = "analog"
+connected_to = "CON1.43 resistive touch XM"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 59
+pin = "ADC_TP_XP"
+signal = "TP_XP"
+net = "TP3"
+direction = "analog"
+connected_to = "CON1.41 resistive touch XP"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 60
+pin = "ADC_TP_YP"
+signal = "TP_YP"
+net = "TP1"
+direction = "analog"
+connected_to = "CON1.46 resistive touch YP"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 61
+pin = "ADC_VDD33"
+signal = "ADC_VDD"
+net = "ADCVDD"
+notes = "ADC 3.3V supply"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 62
+pin = "ADC_AIN2"
+signal = "AIN2"
+net = "AIN2"
+direction = "analog"
+notes = "No other component on this net in hardware-facts.json; board use unverified"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 63
+pin = "ADC_AIN3"
+signal = "AIN3"
+net = "AIN3"
+direction = "analog"
+notes = "No other component on this net in hardware-facts.json; board use unverified"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 64
+pin = "ADC_AIN4"
+signal = "AIN4"
+net = "AIN4"
+direction = "analog"
+notes = "No other component on this net in hardware-facts.json; board use unverified"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 65
+pin = "RTC_XOUT"
+signal = "RTC_XOUT"
+net = "X22"
+direction = "out"
+connected_to = "X1 32.768kHz crystal"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 66
+pin = "RTC_XIN"
+signal = "RTC_XIN"
+net = "X21"
+direction = "in"
+connected_to = "X1 32.768kHz crystal"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 67
+pin = "RTC_VDD18"
+signal = "RTC_VDD18"
+net = "RTC18V"
+notes = "RTC 1.8V supply (U4 regulator)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 68
+pin = "VDD33"
+signal = "VDD33"
+notes = "3.3V I/O supply"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 69
+pin = "GPA6"
+signal = "LCD_BL_EN"
+port = "A"
+bit = 6
+mfp = 0
+group = "gpio"
+direction = "out"
+connected_to = "CON1.4 LCD expansion"
+notes = "BSP FW043TFT driver uses GPA6 GPIO as backlight control; UM child-board table lists CON1.4 NC; alt SPI1_CS1N/KPI_SO4 (values unverified)"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 70
+pin = "GPA5"
+signal = "SPI0_CS1N"
+port = "A"
+bit = 5
+group = "spi"
+direction = "out"
+connected_to = "S1 mux to CON2.7 SPI_SS1N (alternate source GPD4)"
+notes = "MFP value for SPI0_CS1N not found in BSP drivers; mfp omitted, do not guess. Alt KPI_SO3"
+source_page = 31
+confidence = "low"
+
+[[pins]]
+physical_pin = 71
+pin = "GPA4"
+signal = "KEY_GPA4"
+port = "A"
+bit = 4
+mfp = 0
+group = "gpio"
+direction = "in"
+connected_to = "K1-K6 key matrix / config straps (UM p.33)"
+notes = "Alt UHL_DM1/KPI_SO2 (values unverified); also JP1 boot-mode strap area"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 72
+pin = "GPA3"
+signal = "KEY_GPA3"
+port = "A"
+bit = 3
+mfp = 0
+group = "gpio"
+direction = "in"
+connected_to = "K1-K6 key matrix / config straps (UM p.33)"
+notes = "Alt UHL_DP1/KPI_SO1 (values unverified)"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 73
+pin = "GPA2"
+signal = "KEY_GPA2"
+port = "A"
+bit = 2
+mfp = 0
+group = "gpio"
+direction = "in"
+connected_to = "K1-K6 key matrix / config straps (UM p.33)"
+notes = "Alt LMVSYNC/LFMARK/KPI_SO0 (values unverified)"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 74
+pin = "GPA1"
+signal = "LCD_BL_CTRL"
+port = "A"
+bit = 1
+mfp = 0
+group = "gpio"
+direction = "out"
+connected_to = "CON1.3 LCD backlight control (UM Table 2-11)"
+notes = "Alt SD_CD_N=3 (BSP sdGlue sets GPA1 for SD0 card detect) - board instead wires CON8 CD to GPA0; keep GPIO for backlight"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 75
+pin = "GPA0"
+signal = "SD0_CD"
+port = "A"
+bit = 0
+mfp = 0
+group = "gpio"
+direction = "in"
+connected_to = "CON8.9 microSD card detect; CON2.6 SPI_INT"
+notes = "GPIO card-detect / SPI interrupt; no alt function in datasheet list"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 76
+pin = "RSTN"
+signal = "NRST"
+net = "NRST"
+direction = "in"
+connected_to = "SW3 reset, CON11.15, CON1.50"
+notes = "Datasheet pin also WDT_RST output function; board net NRST"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 77
+pin = "GPD0"
+signal = "JTAG_TCK"
+port = "D"
+bit = 0
+group = "jtag"
+direction = "in"
+connected_to = "CON11.9 JTAG TCK; CON1.37 (LCD backlight dim on child board)"
+notes = "MFP value for JTAG not verified (reset/default state assumed by BSP, no driver writes it); alt SPI1_CS1N, PWM0=2"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 78
+pin = "GPD1"
+signal = "JTAG_TMS"
+port = "D"
+bit = 1
+group = "jtag"
+direction = "in"
+connected_to = "CON11.7 JTAG TMS"
+notes = "MFP value unverified; alt HUR_TXD=1, PWM1=2"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 79
+pin = "GPD2"
+signal = "JTAG_TDI"
+port = "D"
+bit = 2
+group = "jtag"
+direction = "in"
+connected_to = "CON11.5 JTAG TDI"
+notes = "MFP value unverified; alt HUR_RXD=1, PWM2=2"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 80
+pin = "GPD3"
+signal = "JTAG_TDO"
+port = "D"
+bit = 3
+group = "jtag"
+direction = "out"
+connected_to = "CON11.13 JTAG TDO; S14 HP_DET mux vs GPE0"
+notes = "MFP value unverified; alt HUR_CTS (value unverified), PWM3=2"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 81
+pin = "GPD4"
+signal = "JTAG_NTRST"
+port = "D"
+bit = 4
+group = "jtag"
+direction = "in"
+connected_to = "CON11.3 JTAG nTRST; S1 mux to CON2.7 SPI_SS1N; S15 mux"
+notes = "MFP value unverified; alt HUR_RTS / SPI0_CS1N (values unverified)"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 82
+pin = "UD_CDET"
+signal = "USB_DET"
+net = "USB_DET"
+direction = "in"
+connected_to = "USB device connect detect (UM p.34)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 83
+pin = "VDD18"
+signal = "VDD18"
+notes = "1.8V core supply"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 84
+pin = "MVDD"
+signal = "MVDD"
+notes = "SDRAM I/O power"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 85
+pin = "MVSS"
+signal = "MVSS"
+notes = "SDRAM I/F ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 86
+pin = "MVREF"
+signal = "MVREF"
+notes = "DDR VREF = 1/2 MVDD on N9H20K51N"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 87
+pin = "VSSQ"
+signal = "MVSS"
+net = "MVSS"
+notes = "SDRAM ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 88
+pin = "VDDQ"
+signal = "MVDD"
+net = "MVDD"
+notes = "SDRAM power"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 89
+pin = "VDD33"
+signal = "VDD33"
+notes = "3.3V I/O supply"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 90
+pin = "ADAC_HPVSS33"
+signal = "HPVSS"
+net = "HPVSS"
+notes = "Headphone driver ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 91
+pin = "ADAC_HPVDD33"
+signal = "HPVDD"
+net = "HPVDD"
+notes = "Headphone driver 3.3V"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 92
+pin = "ADAC_HPOUT_L"
+signal = "DAC0_HPOUT_L"
+net = "DAC0"
+direction = "analog"
+connected_to = "Headphone left via S12 L/R select to CON9 (UM p.36)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 93
+pin = "ADAC_HPOUT_R"
+signal = "DAC1_HPOUT_R"
+net = "DAC1"
+direction = "analog"
+connected_to = "Headphone right via S13 L/R select to CON9 (UM p.36)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 94
+pin = "ADAC_AVSS33"
+signal = "ADAVSS"
+net = "ADAVSS"
+notes = "Audio DAC ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 95
+pin = "ADAC_VREF"
+signal = "ADAVREF"
+net = "ADAVREF"
+direction = "analog"
+connected_to = "1uF capacitor to DAC ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 96
+pin = "ADAC_AVDD33"
+signal = "ADAVDD33"
+net = "ADAVDD33"
+notes = "Audio DAC 3.3V"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 97
+pin = "VDD18"
+signal = "VDD18"
+notes = "1.8V core supply"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 98
+pin = "GPA7"
+signal = "NAND_WP_KEY"
+port = "A"
+bit = 7
+mfp = 0
+group = "gpio"
+direction = "out"
+connected_to = "NAND write-protect GPIO (BSP nandDrv drives GPA7 low for WP); key matrix Row2 (UM p.33)"
+notes = "Alt KPI_SO5 (value unverified); dual board roles not fully traced"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 99
+pin = "ND0"
+signal = "NAND_D0"
+group = "nand"
+direction = "bidir"
+connected_to = "U6 NAND I/O0"
+notes = "Dedicated NAND data pin, no MFP; power-on strap CFG[0] sampled at reset"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 100
+pin = "ND1"
+signal = "NAND_D1"
+group = "nand"
+direction = "bidir"
+connected_to = "U6 NAND I/O1"
+notes = "Dedicated NAND data pin, no MFP; power-on strap CFG[1] sampled at reset"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 101
+pin = "ND2"
+signal = "NAND_D2"
+group = "nand"
+direction = "bidir"
+connected_to = "U6 NAND I/O2"
+notes = "Dedicated NAND data pin, no MFP; power-on strap CFG[2] sampled at reset"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 102
+pin = "ND3"
+signal = "NAND_D3"
+group = "nand"
+direction = "bidir"
+connected_to = "U6 NAND I/O3"
+notes = "Dedicated NAND data pin, no MFP; power-on strap CFG[3] sampled at reset"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 103
+pin = "ND4"
+signal = "NAND_D4"
+group = "nand"
+direction = "bidir"
+connected_to = "U6 NAND I/O4"
+notes = "Dedicated NAND data pin, no MFP; power-on strap CFG[4] sampled at reset"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 104
+pin = "ND5"
+signal = "NAND_D5"
+group = "nand"
+direction = "bidir"
+connected_to = "U6 NAND I/O5"
+notes = "Dedicated NAND data pin, no MFP; power-on strap CFG[5] sampled at reset"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 105
+pin = "ND6"
+signal = "NAND_D6"
+group = "nand"
+direction = "bidir"
+connected_to = "U6 NAND I/O6"
+notes = "Dedicated NAND data pin, no MFP; power-on strap CFG[6] sampled at reset"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 106
+pin = "ND7"
+signal = "NAND_D7"
+group = "nand"
+direction = "bidir"
+connected_to = "U6 NAND I/O7"
+notes = "Dedicated NAND data pin, no MFP; power-on strap CFG[7] sampled at reset"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 107
+pin = "GPD6"
+signal = "NAND_RB1N"
+port = "D"
+bit = 6
+mfp = 3
+group = "nand"
+direction = "in"
+connected_to = "U6 NAND R/B2; S5 mux to CON7 SD2_DAT2"
+notes = "Alt SD2_DAT2=1 via S5 (alternate source GPB5 SD1_DAT2)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 108
+pin = "GPD5"
+signal = "NAND_RB0N"
+port = "D"
+bit = 5
+mfp = 3
+group = "nand"
+direction = "in"
+connected_to = "U6 NAND R/B1; S6 mux to CON7 SD2_DAT3"
+notes = "Alt SD2_DAT3=1 via S6 (alternate source GPB4 SD1_DAT3)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 109
+pin = "GPD8"
+signal = "NAND_WRN"
+port = "D"
+bit = 8
+mfp = 3
+group = "nand"
+direction = "out"
+connected_to = "U6 NAND WE; S7 mux to CON7 SD2_CMD"
+notes = "Alt SD2_CMD=1 via S7 (alternate source GPB3 SD1_CMD)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 110
+pin = "GPD7"
+signal = "NAND_REN"
+port = "D"
+bit = 7
+mfp = 3
+group = "nand"
+direction = "out"
+connected_to = "U6 NAND RE; S8 mux to CON7 SD2_CLK"
+notes = "Alt SD2_CLK=1 via S8 (alternate source GPB2 SD1_CLK)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 111
+pin = "GPE11"
+signal = "NAND_CLE"
+port = "E"
+bit = 11
+mfp = 3
+group = "nand"
+direction = "out"
+connected_to = "U6 NAND CLE; S4 mux to CON7 TF_CD"
+notes = "S4 can route CON7 card-detect to GPE11 or GPB6 instead"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 112
+pin = "GPE10"
+signal = "NAND_ALE"
+port = "E"
+bit = 10
+mfp = 3
+group = "nand"
+direction = "out"
+connected_to = "U6 NAND ALE"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 113
+pin = "GPE9"
+signal = "NAND_CS1N"
+port = "E"
+bit = 9
+mfp = 3
+group = "nand"
+direction = "out"
+connected_to = "U6 NAND CE2 (via resistor net); S9 mux to CON7 SD2_DAT0"
+notes = "Alt SD2_DAT0=1 via S9 (alternate source GPB1 SD1_DAT0)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 114
+pin = "VSS"
+signal = "VSS"
+notes = "Ground"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 115
+pin = "GPE8"
+signal = "NAND_CS0N"
+port = "E"
+bit = 8
+mfp = 3
+group = "nand"
+direction = "out"
+connected_to = "U6 NAND CE1 (via resistor net); S10 mux to CON7 SD2_DAT1"
+notes = "Alt SD2_DAT1=1 via S10 (alternate source GPB0 SD1_DAT1)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 116
+pin = "VDD33"
+signal = "VDD33"
+notes = "3.3V I/O supply"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 117
+pin = "GPA10"
+signal = "UART0_TXD"
+port = "A"
+bit = 10
+mfp = 3
+group = "uart"
+direction = "out"
+connected_to = "U9 ICL-232E T1IN to CON12 DB9"
+notes = "Alt SPI1_CS1N (value unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 118
+pin = "GPA11"
+signal = "UART0_RXD"
+port = "A"
+bit = 11
+mfp = 3
+group = "uart"
+direction = "in"
+connected_to = "U9 ICL-232E R1OUT from CON12 DB9"
+notes = "Alt LMVSYNC/LFMARK (values unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 119
+pin = "GPB12"
+signal = "LCD_DATA23"
+port = "B"
+bit = 12
+mfp = 2
+group = "vpost"
+direction = "out"
+connected_to = "CON1.9 LCD expansion"
+notes = "Alt SPI1 function=1 (GPB12) on CON1 only, no SPI1 device fitted"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 120
+pin = "GPB11"
+signal = "LCD_DATA22"
+port = "B"
+bit = 11
+mfp = 2
+group = "vpost"
+direction = "out"
+connected_to = "CON1.10 LCD expansion"
+notes = "Alt SPI1 function=1 (GPB11) on CON1 only, no SPI1 device fitted"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 121
+pin = "GPB10"
+signal = "LCD_DATA21"
+port = "B"
+bit = 10
+mfp = 2
+group = "vpost"
+direction = "out"
+connected_to = "CON1.11 LCD expansion"
+notes = "Alt SPI1 function=1 (GPB10) on CON1 only, no SPI1 device fitted"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 122
+pin = "GPB9"
+signal = "LCD_DATA20"
+port = "B"
+bit = 9
+mfp = 2
+group = "vpost"
+direction = "out"
+connected_to = "CON1.12 LCD expansion"
+notes = "Alt SPI1 function=1 (GPB9) on CON1 only, no SPI1 device fitted"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 123
+pin = "GPB8"
+signal = "LCD_DATA19"
+port = "B"
+bit = 8
+mfp = 2
+group = "vpost"
+direction = "out"
+connected_to = "CON1.13 LCD expansion"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 124
+pin = "GPB7"
+signal = "LCD_DATA18"
+port = "B"
+bit = 7
+mfp = 2
+group = "vpost"
+direction = "out"
+connected_to = "CON1.14 LCD expansion"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 125
+pin = "GPB6"
+signal = "I2S_DI"
+port = "B"
+bit = 6
+mfp = 1
+group = "i2s"
+direction = "in"
+connected_to = "NAU8822 U10 ADCOUT; CON1.58; S4 mux to CON7 TF_CD"
+notes = "Alt CMOS SP_D1 (value unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 126
+pin = "GPB5"
+signal = "I2S_DO"
+port = "B"
+bit = 5
+mfp = 1
+group = "i2s"
+direction = "out"
+connected_to = "NAU8822 U10 DACIN; CON1.59; S5 mux to CON7 SD2_DAT2"
+notes = "Alt SD1_DAT2=2, CMOS SP_D0 (value unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 127
+pin = "GPB4"
+signal = "I2S_LRCLK"
+port = "B"
+bit = 4
+mfp = 1
+group = "i2s"
+direction = "out"
+connected_to = "NAU8822 U10 FS; CON1.60; S6 mux to CON7 SD2_DAT3"
+notes = "Alt SD1_DAT3=2, CMOS PWR_DN (value unverified)"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 128
+pin = "GPB3"
+signal = "I2S_BCLK"
+port = "B"
+bit = 3
+mfp = 1
+group = "i2s"
+direction = "out"
+connected_to = "NAU8822 U10 BCLK via IBCLK net; CON1.61; S7 mux to CON7 SD2_CMD"
+notes = "Alt SD1_CMD=2, CMOS SP_VSYNC (value unverified); datasheet lists I2S_BCLK as input type"
+source_page = 31
+confidence = "high"
+
+[[pins]]
+physical_pin = 129
+pin = "NC"
+signal = "NC"
+notes = "Footprint corner marker pad (ibom: duplicated corner positions, no net); not an LQFP128 pin"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 130
+pin = "NC"
+signal = "NC"
+notes = "Footprint corner marker pad (ibom: duplicated corner positions, no net); not an LQFP128 pin"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 131
+pin = "NC"
+signal = "NC"
+notes = "Footprint corner marker pad (ibom: duplicated corner positions, no net); not an LQFP128 pin"
+source_page = 31
+confidence = "medium"
+
+[[pins]]
+physical_pin = 132
+pin = "NC"
+signal = "NC"
+notes = "Footprint corner marker pad (ibom: duplicated corner positions, no net); not an LQFP128 pin"
+source_page = 31
+confidence = "medium"

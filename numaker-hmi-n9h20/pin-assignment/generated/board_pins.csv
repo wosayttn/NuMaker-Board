@@ -1,0 +1,133 @@
+physical_pin,pin,signal,port,bit,mfp,group,net,direction,connected_to,notes,source_page,confidence
+1,GPB2,I2S_MCLK,B,2,1,i2s,,out,NAU8822 codec U10 MCLK via IMCLK net (UM p.38),"Alt: SD1_CLK=2 (S8 mux to CON7), CMOS SP_HSYNC to CON1.62 (value unverified)",31,high
+2,GPB1,CMOS_SP_PCLK,B,1,0,gpio,,in,CON1.63 LCD/CMOS expansion; S9 mux to CON7 SD2_DAT0,"GPIO default; alt SD1_DAT0=2, UHL_DM1 (value unverified), CMOS SP_PCLK (value unverified)",31,medium
+3,GPB0,CMOS_SP_CLKO,B,0,0,gpio,,out,CON1.64 LCD/CMOS expansion; S10 mux to CON7 SD2_DAT1,"GPIO default; alt SD1_DAT1=2, UHL_DP1 (value unverified), CMOS SP_CLKO (value unverified)",31,medium
+4,GPB14,I2C_SDA,B,14,3,i2c,,bidir,NAU8822 U10 SDIO; CON1.53,Alt LFMARK/LMVSYNC (value unverified),31,high
+5,GPB13,I2C_SCL,B,13,3,i2c,,out,NAU8822 U10 SCLK via ISCLK net; CON1.54,,31,high
+6,GPD12,SPI0_CLK,D,12,3,spi,,out,SPI flash U5/U7 CLK; CON2.9 SPI expansion,,31,high
+7,GPD13,SPI0_CS0N,D,13,3,spi,,out,SPI flash U5/U7 CS,,31,high
+8,GPD14,SPI0_DI,D,14,3,spi,,in,SPI flash U5/U7 DO; CON2.10,,31,high
+9,GPD15,SPI0_DO,D,15,3,spi,,out,SPI flash U5/U7 DI; CON2.8,,31,high
+10,GPE4,SD0_DAT2,E,4,2,sdh,,bidir,CON8 microSD DAT2,,31,high
+11,GPE5,SD0_DAT3,E,5,2,sdh,,bidir,CON8 microSD DAT3,,31,high
+12,GPE6,SD0_CMD,E,6,2,sdh,,bidir,CON8 microSD CMD,,31,high
+13,GPE7,SD0_CLK,E,7,2,sdh,,out,CON8 microSD CLK via R43/ISD_CLK net,,31,high
+14,GPE2,SD0_DAT0,E,2,2,sdh,,bidir,CON8 microSD DAT0,,31,high
+15,GPE3,SD0_DAT1,E,3,2,sdh,,bidir,CON8 microSD DAT1,,31,high
+16,XIN,XTAL_IN,,,,,X11,in,X2 crystal,"Datasheet: 12MHz; UM/README note X2 part type contains 27M, fitted frequency unverified",31,medium
+17,XOUT,XTAL_OUT,,,,,X12,out,X2 crystal,See pin 16 note,31,medium
+18,VDD18,VDD18,,,,,,,,1.8V core supply,31,high
+19,VSSQ,MVSS,,,,,MVSS,,,SDRAM I/F ground,31,high
+20,VDDQ,MVDD,,,,,MVDD,,,SDRAM I/F power (DDR2 1.8V),31,high
+21,VSSQ,MVSS,,,,,MVSS,,,SDRAM I/F ground,31,high
+22,MVDD,MVDD,,,,,,,,SDRAM power,31,high
+23,VSS,MVSS,,,,,MVSS,,,Ground (datasheet VSS; board net MVSS),31,high
+24,MVREF,MVREF,,,,,,,,DDR VREF = 1/2 MVDD on N9H20K51N,31,high
+25,PLL_UD_VDD18,USBVDD18,,,,,USBVDD18,,,USB PLL / USB device core 1.8V,31,high
+26,UD_VSS,USBVSS,,,,,USBVSS,,,USB device ground,31,high
+27,UD_DM,USB_DM,,,,,USBDM,bidir,CON6 micro-USB DM (USB2.0 HS device),,31,high
+28,UD_DP,USB_DP,,,,,USBDP,bidir,CON6 micro-USB DP (USB2.0 HS device),,31,high
+29,UD_VDD33,USBVDD33,,,,,USBVDD33,,,USB PHY 3.3V,31,high
+30,UD_REXT,USB_REXT,,,,,USBREXT,analog,12.1K resistor to ground (UM p.31),,31,high
+31,GPE1,LCD_DATA17,E,1,3,vpost,,out,CON1.15 LCD expansion; S15 mux (HP_DET/speaker-amp related net),S15 selects between GPE1 and GPD4 for a net also tied to U8; exact default unverified,31,medium
+32,GPE0,LCD_DATA16,E,0,3,vpost,,out,CON1.16 LCD expansion; S14 HP_DET mux vs GPD3,"UM p.36: S14 HP_DET 1/2=GPE0, 2/3=GPD3; LCD use conflicts with HP detect",31,medium
+33,GPC15,LCD_DATA15,C,15,3,vpost,,out,CON1.17 LCD expansion,Alt KPI_SI[7] and CMOS SP_D7 (values unverified),31,high
+34,GPC14,LCD_DATA14,C,14,3,vpost,,out,CON1.18 LCD expansion,Alt KPI_SI[6] and CMOS SP_D6 (values unverified),31,high
+35,GPC13,LCD_DATA13,C,13,3,vpost,,out,CON1.19 LCD expansion,Alt KPI_SI[5] and CMOS SP_D5 (values unverified),31,high
+36,GPC12,LCD_DATA12,C,12,3,vpost,,out,CON1.20 LCD expansion,Alt KPI_SI[4] and CMOS SP_D4 (values unverified),31,high
+37,GPC11,LCD_DATA11,C,11,3,vpost,,out,CON1.21 LCD expansion,Alt KPI_SI[3] and CMOS SP_D3 (values unverified),31,high
+38,GPC10,LCD_DATA10,C,10,3,vpost,,out,CON1.22 LCD expansion,Alt KPI_SI[2] and CMOS SP_D2 (values unverified),31,high
+39,GPC9,LCD_DATA9,C,9,3,vpost,,out,CON1.23 LCD expansion,Alt KPI_SI[1] and CMOS SP_D1 (values unverified),31,high
+40,GPC8,LCD_DATA8,C,8,3,vpost,,out,CON1.24 LCD expansion,Alt KPI_SI[0] and CMOS SP_D0 (values unverified),31,high
+41,GPC7,LCD_DATA7,C,7,3,vpost,,out,CON1.25 LCD expansion,,31,high
+42,GPC6,LCD_DATA6,C,6,3,vpost,,out,CON1.26 LCD expansion,,31,high
+43,GPC5,LCD_DATA5,C,5,3,vpost,,out,CON1.27 LCD expansion,Power-on strap CFG[9] / RS2 sampled at reset (UM p.33); LCD function after boot,31,high
+44,GPC4,LCD_DATA4,C,4,3,vpost,,out,CON1.28 LCD expansion,Power-on strap CFG[8] / RS1 sampled at reset (UM p.33); LCD function after boot,31,high
+45,GPC3,LCD_DATA3,C,3,3,vpost,,out,CON1.29 LCD expansion,,31,high
+46,GPC2,LCD_DATA2,C,2,3,vpost,,out,CON1.30 LCD expansion,,31,high
+47,GPC1,LCD_DATA1,C,1,3,vpost,,out,CON1.31 LCD expansion,,31,high
+48,GPC0,LCD_DATA0,C,0,3,vpost,,out,CON1.32 LCD expansion,,31,high
+49,GPD11,LCD_DEN,D,11,3,vpost,,out,CON1.5 LCD data enable,"Alt LRS (MPU LCD, value unverified); datasheet: GPD11 disabled when SPI1 used",31,high
+50,GPD10,LCD_VSYNC,D,10,3,vpost,,out,CON1.6 LCD VSYNC,Alt LRD/LEN MPU LCD (values unverified),31,high
+51,VSS,VSS,,,,,,,,Ground,31,high
+52,GPD9,LCD_HSYNC,D,9,3,vpost,,out,CON1.7 LCD HSYNC,Alt LWR/LR-W MPU LCD (values unverified),31,high
+53,VDD18,VDD18,,,,,,,,1.8V core supply,31,high
+54,GPB15,LCD_PCLK,B,15,3,vpost,,out,CON1.8 LCD pixel clock,Alt LCS MPU LCD (value unverified),31,high
+55,VDD33,VDD33,,,,,,,,3.3V I/O supply,31,high
+56,ADC_VSS33,ADC_VSS,,,,,ADCVSS,,,ADC ground,31,high
+57,ADC_TP_YM,TP_YM,,,,,TP2,analog,CON1.44 resistive touch YM,,31,high
+58,ADC_TP_XM,TP_XM,,,,,TP4,analog,CON1.43 resistive touch XM,,31,high
+59,ADC_TP_XP,TP_XP,,,,,TP3,analog,CON1.41 resistive touch XP,,31,high
+60,ADC_TP_YP,TP_YP,,,,,TP1,analog,CON1.46 resistive touch YP,,31,high
+61,ADC_VDD33,ADC_VDD,,,,,ADCVDD,,,ADC 3.3V supply,31,high
+62,ADC_AIN2,AIN2,,,,,AIN2,analog,,No other component on this net in hardware-facts.json; board use unverified,31,medium
+63,ADC_AIN3,AIN3,,,,,AIN3,analog,,No other component on this net in hardware-facts.json; board use unverified,31,medium
+64,ADC_AIN4,AIN4,,,,,AIN4,analog,,No other component on this net in hardware-facts.json; board use unverified,31,medium
+65,RTC_XOUT,RTC_XOUT,,,,,X22,out,X1 32.768kHz crystal,,31,high
+66,RTC_XIN,RTC_XIN,,,,,X21,in,X1 32.768kHz crystal,,31,high
+67,RTC_VDD18,RTC_VDD18,,,,,RTC18V,,,RTC 1.8V supply (U4 regulator),31,high
+68,VDD33,VDD33,,,,,,,,3.3V I/O supply,31,high
+69,GPA6,LCD_BL_EN,A,6,0,gpio,,out,CON1.4 LCD expansion,BSP FW043TFT driver uses GPA6 GPIO as backlight control; UM child-board table lists CON1.4 NC; alt SPI1_CS1N/KPI_SO4 (values unverified),31,medium
+70,GPA5,SPI0_CS1N,A,5,,spi,,out,S1 mux to CON2.7 SPI_SS1N (alternate source GPD4),"MFP value for SPI0_CS1N not found in BSP drivers; mfp omitted, do not guess. Alt KPI_SO3",31,low
+71,GPA4,KEY_GPA4,A,4,0,gpio,,in,K1-K6 key matrix / config straps (UM p.33),Alt UHL_DM1/KPI_SO2 (values unverified); also JP1 boot-mode strap area,31,medium
+72,GPA3,KEY_GPA3,A,3,0,gpio,,in,K1-K6 key matrix / config straps (UM p.33),Alt UHL_DP1/KPI_SO1 (values unverified),31,medium
+73,GPA2,KEY_GPA2,A,2,0,gpio,,in,K1-K6 key matrix / config straps (UM p.33),Alt LMVSYNC/LFMARK/KPI_SO0 (values unverified),31,medium
+74,GPA1,LCD_BL_CTRL,A,1,0,gpio,,out,CON1.3 LCD backlight control (UM Table 2-11),Alt SD_CD_N=3 (BSP sdGlue sets GPA1 for SD0 card detect) - board instead wires CON8 CD to GPA0; keep GPIO for backlight,31,medium
+75,GPA0,SD0_CD,A,0,0,gpio,,in,CON8.9 microSD card detect; CON2.6 SPI_INT,GPIO card-detect / SPI interrupt; no alt function in datasheet list,31,medium
+76,RSTN,NRST,,,,,NRST,in,"SW3 reset, CON11.15, CON1.50",Datasheet pin also WDT_RST output function; board net NRST,31,high
+77,GPD0,JTAG_TCK,D,0,,jtag,,in,CON11.9 JTAG TCK; CON1.37 (LCD backlight dim on child board),"MFP value for JTAG not verified (reset/default state assumed by BSP, no driver writes it); alt SPI1_CS1N, PWM0=2",31,medium
+78,GPD1,JTAG_TMS,D,1,,jtag,,in,CON11.7 JTAG TMS,"MFP value unverified; alt HUR_TXD=1, PWM1=2",31,medium
+79,GPD2,JTAG_TDI,D,2,,jtag,,in,CON11.5 JTAG TDI,"MFP value unverified; alt HUR_RXD=1, PWM2=2",31,medium
+80,GPD3,JTAG_TDO,D,3,,jtag,,out,CON11.13 JTAG TDO; S14 HP_DET mux vs GPE0,"MFP value unverified; alt HUR_CTS (value unverified), PWM3=2",31,medium
+81,GPD4,JTAG_NTRST,D,4,,jtag,,in,CON11.3 JTAG nTRST; S1 mux to CON2.7 SPI_SS1N; S15 mux,MFP value unverified; alt HUR_RTS / SPI0_CS1N (values unverified),31,medium
+82,UD_CDET,USB_DET,,,,,USB_DET,in,USB device connect detect (UM p.34),,31,high
+83,VDD18,VDD18,,,,,,,,1.8V core supply,31,high
+84,MVDD,MVDD,,,,,,,,SDRAM I/O power,31,high
+85,MVSS,MVSS,,,,,,,,SDRAM I/F ground,31,high
+86,MVREF,MVREF,,,,,,,,DDR VREF = 1/2 MVDD on N9H20K51N,31,high
+87,VSSQ,MVSS,,,,,MVSS,,,SDRAM ground,31,high
+88,VDDQ,MVDD,,,,,MVDD,,,SDRAM power,31,high
+89,VDD33,VDD33,,,,,,,,3.3V I/O supply,31,high
+90,ADAC_HPVSS33,HPVSS,,,,,HPVSS,,,Headphone driver ground,31,high
+91,ADAC_HPVDD33,HPVDD,,,,,HPVDD,,,Headphone driver 3.3V,31,high
+92,ADAC_HPOUT_L,DAC0_HPOUT_L,,,,,DAC0,analog,Headphone left via S12 L/R select to CON9 (UM p.36),,31,high
+93,ADAC_HPOUT_R,DAC1_HPOUT_R,,,,,DAC1,analog,Headphone right via S13 L/R select to CON9 (UM p.36),,31,high
+94,ADAC_AVSS33,ADAVSS,,,,,ADAVSS,,,Audio DAC ground,31,high
+95,ADAC_VREF,ADAVREF,,,,,ADAVREF,analog,1uF capacitor to DAC ground,,31,high
+96,ADAC_AVDD33,ADAVDD33,,,,,ADAVDD33,,,Audio DAC 3.3V,31,high
+97,VDD18,VDD18,,,,,,,,1.8V core supply,31,high
+98,GPA7,NAND_WP_KEY,A,7,0,gpio,,out,NAND write-protect GPIO (BSP nandDrv drives GPA7 low for WP); key matrix Row2 (UM p.33),Alt KPI_SO5 (value unverified); dual board roles not fully traced,31,medium
+99,ND0,NAND_D0,,,,nand,,bidir,U6 NAND I/O0,"Dedicated NAND data pin, no MFP; power-on strap CFG[0] sampled at reset",31,high
+100,ND1,NAND_D1,,,,nand,,bidir,U6 NAND I/O1,"Dedicated NAND data pin, no MFP; power-on strap CFG[1] sampled at reset",31,high
+101,ND2,NAND_D2,,,,nand,,bidir,U6 NAND I/O2,"Dedicated NAND data pin, no MFP; power-on strap CFG[2] sampled at reset",31,high
+102,ND3,NAND_D3,,,,nand,,bidir,U6 NAND I/O3,"Dedicated NAND data pin, no MFP; power-on strap CFG[3] sampled at reset",31,high
+103,ND4,NAND_D4,,,,nand,,bidir,U6 NAND I/O4,"Dedicated NAND data pin, no MFP; power-on strap CFG[4] sampled at reset",31,high
+104,ND5,NAND_D5,,,,nand,,bidir,U6 NAND I/O5,"Dedicated NAND data pin, no MFP; power-on strap CFG[5] sampled at reset",31,high
+105,ND6,NAND_D6,,,,nand,,bidir,U6 NAND I/O6,"Dedicated NAND data pin, no MFP; power-on strap CFG[6] sampled at reset",31,high
+106,ND7,NAND_D7,,,,nand,,bidir,U6 NAND I/O7,"Dedicated NAND data pin, no MFP; power-on strap CFG[7] sampled at reset",31,high
+107,GPD6,NAND_RB1N,D,6,3,nand,,in,U6 NAND R/B2; S5 mux to CON7 SD2_DAT2,Alt SD2_DAT2=1 via S5 (alternate source GPB5 SD1_DAT2),31,high
+108,GPD5,NAND_RB0N,D,5,3,nand,,in,U6 NAND R/B1; S6 mux to CON7 SD2_DAT3,Alt SD2_DAT3=1 via S6 (alternate source GPB4 SD1_DAT3),31,high
+109,GPD8,NAND_WRN,D,8,3,nand,,out,U6 NAND WE; S7 mux to CON7 SD2_CMD,Alt SD2_CMD=1 via S7 (alternate source GPB3 SD1_CMD),31,high
+110,GPD7,NAND_REN,D,7,3,nand,,out,U6 NAND RE; S8 mux to CON7 SD2_CLK,Alt SD2_CLK=1 via S8 (alternate source GPB2 SD1_CLK),31,high
+111,GPE11,NAND_CLE,E,11,3,nand,,out,U6 NAND CLE; S4 mux to CON7 TF_CD,S4 can route CON7 card-detect to GPE11 or GPB6 instead,31,high
+112,GPE10,NAND_ALE,E,10,3,nand,,out,U6 NAND ALE,,31,high
+113,GPE9,NAND_CS1N,E,9,3,nand,,out,U6 NAND CE2 (via resistor net); S9 mux to CON7 SD2_DAT0,Alt SD2_DAT0=1 via S9 (alternate source GPB1 SD1_DAT0),31,high
+114,VSS,VSS,,,,,,,,Ground,31,high
+115,GPE8,NAND_CS0N,E,8,3,nand,,out,U6 NAND CE1 (via resistor net); S10 mux to CON7 SD2_DAT1,Alt SD2_DAT1=1 via S10 (alternate source GPB0 SD1_DAT1),31,high
+116,VDD33,VDD33,,,,,,,,3.3V I/O supply,31,high
+117,GPA10,UART0_TXD,A,10,3,uart,,out,U9 ICL-232E T1IN to CON12 DB9,Alt SPI1_CS1N (value unverified),31,high
+118,GPA11,UART0_RXD,A,11,3,uart,,in,U9 ICL-232E R1OUT from CON12 DB9,Alt LMVSYNC/LFMARK (values unverified),31,high
+119,GPB12,LCD_DATA23,B,12,2,vpost,,out,CON1.9 LCD expansion,"Alt SPI1 function=1 (GPB12) on CON1 only, no SPI1 device fitted",31,high
+120,GPB11,LCD_DATA22,B,11,2,vpost,,out,CON1.10 LCD expansion,"Alt SPI1 function=1 (GPB11) on CON1 only, no SPI1 device fitted",31,high
+121,GPB10,LCD_DATA21,B,10,2,vpost,,out,CON1.11 LCD expansion,"Alt SPI1 function=1 (GPB10) on CON1 only, no SPI1 device fitted",31,high
+122,GPB9,LCD_DATA20,B,9,2,vpost,,out,CON1.12 LCD expansion,"Alt SPI1 function=1 (GPB9) on CON1 only, no SPI1 device fitted",31,high
+123,GPB8,LCD_DATA19,B,8,2,vpost,,out,CON1.13 LCD expansion,,31,high
+124,GPB7,LCD_DATA18,B,7,2,vpost,,out,CON1.14 LCD expansion,,31,high
+125,GPB6,I2S_DI,B,6,1,i2s,,in,NAU8822 U10 ADCOUT; CON1.58; S4 mux to CON7 TF_CD,Alt CMOS SP_D1 (value unverified),31,high
+126,GPB5,I2S_DO,B,5,1,i2s,,out,NAU8822 U10 DACIN; CON1.59; S5 mux to CON7 SD2_DAT2,"Alt SD1_DAT2=2, CMOS SP_D0 (value unverified)",31,high
+127,GPB4,I2S_LRCLK,B,4,1,i2s,,out,NAU8822 U10 FS; CON1.60; S6 mux to CON7 SD2_DAT3,"Alt SD1_DAT3=2, CMOS PWR_DN (value unverified)",31,high
+128,GPB3,I2S_BCLK,B,3,1,i2s,,out,NAU8822 U10 BCLK via IBCLK net; CON1.61; S7 mux to CON7 SD2_CMD,"Alt SD1_CMD=2, CMOS SP_VSYNC (value unverified); datasheet lists I2S_BCLK as input type",31,high
+129,NC,NC,,,,,,,,"Footprint corner marker pad (ibom: duplicated corner positions, no net); not an LQFP128 pin",31,medium
+130,NC,NC,,,,,,,,"Footprint corner marker pad (ibom: duplicated corner positions, no net); not an LQFP128 pin",31,medium
+131,NC,NC,,,,,,,,"Footprint corner marker pad (ibom: duplicated corner positions, no net); not an LQFP128 pin",31,medium
+132,NC,NC,,,,,,,,"Footprint corner marker pad (ibom: duplicated corner positions, no net); not an LQFP128 pin",31,medium

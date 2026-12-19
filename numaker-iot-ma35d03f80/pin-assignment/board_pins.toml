@@ -1,0 +1,2786 @@
+# NuMaker-IoT-MA35D03F80 pin assignment: single source of truth.
+# MCU MA35D03F864C (LQFP-EP 216); physical pin/net from ibom U1 pads (pad order = pin order, pin1 marker verified geometrically).
+# Pin names/alt functions: MA35D0 datasheet pinout table; MFP nibble values: OpenNuvoton MA35D1_linux-6.6.y include/dt-bindings/pinctrl/ma35d0-pinfunc.h.
+# Board function: UM_NuMaker_IoT_MA35D0_A1_EN_Rev1.03.pdf (cover Rev 1.02, 2025-05-14) connector tables + ibom net tracing.
+# mfp is the SYS_GPx_MFPL/MFPH nibble value; 0x0 = GPIO. Dedicated/power pins have no mfp.
+
+[board]
+name = "NuMaker-IoT-MA35D03F80"
+mcu = "MA35D03F864C"
+package = "LQFP-EP 216"
+user_manual = "UM_NuMaker_IoT_MA35D0_A1_EN_Rev1.03.pdf (cover Rev 1.02, 2025-05-14)"
+revision = "1.1"
+
+[[pins]]
+physical_pin = 1
+pin = "nRESET"
+signal = "nRESET"
+group = "dedicated"
+net = "NRESET"
+direction = "in"
+connected_to = "U16.21, D12.1, C75.2, R591.2, Q1.3, R118.1, R24.2, SW2.3 (+2 more)"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 2
+pin = "HSUSB0_ID"
+signal = "HSUSB0_ID"
+group = "dedicated"
+net = "HSUSB0_ID"
+direction = "in"
+connected_to = "J72.1, R167.1, R169.2, R219.2"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 3
+pin = "PF15"
+signal = "HSUSB0_VBUSVLD"
+port = "F"
+bit = 15
+mfp = 0x1
+group = "usb"
+net = "HSUSB0_VBUSVLD"
+direction = "in"
+connected_to = "R171.2, R168.1"
+notes = "PF15 alt function; VBUS divider R168/R169 area"
+confidence = "high"
+
+[[pins]]
+physical_pin = 4
+pin = "PL12"
+signal = "HSUSBH_PWREN"
+port = "L"
+bit = 12
+mfp = 0x9
+group = "usb"
+net = "HSUSBH_PWREN"
+direction = "out"
+connected_to = "R172.2"
+notes = "PL12 alt function"
+confidence = "high"
+
+[[pins]]
+physical_pin = 5
+pin = "PL13"
+signal = "HSUSBH_OVC"
+port = "L"
+bit = 13
+mfp = 0x9
+group = "usb"
+net = "HSUSBH_OVC"
+direction = "in"
+connected_to = "U22.5, R173.1"
+notes = "PL13 alt function; AP2511M8 U22 fault"
+confidence = "high"
+
+[[pins]]
+physical_pin = 6
+pin = "PL14"
+signal = "PL14"
+port = "L"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "PL14"
+direction = "bidir"
+connected_to = "J37.30"
+notes = "GPIO net to J37.30"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 7
+pin = "PL15"
+signal = "PL15"
+port = "L"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PL15"
+direction = "bidir"
+connected_to = "J37.28"
+notes = "GPIO net to J37.28"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 8
+pin = "VDD_OTP"
+signal = "VDD_OTP"
+group = "power"
+net = "VDD_OTP"
+direction = "power"
+connected_to = "C34.1, L6.2, C33.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 9
+pin = "RTC_RPWR"
+signal = "RTC_RPWR"
+group = "dedicated"
+net = "RTC_RPWR"
+direction = "out"
+connected_to = "R250.2"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 10
+pin = "VBAT"
+signal = "VBAT"
+group = "power"
+net = "N30"
+direction = "power"
+connected_to = "C67.1, R251.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 11
+pin = "RTC_nRWAKE"
+signal = "RTC_nRWAKE"
+group = "dedicated"
+net = "RTC_NRWAKE"
+direction = "in"
+connected_to = "R189.1, SW1.3"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 12
+pin = "X32_IN"
+signal = "X32_IN"
+group = "dedicated"
+net = "X32_IN"
+direction = "in"
+connected_to = "C68.1, X1.2"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 13
+pin = "X32_OUT"
+signal = "X32_OUT"
+group = "dedicated"
+net = "X32_OUT"
+direction = "out"
+connected_to = "C69.1, X1.1"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 14
+pin = "VDD_HSUSB1"
+signal = "VDD_HSUSB1"
+group = "power"
+net = "VDD_HSUSB1"
+direction = "power"
+connected_to = "L41.1, C198.1, C197.1, C199.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 15
+pin = "HSUSB1_D-"
+signal = "HSUSB1_D-"
+group = "dedicated"
+net = "HSUSB1_D-"
+direction = "analog"
+connected_to = "R174.2, C233.1"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 16
+pin = "HSUSB1_D+"
+signal = "HSUSB1_D+"
+group = "dedicated"
+net = "HSUSB1_D+"
+direction = "analog"
+connected_to = "R176.2, C234.1"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 17
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 18
+pin = "VDD_HSUSB1"
+signal = "VDD_HSUSB1"
+group = "power"
+net = "VDD_HSUSB1"
+direction = "power"
+connected_to = "L41.1, C198.1, C197.1, C199.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 19
+pin = "HSUSB0_D-"
+signal = "HSUSB0_D-"
+group = "dedicated"
+net = "HSUSB0_D-"
+direction = "analog"
+connected_to = "R164.2, C276.1"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 20
+pin = "HSUSB0_D+"
+signal = "HSUSB0_D+"
+group = "dedicated"
+net = "HSUSB0_D+"
+direction = "analog"
+connected_to = "R165.2, C268.1"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 21
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 22
+pin = "VDD_HSUSB0"
+signal = "VDD_HSUSB0"
+group = "power"
+net = "VDD_HSUSB0"
+direction = "power"
+connected_to = "L40.1, C195.1, C196.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 23
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 24
+pin = "PA0"
+signal = "NAND_DATA0"
+port = "A"
+bit = 0
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA0"
+direction = "bidir"
+connected_to = "U12.29"
+confidence = "high"
+
+[[pins]]
+physical_pin = 25
+pin = "PA1"
+signal = "NAND_DATA1"
+port = "A"
+bit = 1
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA1"
+direction = "bidir"
+connected_to = "U12.30"
+confidence = "high"
+
+[[pins]]
+physical_pin = 26
+pin = "PA2"
+signal = "NAND_DATA2"
+port = "A"
+bit = 2
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA2"
+direction = "bidir"
+connected_to = "U12.31"
+confidence = "high"
+
+[[pins]]
+physical_pin = 27
+pin = "PA3"
+signal = "NAND_DATA3"
+port = "A"
+bit = 3
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA3"
+direction = "bidir"
+connected_to = "U12.32"
+confidence = "high"
+
+[[pins]]
+physical_pin = 28
+pin = "PA4"
+signal = "NAND_DATA4"
+port = "A"
+bit = 4
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA4"
+direction = "bidir"
+connected_to = "U12.41"
+confidence = "high"
+
+[[pins]]
+physical_pin = 29
+pin = "PA5"
+signal = "NAND_DATA5"
+port = "A"
+bit = 5
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA5"
+direction = "bidir"
+connected_to = "U12.42"
+confidence = "high"
+
+[[pins]]
+physical_pin = 30
+pin = "PA6"
+signal = "NAND_DATA6"
+port = "A"
+bit = 6
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA6"
+direction = "bidir"
+connected_to = "U12.43"
+confidence = "high"
+
+[[pins]]
+physical_pin = 31
+pin = "PA7"
+signal = "NAND_DATA7"
+port = "A"
+bit = 7
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA7"
+direction = "bidir"
+connected_to = "U12.44"
+confidence = "high"
+
+[[pins]]
+physical_pin = 32
+pin = "PA8"
+signal = "NAND_RDY"
+port = "A"
+bit = 8
+mfp = 0x6
+group = "nand"
+net = "NAND_RDY"
+direction = "in"
+connected_to = "U12.7, R67.1"
+notes = "Datasheet name NAND_RDY0; pinfunc NAND_RDY"
+confidence = "high"
+
+[[pins]]
+physical_pin = 33
+pin = "PA9"
+signal = "NAND_nRE"
+port = "A"
+bit = 9
+mfp = 0x6
+group = "nand"
+net = "NAND_NRE"
+direction = "bidir"
+connected_to = "U12.8"
+confidence = "high"
+
+[[pins]]
+physical_pin = 34
+pin = "PA10"
+signal = "NAND_nWE"
+port = "A"
+bit = 10
+mfp = 0x6
+group = "nand"
+net = "NAND_NWE"
+direction = "bidir"
+connected_to = "U12.18"
+confidence = "high"
+
+[[pins]]
+physical_pin = 35
+pin = "PA11"
+signal = "NAND_CLE"
+port = "A"
+bit = 11
+mfp = 0x6
+group = "nand"
+net = "NAND_CLE"
+direction = "bidir"
+connected_to = "U12.16"
+confidence = "high"
+
+[[pins]]
+physical_pin = 36
+pin = "PA12"
+signal = "NAND_ALE"
+port = "A"
+bit = 12
+mfp = 0x6
+group = "nand"
+net = "NAND_ALE"
+direction = "bidir"
+connected_to = "U12.17"
+confidence = "high"
+
+[[pins]]
+physical_pin = 37
+pin = "PA13"
+signal = "NAND_nCS"
+port = "A"
+bit = 13
+mfp = 0x6
+group = "nand"
+net = "NAND_NCS"
+direction = "bidir"
+connected_to = "U12.9"
+notes = "Datasheet name NAND_nCS0; pinfunc NAND_nCS"
+confidence = "high"
+
+[[pins]]
+physical_pin = 38
+pin = "VDDIO1"
+signal = "VDDIO1"
+group = "power"
+net = "VDDIO1_3V3"
+direction = "power"
+connected_to = "C86.2, C87.1, L52.1, C85.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 39
+pin = "PA14"
+signal = "NAND_nWP"
+port = "A"
+bit = 14
+mfp = 0x6
+group = "nand"
+net = "NAND_NWP"
+direction = "bidir"
+connected_to = "R66.1, U12.19"
+confidence = "high"
+
+[[pins]]
+physical_pin = 40
+pin = "PG0"
+signal = "PG0"
+port = "G"
+bit = 0
+mfp = 0x0
+group = "gpio"
+net = "PG0"
+direction = "bidir"
+connected_to = "SW7.1, J37.19"
+notes = "GPIO net to SW7.1, J37.19; power-on setting DIP SW7 strap"
+confidence = "high"
+
+[[pins]]
+physical_pin = 41
+pin = "PA15"
+signal = "PA15"
+port = "A"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PA15"
+direction = "bidir"
+connected_to = "J37.26"
+notes = "GPIO net to J37.26"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 42
+pin = "PG1"
+signal = "PG1"
+port = "G"
+bit = 1
+mfp = 0x0
+group = "gpio"
+net = "PG1"
+direction = "bidir"
+connected_to = "SW7.2, J37.21"
+notes = "GPIO net to SW7.2, J37.21; power-on setting DIP SW7 strap"
+confidence = "high"
+
+[[pins]]
+physical_pin = 43
+pin = "PG2"
+signal = "PG2"
+port = "G"
+bit = 2
+mfp = 0x0
+group = "gpio"
+net = "PG2"
+direction = "bidir"
+connected_to = "SW7.3, J37.23"
+notes = "GPIO net to SW7.3, J37.23; power-on setting DIP SW7 strap"
+confidence = "high"
+
+[[pins]]
+physical_pin = 44
+pin = "PG3"
+signal = "PG3"
+port = "G"
+bit = 3
+mfp = 0x0
+group = "gpio"
+net = "PG3"
+direction = "bidir"
+connected_to = "SW7.4, J37.25"
+notes = "GPIO net to SW7.4, J37.25; power-on setting DIP SW7 strap"
+confidence = "high"
+
+[[pins]]
+physical_pin = 45
+pin = "PG4"
+signal = "PG4"
+port = "G"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = "PG4"
+direction = "bidir"
+connected_to = "SW7.5, J37.27"
+notes = "GPIO net to SW7.5, J37.27; power-on setting DIP SW7 strap"
+confidence = "high"
+
+[[pins]]
+physical_pin = 46
+pin = "PG5"
+signal = "PG5"
+port = "G"
+bit = 5
+mfp = 0x0
+group = "gpio"
+net = "PG5"
+direction = "bidir"
+connected_to = "SW7.6, J37.29"
+notes = "GPIO net to SW7.6, J37.29; power-on setting DIP SW7 strap"
+confidence = "high"
+
+[[pins]]
+physical_pin = 47
+pin = "PG6"
+signal = "PG6"
+port = "G"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "PG6"
+direction = "bidir"
+connected_to = "SW7.7, J37.31"
+notes = "GPIO net to SW7.7, J37.31; power-on setting DIP SW7 strap"
+confidence = "high"
+
+[[pins]]
+physical_pin = 48
+pin = "PG7"
+signal = "PG7"
+port = "G"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "PG7"
+direction = "bidir"
+connected_to = "SW7.8, J37.33"
+notes = "GPIO net to SW7.8, J37.33; power-on setting DIP SW7 strap"
+confidence = "high"
+
+[[pins]]
+physical_pin = 49
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 50
+pin = "PG11"
+signal = "I2S0_MCLK"
+port = "G"
+bit = 11
+mfp = 0x5
+group = "i2s"
+net = "PG11"
+direction = "out"
+connected_to = "R372.2, R44.2"
+notes = "Default via R44 0-ohm to NAU88C22 U21; JTAG_TDO via R372 NC (UM Table 3-2/3-24)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 51
+pin = "PG12"
+signal = "I2S0_LRCK"
+port = "G"
+bit = 12
+mfp = 0x5
+group = "i2s"
+net = "PG12"
+direction = "out"
+connected_to = "R45.2, R370.2"
+notes = "Default via R45; JTAG_TCK/SW_CLK via R370 NC"
+confidence = "high"
+
+[[pins]]
+physical_pin = 52
+pin = "PG13"
+signal = "I2S0_BCLK"
+port = "G"
+bit = 13
+mfp = 0x5
+group = "i2s"
+net = "PG13"
+direction = "out"
+connected_to = "R46.2, R369.2"
+notes = "Default via R46; JTAG_TMS/SW_DIO via R369 NC"
+confidence = "high"
+
+[[pins]]
+physical_pin = 53
+pin = "PG14"
+signal = "I2S0_DI"
+port = "G"
+bit = 14
+mfp = 0x5
+group = "i2s"
+net = "PG14"
+direction = "in"
+connected_to = "R368.2, R47.2"
+notes = "Default via R47; JTAG_TDI via R368 NC"
+confidence = "high"
+
+[[pins]]
+physical_pin = 54
+pin = "PG15"
+signal = "I2S0_DO"
+port = "G"
+bit = 15
+mfp = 0x5
+group = "i2s"
+net = "PG15"
+direction = "out"
+connected_to = "R371.2, R48.2"
+notes = "Default via R48; JTAG_nTRST via R371 NC"
+confidence = "high"
+
+[[pins]]
+physical_pin = 55
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 56
+pin = "PE14"
+signal = "UART0_TXD"
+port = "E"
+bit = 14
+mfp = 0x1
+group = "uart"
+net = "UART0_TXD"
+direction = "out"
+connected_to = "R373.2, J15.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 57
+pin = "PE15"
+signal = "UART0_RXD"
+port = "E"
+bit = 15
+mfp = 0x1
+group = "uart"
+net = "UART0_RXD"
+direction = "in"
+connected_to = "R374.2, J15.2"
+confidence = "high"
+
+[[pins]]
+physical_pin = 58
+pin = "PD6"
+signal = "PD6"
+port = "D"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "PD6"
+direction = "bidir"
+connected_to = "J37.35"
+notes = "GPIO to J37.35; datasheet default I2C0_SDA (PMIC) not used here, board I2C0 is PM8/PM9"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 59
+pin = "PD7"
+signal = "PD7"
+port = "D"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "PD7"
+direction = "bidir"
+connected_to = "J37.37"
+notes = "GPIO to J37.37; datasheet default I2C0_SCL (PMIC) not used here"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 60
+pin = "PD8"
+signal = "UART16_nCTS"
+port = "D"
+bit = 8
+mfp = 0x2
+group = "uart"
+net = "UART16_NCTS"
+direction = "in"
+connected_to = "U25.9"
+confidence = "high"
+
+[[pins]]
+physical_pin = 61
+pin = "PD9"
+signal = "UART16_nRTS"
+port = "D"
+bit = 9
+mfp = 0x2
+group = "uart"
+net = "UART16_NRTS"
+direction = "out"
+connected_to = "U25.10, R403.1, U44.2, U44.3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 62
+pin = "PD10"
+signal = "UART16_RXD"
+port = "D"
+bit = 10
+mfp = 0x2
+group = "uart"
+net = "UART16_RXD"
+direction = "in"
+connected_to = "J68.2"
+confidence = "high"
+
+[[pins]]
+physical_pin = 63
+pin = "PD11"
+signal = "UART16_TXD"
+port = "D"
+bit = 11
+mfp = 0x2
+group = "uart"
+net = "UART16_TXD"
+direction = "out"
+connected_to = "U25.11, U44.4"
+confidence = "high"
+
+[[pins]]
+physical_pin = 64
+pin = "VDDIO1"
+signal = "VDDIO1"
+group = "power"
+net = "VDDIO1_3V3"
+direction = "power"
+connected_to = "C86.2, C87.1, L52.1, C85.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 65
+pin = "PK9"
+signal = "SD_NRST"
+port = "K"
+bit = 9
+mfp = 0x0
+group = "gpio"
+net = "SD_NRST"
+direction = "bidir"
+connected_to = "R74.1, Q12.1"
+notes = "PK9 GPIO; SD1 card power ON/OFF control (UM Table 3-37)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 66
+pin = "PK10"
+signal = "KEY0"
+port = "K"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "KEY0"
+direction = "in"
+connected_to = "R351.2, SW3.3"
+notes = "PK10 GPIO, SW3 (UM Table 3-32)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 67
+pin = "PK11"
+signal = "KEY1"
+port = "K"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "KEY1"
+direction = "in"
+connected_to = "SW4.3, R352.2"
+notes = "PK11 GPIO, SW4"
+confidence = "high"
+
+[[pins]]
+physical_pin = 68
+pin = "PM0"
+signal = "PM0"
+port = "M"
+bit = 0
+mfp = 0x0
+group = "gpio"
+net = "PM0"
+direction = "bidir"
+connected_to = "J37.24"
+notes = "GPIO net to J37.24"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 69
+pin = "PM1"
+signal = "PM1"
+port = "M"
+bit = 1
+mfp = 0x0
+group = "gpio"
+net = "PM1"
+direction = "bidir"
+connected_to = "J37.22"
+notes = "GPIO net to J37.22"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 70
+pin = "PM2"
+signal = "CAN3_RXD"
+port = "M"
+bit = 2
+mfp = 0x3
+group = "can"
+net = "CAN3_RXD"
+direction = "in"
+connected_to = "U53.4"
+confidence = "high"
+
+[[pins]]
+physical_pin = 71
+pin = "PM3"
+signal = "CAN3_TXD"
+port = "M"
+bit = 3
+mfp = 0x3
+group = "can"
+net = "CAN3_TXD"
+direction = "out"
+connected_to = "U53.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 72
+pin = "PM4"
+signal = "PM4"
+port = "M"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = "PM4"
+direction = "bidir"
+connected_to = "J37.20"
+notes = "GPIO net to J37.20"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 73
+pin = "PM5"
+signal = "PM5"
+port = "M"
+bit = 5
+mfp = 0x0
+group = "gpio"
+net = "PM5"
+direction = "bidir"
+connected_to = "J37.18"
+notes = "GPIO net to J37.18"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 74
+pin = "PM6"
+signal = "AUDIO_JKEN#"
+port = "M"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "AUDIO_JKEN#"
+direction = "bidir"
+connected_to = "R154.2, Q3.1, R152.1, Q4.1"
+notes = "PM6 GPIO, codec jack control (UM Table 3-4)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 75
+pin = "PM7"
+signal = "AUDIO_JKDET"
+port = "M"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "AUDIO_JKDET"
+direction = "bidir"
+connected_to = "R148.1, CON8.5, U21.3"
+notes = "PM7 GPIO, headset jack detect"
+confidence = "high"
+
+[[pins]]
+physical_pin = 76
+pin = "VDDIO2"
+signal = "VDDIO2"
+group = "power"
+net = "VDDIO2_3V3"
+direction = "power"
+connected_to = "L19.1, C90.2, C91.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 77
+pin = "PM8"
+signal = "I2C0_SDA"
+port = "M"
+bit = 8
+mfp = 0x4
+group = "i2c"
+net = "I2C0_SDA"
+direction = "bidir"
+connected_to = "R486.2, R143.2, R140.1"
+notes = "PM8; NAU88C22 codec control (UM Table 3-3)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 78
+pin = "PM9"
+signal = "I2C0_SCL"
+port = "M"
+bit = 9
+mfp = 0x4
+group = "i2c"
+net = "I2C0_SCL"
+direction = "bidir"
+connected_to = "R485.2, R144.2, R141.1"
+notes = "PM9; NAU88C22 codec control"
+confidence = "high"
+
+[[pins]]
+physical_pin = 79
+pin = "PM10"
+signal = "SD0_PWR_CTRL#"
+port = "M"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "SD0_PWR_CTRL#_R"
+direction = "bidir"
+connected_to = "R402.2"
+notes = "PM10 GPIO; UM says R400 NC/disabled, ibom net via R402 0-ohm - population unverified"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 80
+pin = "PM11"
+signal = "PM11"
+port = "M"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "PM11"
+direction = "bidir"
+connected_to = "J37.16"
+notes = "GPIO net to J37.16"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 81
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 82
+pin = "PJ4"
+signal = "SD1_WP"
+port = "J"
+bit = 4
+mfp = 0x6
+group = "sd1"
+net = "SD1_WP_R"
+direction = "in"
+connected_to = "R473.2"
+notes = "PJ4; CON32 standard SD slot (UM Table 3-35)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 83
+pin = "PJ5"
+signal = "SD1_nCD"
+port = "J"
+bit = 5
+mfp = 0x6
+group = "sd1"
+net = "SD1_NCD_R"
+direction = "in"
+connected_to = "R466.2"
+notes = "PJ5; CON32 card detect"
+confidence = "high"
+
+[[pins]]
+physical_pin = 84
+pin = "(eMMC1_xxx) are used to connect with eMMC device and act as the booting source. VDDIO3"
+signal = "(eMMC1_xxx) are used to connect with eMMC device and act as the booting source. VDDIO3"
+group = "power"
+net = "SD1_VDD"
+direction = "power"
+connected_to = "L14.1, C106.1, C105.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 85
+pin = "PJ6"
+signal = "SD1_CMD"
+port = "J"
+bit = 6
+mfp = 0x6
+group = "sd1"
+net = "SD1_CMD_R"
+direction = "bidir"
+connected_to = "R467.2"
+notes = "PJ6 via R467"
+confidence = "high"
+
+[[pins]]
+physical_pin = 86
+pin = "PJ7"
+signal = "SD1_CLK"
+port = "J"
+bit = 7
+mfp = 0x6
+group = "sd1"
+net = "SD1_CLK_R"
+direction = "out"
+connected_to = "R468.2"
+notes = "PJ7 via R468"
+confidence = "high"
+
+[[pins]]
+physical_pin = 87
+pin = "PJ8"
+signal = "SD1_DAT0"
+port = "J"
+bit = 8
+mfp = 0x6
+group = "sd1"
+net = "SD1_DAT0_R"
+direction = "bidir"
+connected_to = "R469.2"
+notes = "PJ8 via R469"
+confidence = "high"
+
+[[pins]]
+physical_pin = 88
+pin = "PJ9"
+signal = "SD1_DAT1"
+port = "J"
+bit = 9
+mfp = 0x6
+group = "sd1"
+net = "SD1_DAT1_R"
+direction = "bidir"
+connected_to = "R470.2"
+notes = "PJ9 via R470"
+confidence = "high"
+
+[[pins]]
+physical_pin = 89
+pin = "PJ10"
+signal = "SD1_DAT2"
+port = "J"
+bit = 10
+mfp = 0x6
+group = "sd1"
+net = "SD1_DAT2_R"
+direction = "bidir"
+connected_to = "R471.2"
+notes = "PJ10 via R471"
+confidence = "high"
+
+[[pins]]
+physical_pin = 90
+pin = "PJ11"
+signal = "SD1_DAT3"
+port = "J"
+bit = 11
+mfp = 0x6
+group = "sd1"
+net = "SD1_DAT3_R"
+direction = "bidir"
+connected_to = "R472.2"
+notes = "PJ11 via R472"
+confidence = "high"
+
+[[pins]]
+physical_pin = 91
+pin = "PG8"
+signal = "UART12_RXD"
+port = "G"
+bit = 8
+mfp = 0x2
+group = "uart"
+net = "UART12_RXD"
+direction = "in"
+connected_to = "J35.18"
+confidence = "high"
+
+[[pins]]
+physical_pin = 92
+pin = "PG9"
+signal = "UART12_TXD"
+port = "G"
+bit = 9
+mfp = 0x2
+group = "uart"
+net = "UART12_TXD"
+direction = "out"
+connected_to = "J35.17"
+confidence = "high"
+
+[[pins]]
+physical_pin = 93
+pin = "PG10"
+signal = "UART12_nRTS"
+port = "G"
+bit = 10
+mfp = 0x2
+group = "uart"
+net = "UART12_NRTS"
+direction = "out"
+connected_to = "J35.16"
+confidence = "high"
+
+[[pins]]
+physical_pin = 94
+pin = "PK4"
+signal = "UART12_nCTS"
+port = "K"
+bit = 4
+mfp = 0x2
+group = "uart"
+net = "UART12_NCTS"
+direction = "in"
+connected_to = "J35.15"
+confidence = "high"
+
+[[pins]]
+physical_pin = 95
+pin = "PI8"
+signal = "UART4_nCTS"
+port = "I"
+bit = 8
+mfp = 0x2
+group = "uart"
+net = "UART4_NCTS"
+direction = "in"
+connected_to = "J35.14"
+confidence = "high"
+
+[[pins]]
+physical_pin = 96
+pin = "PI9"
+signal = "UART4_nRTS"
+port = "I"
+bit = 9
+mfp = 0x2
+group = "uart"
+net = "UART4_NRTS"
+direction = "out"
+connected_to = "J35.13"
+confidence = "high"
+
+[[pins]]
+physical_pin = 97
+pin = "PI10"
+signal = "UART4_RXD"
+port = "I"
+bit = 10
+mfp = 0x2
+group = "uart"
+net = "UART4_RXD"
+direction = "in"
+connected_to = "J35.12"
+confidence = "high"
+
+[[pins]]
+physical_pin = 98
+pin = "PI11"
+signal = "UART4_TXD"
+port = "I"
+bit = 11
+mfp = 0x2
+group = "uart"
+net = "UART4_TXD"
+direction = "out"
+connected_to = "J35.11"
+confidence = "high"
+
+[[pins]]
+physical_pin = 99
+pin = "PI12"
+signal = "UART5_RXD"
+port = "I"
+bit = 12
+mfp = 0x3
+group = "uart"
+net = "UART5_RXD"
+direction = "in"
+connected_to = "J35.10"
+confidence = "high"
+
+[[pins]]
+physical_pin = 100
+pin = "PI13"
+signal = "UART5_TXD"
+port = "I"
+bit = 13
+mfp = 0x3
+group = "uart"
+net = "UART5_TXD"
+direction = "out"
+connected_to = "J35.9"
+confidence = "high"
+
+[[pins]]
+physical_pin = 101
+pin = "PI14"
+signal = "KEY2"
+port = "I"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "KEY2"
+direction = "in"
+connected_to = "SW5.3, R353.2"
+notes = "PI14 GPIO, SW5"
+confidence = "high"
+
+[[pins]]
+physical_pin = 102
+pin = "PI15"
+signal = "PI15"
+port = "I"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PI15"
+direction = "bidir"
+connected_to = "J37.14"
+notes = "GPIO net to J37.14"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 103
+pin = "PH0"
+signal = "UART8_nCTS"
+port = "H"
+bit = 0
+mfp = 0x2
+group = "uart"
+net = "UART8_NCTS"
+direction = "in"
+connected_to = "J35.8"
+confidence = "high"
+
+[[pins]]
+physical_pin = 104
+pin = "PH1"
+signal = "UART8_nRTS"
+port = "H"
+bit = 1
+mfp = 0x2
+group = "uart"
+net = "UART8_NRTS"
+direction = "out"
+connected_to = "J35.7"
+confidence = "high"
+
+[[pins]]
+physical_pin = 105
+pin = "PH2"
+signal = "UART8_RXD"
+port = "H"
+bit = 2
+mfp = 0x2
+group = "uart"
+net = "UART8_RXD"
+direction = "in"
+connected_to = "J35.6"
+confidence = "high"
+
+[[pins]]
+physical_pin = 106
+pin = "VDDIO4"
+signal = "VDDIO4"
+group = "power"
+net = "VDDIO4_3V3"
+direction = "power"
+connected_to = "L21.1, C92.2, C93.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 107
+pin = "PH3"
+signal = "UART8_TXD"
+port = "H"
+bit = 3
+mfp = 0x2
+group = "uart"
+net = "UART8_TXD"
+direction = "out"
+connected_to = "J35.5"
+confidence = "high"
+
+[[pins]]
+physical_pin = 108
+pin = "PH4"
+signal = "UART9_RXD"
+port = "H"
+bit = 4
+mfp = 0x3
+group = "uart"
+net = "UART9_RXD"
+direction = "in"
+connected_to = "J35.4"
+confidence = "high"
+
+[[pins]]
+physical_pin = 109
+pin = "PH5"
+signal = "UART9_TXD"
+port = "H"
+bit = 5
+mfp = 0x3
+group = "uart"
+net = "UART9_TXD"
+direction = "out"
+connected_to = "J35.3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 110
+pin = "PH6"
+signal = "UART10_RXD"
+port = "H"
+bit = 6
+mfp = 0x2
+group = "uart"
+net = "UART10_RXD"
+direction = "in"
+connected_to = "J35.2"
+confidence = "high"
+
+[[pins]]
+physical_pin = 111
+pin = "PH7"
+signal = "UART10_TXD"
+port = "H"
+bit = 7
+mfp = 0x2
+group = "uart"
+net = "UART10_TXD"
+direction = "out"
+connected_to = "J35.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 112
+pin = "PC12"
+signal = "PC12"
+port = "C"
+bit = 12
+mfp = 0x0
+group = "gpio"
+net = "PC12"
+direction = "bidir"
+connected_to = "J37.12"
+notes = "GPIO net to J37.12"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 113
+pin = "PC13"
+signal = "PC13"
+port = "C"
+bit = 13
+mfp = 0x0
+group = "gpio"
+net = "PC13"
+direction = "bidir"
+connected_to = "J37.10"
+notes = "GPIO net to J37.10"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 114
+pin = "PC14"
+signal = "PC14"
+port = "C"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "PC14"
+direction = "bidir"
+connected_to = "J37.8"
+notes = "GPIO net to J37.8"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 115
+pin = "PC15"
+signal = "PC15"
+port = "C"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PC15"
+direction = "bidir"
+connected_to = "J37.6"
+notes = "GPIO net to J37.6"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 116
+pin = "PH12"
+signal = "UART14_nCTS"
+port = "H"
+bit = 12
+mfp = 0x2
+group = "uart"
+net = "UART14_NCTS"
+direction = "in"
+connected_to = "J35.22"
+confidence = "high"
+
+[[pins]]
+physical_pin = 117
+pin = "PH13"
+signal = "UART14_nRTS"
+port = "H"
+bit = 13
+mfp = 0x2
+group = "uart"
+net = "UART14_NRTS"
+direction = "out"
+connected_to = "J35.21"
+confidence = "high"
+
+[[pins]]
+physical_pin = 118
+pin = "PH14"
+signal = "UART14_RXD"
+port = "H"
+bit = 14
+mfp = 0x2
+group = "uart"
+net = "UART14_RXD"
+direction = "in"
+connected_to = "J35.20"
+confidence = "high"
+
+[[pins]]
+physical_pin = 119
+pin = "PH15"
+signal = "UART14_TXD"
+port = "H"
+bit = 15
+mfp = 0x2
+group = "uart"
+net = "UART14_TXD"
+direction = "out"
+connected_to = "J35.19"
+confidence = "high"
+
+[[pins]]
+physical_pin = 120
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 121
+pin = "VDDIO5"
+signal = "VDDIO5"
+group = "power"
+net = "VDD_QSPI0"
+direction = "power"
+connected_to = "U13.2, C100.1, C97.1, C98.1, C99.1, L25.2, L24.2, R65.1 (+4 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 122
+pin = "PD0"
+signal = "QSPI0_SS0"
+port = "D"
+bit = 0
+mfp = 0x5
+group = "qspi"
+net = "PD0"
+direction = "bidir"
+connected_to = "R255.2"
+notes = "PD0 via R255 to U11 W25N04KWZEIR (UM Table 3-9)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 123
+pin = "PD1"
+signal = "QSPI0_CLK"
+port = "D"
+bit = 1
+mfp = 0x5
+group = "qspi"
+net = "PD1"
+direction = "out"
+connected_to = "R64.2"
+notes = "PD1 via R64"
+confidence = "high"
+
+[[pins]]
+physical_pin = 124
+pin = "PD2"
+signal = "QSPI0_MOSI0"
+port = "D"
+bit = 2
+mfp = 0x5
+group = "qspi"
+net = "PD2"
+direction = "bidir"
+connected_to = "R257.2"
+notes = "PD2 via R257"
+confidence = "high"
+
+[[pins]]
+physical_pin = 125
+pin = "PD3"
+signal = "QSPI0_MISO0"
+port = "D"
+bit = 3
+mfp = 0x5
+group = "qspi"
+net = "PD3"
+direction = "bidir"
+connected_to = "R258.2"
+notes = "PD3 via R258"
+confidence = "high"
+
+[[pins]]
+physical_pin = 126
+pin = "PD4"
+signal = "QSPI0_MOSI1"
+port = "D"
+bit = 4
+mfp = 0x5
+group = "qspi"
+net = "PD4"
+direction = "bidir"
+connected_to = "R259.2"
+notes = "PD4 via R259"
+confidence = "high"
+
+[[pins]]
+physical_pin = 127
+pin = "PD5"
+signal = "QSPI0_MISO1"
+port = "D"
+bit = 5
+mfp = 0x5
+group = "qspi"
+net = "PD5"
+direction = "bidir"
+connected_to = "R260.2"
+notes = "PD5 via R260"
+confidence = "high"
+
+[[pins]]
+physical_pin = 128
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+connected_to = "C328.2, R582.1, U47.9, C201.1, C29.2, C26.2, U32.2, C275.2 (+354 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 129
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+connected_to = "C43.1, C46.1, C44.1, C223.1, C47.1, C45.1, C48.1, L10.1 (+2 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 130
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+connected_to = "C43.1, C46.1, C44.1, C223.1, C47.1, C45.1, C48.1, L10.1 (+2 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 131
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 132
+pin = "MVDD_DPHYPLL"
+signal = "MVDD_DPHYPLL"
+group = "power"
+net = "MVPLL"
+direction = "power"
+connected_to = "C40.1, C42.1, C41.1, L9.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 133
+pin = "MZQ_SDRAM"
+signal = "MZQ_SDRAM"
+group = "power"
+net = "MZQ_SDRAM"
+direction = "power"
+connected_to = "R15.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 134
+pin = "MZQ_DDRPHY"
+signal = "MZQ_DDRPHY"
+group = "power"
+net = "MZQ_PHY"
+direction = "power"
+connected_to = "R16.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 135
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+connected_to = "C43.1, C46.1, C44.1, C223.1, C47.1, C45.1, C48.1, L10.1 (+2 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 136
+pin = "MVREF"
+signal = "MVREF"
+group = "power"
+net = "MVREF"
+direction = "power"
+connected_to = "C49.2, C58.1, R9.2, R14.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 137
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 138
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+connected_to = "C43.1, C46.1, C44.1, C223.1, C47.1, C45.1, C48.1, L10.1 (+2 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 139
+pin = "MVDD_DPHYPLL"
+signal = "MVDD_DPHYPLL"
+group = "power"
+net = "MVPLL"
+direction = "power"
+connected_to = "C40.1, C42.1, C41.1, L9.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 140
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 141
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+connected_to = "C43.1, C46.1, C44.1, C223.1, C47.1, C45.1, C48.1, L10.1 (+2 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 142
+pin = "PC0"
+signal = "SD0_CMD"
+port = "C"
+bit = 0
+mfp = 0x6
+group = "sd0"
+net = "PC0"
+direction = "bidir"
+connected_to = "R433.2"
+notes = "PC0 via R433 to CON34 microSD (UM Table 3-34)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 143
+pin = "PC1"
+signal = "SD0_CLK"
+port = "C"
+bit = 1
+mfp = 0x6
+group = "sd0"
+net = "PC1"
+direction = "out"
+connected_to = "R434.2"
+notes = "PC1 via R434"
+confidence = "high"
+
+[[pins]]
+physical_pin = 144
+pin = "PC2"
+signal = "SD0_DAT0"
+port = "C"
+bit = 2
+mfp = 0x6
+group = "sd0"
+net = "PC2"
+direction = "bidir"
+connected_to = "R435.2"
+notes = "PC2 via R435"
+confidence = "high"
+
+[[pins]]
+physical_pin = 145
+pin = "PC3"
+signal = "SD0_DAT1"
+port = "C"
+bit = 3
+mfp = 0x6
+group = "sd0"
+net = "PC3"
+direction = "bidir"
+connected_to = "R436.2"
+notes = "PC3 via R436"
+confidence = "high"
+
+[[pins]]
+physical_pin = 146
+pin = "PC4"
+signal = "SD0_DAT2"
+port = "C"
+bit = 4
+mfp = 0x6
+group = "sd0"
+net = "PC4"
+direction = "bidir"
+connected_to = "R437.2"
+notes = "PC4 via R437"
+confidence = "high"
+
+[[pins]]
+physical_pin = 147
+pin = "PC5"
+signal = "SD0_DAT3"
+port = "C"
+bit = 5
+mfp = 0x6
+group = "sd0"
+net = "PC5"
+direction = "bidir"
+connected_to = "R438.2"
+notes = "PC5 via R438"
+confidence = "high"
+
+[[pins]]
+physical_pin = 148
+pin = "VDDIO6"
+signal = "VDDIO6"
+group = "power"
+net = "VDDIO6_3V3"
+direction = "power"
+connected_to = "L17.1, C77.1, C76.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 149
+pin = "PC6"
+signal = "SD0_nCD"
+port = "C"
+bit = 6
+mfp = 0x6
+group = "sd0"
+net = "PC6"
+direction = "in"
+connected_to = "R439.2"
+notes = "PC6 via R439"
+confidence = "high"
+
+[[pins]]
+physical_pin = 150
+pin = "PC7"
+signal = "SD0_WP"
+port = "C"
+bit = 7
+mfp = 0x6
+group = "sd0"
+net = "PC7"
+direction = "in"
+connected_to = "R440.2"
+notes = "PC7 via R440"
+confidence = "high"
+
+[[pins]]
+physical_pin = 151
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 152
+pin = "PN0"
+signal = "PN0"
+port = "N"
+bit = 0
+mfp = 0x0
+group = "gpio"
+net = "PN0"
+direction = "bidir"
+connected_to = "J37.4"
+notes = "GPIO net to J37.4"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 153
+pin = "PN1"
+signal = "PN1"
+port = "N"
+bit = 1
+mfp = 0x0
+group = "gpio"
+net = "PN1"
+direction = "bidir"
+connected_to = "J37.2"
+notes = "GPIO net to J37.2"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 154
+pin = "PN2"
+signal = "CAN0_RXD"
+port = "N"
+bit = 2
+mfp = 0x3
+group = "can"
+net = "CAN0_RXD"
+direction = "in"
+connected_to = "U7.4"
+confidence = "high"
+
+[[pins]]
+physical_pin = 155
+pin = "PN3"
+signal = "CAN0_TXD"
+port = "N"
+bit = 3
+mfp = 0x3
+group = "can"
+net = "CAN0_TXD"
+direction = "out"
+connected_to = "U7.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 156
+pin = "PN4"
+signal = "LED0"
+port = "N"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = "LED0"
+direction = "out"
+connected_to = "LEDR1.2"
+notes = "PN4 GPIO, LEDR1 red (UM Table 3-33)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 157
+pin = "PN5"
+signal = "LED1"
+port = "N"
+bit = 5
+mfp = 0x0
+group = "gpio"
+net = "LED1"
+direction = "out"
+connected_to = "LEDG1.2"
+notes = "PN5 GPIO, LEDG1 green"
+confidence = "high"
+
+[[pins]]
+physical_pin = 158
+pin = "VDDIO7"
+signal = "VDDIO7"
+group = "power"
+net = "VDDIO7_3V3"
+direction = "power"
+connected_to = "L15.1, C78.2, C79.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 159
+pin = "PN6"
+signal = "CAN1_RXD"
+port = "N"
+bit = 6
+mfp = 0x3
+group = "can"
+net = "CAN1_RXD"
+direction = "in"
+connected_to = "U52.4"
+confidence = "high"
+
+[[pins]]
+physical_pin = 160
+pin = "PN7"
+signal = "CAN1_TXD"
+port = "N"
+bit = 7
+mfp = 0x3
+group = "can"
+net = "CAN1_TXD"
+direction = "out"
+connected_to = "U52.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 161
+pin = "PN10"
+signal = "LED2"
+port = "N"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "LED2"
+direction = "out"
+connected_to = "LEDY1.2"
+notes = "PN10 GPIO, LEDY1 yellow"
+confidence = "high"
+
+[[pins]]
+physical_pin = 162
+pin = "PN11"
+signal = "SD_LP"
+port = "N"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "SD_LP"
+direction = "bidir"
+connected_to = "Q9.1, R73.1"
+notes = "PN11 GPIO; SD1 VDD_SDIO 3.3V/1.8V select (UM Table 3-36)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 163
+pin = "PN12"
+signal = "UART6_nCTS"
+port = "N"
+bit = 12
+mfp = 0x2
+group = "uart"
+net = "UART6_NCTS"
+direction = "in"
+connected_to = "U20.9"
+confidence = "high"
+
+[[pins]]
+physical_pin = 164
+pin = "PN13"
+signal = "UART6_nRTS"
+port = "N"
+bit = 13
+mfp = 0x2
+group = "uart"
+net = "UART6_NRTS"
+direction = "out"
+connected_to = "U43.2, U43.3, R525.1, U20.10"
+confidence = "high"
+
+[[pins]]
+physical_pin = 165
+pin = "PN14"
+signal = "UART6_RXD"
+port = "N"
+bit = 14
+mfp = 0x2
+group = "uart"
+net = "UART6_RXD"
+direction = "in"
+connected_to = "J63.2"
+confidence = "high"
+
+[[pins]]
+physical_pin = 166
+pin = "PN15"
+signal = "UART6_TXD"
+port = "N"
+bit = 15
+mfp = 0x2
+group = "uart"
+net = "UART6_TXD"
+direction = "out"
+connected_to = "U43.4, U20.11"
+confidence = "high"
+
+[[pins]]
+physical_pin = 167
+pin = "PK12"
+signal = "PK12"
+port = "K"
+bit = 12
+mfp = 0x0
+group = "gpio"
+net = "PK12"
+direction = "bidir"
+connected_to = "J37.1"
+notes = "GPIO net to J37.1"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 168
+pin = "AVDDL_PLL0"
+signal = "AVDDL_PLL0"
+group = "power"
+net = "AVDD12_PLL"
+direction = "power"
+connected_to = "C29.1, C26.1, C28.1, C25.1, C27.1, L3.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 169
+pin = "XT1_IN"
+signal = "XT1_IN"
+group = "dedicated"
+net = "XT1_IN"
+direction = "in"
+connected_to = "C70.1, X2.1, R23.2"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 170
+pin = "XT1_OUT"
+signal = "XT1_OUT"
+group = "dedicated"
+net = "XT1_OUT"
+direction = "out"
+connected_to = "C71.1, X2.3, R23.1"
+notes = "Dedicated pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 171
+pin = "VDDIO10"
+signal = "VDDIO10"
+group = "power"
+net = "VDDIO10_VDD3V3"
+direction = "power"
+connected_to = "C227.2, C228.1, L49.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 172
+pin = "AVDDL_PLL1"
+signal = "AVDDL_PLL1"
+group = "power"
+net = "AVDD12_PLL"
+direction = "power"
+connected_to = "C29.1, C26.1, C28.1, C25.1, C27.1, L3.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 173
+pin = "VDD_PLL1"
+signal = "VDD_PLL1"
+group = "power"
+net = "AVDD12_PLL"
+direction = "power"
+connected_to = "C29.1, C26.1, C28.1, C25.1, C27.1, L3.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 174
+pin = "AVDDH_PLL2"
+signal = "AVDDH_PLL2"
+group = "power"
+net = "AVDD33_PLL"
+direction = "power"
+connected_to = "L2.2, C22.1, C23.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 175
+pin = "PE0"
+signal = "RMII0_MDC"
+port = "E"
+bit = 0
+mfp = 0x9
+group = "rmii"
+net = "RMII0_MDC"
+direction = "out"
+connected_to = "U16.22"
+confidence = "high"
+
+[[pins]]
+physical_pin = 176
+pin = "PE1"
+signal = "RMII0_MDIO"
+port = "E"
+bit = 1
+mfp = 0x9
+group = "rmii"
+net = "RMII0_MDIO"
+direction = "bidir"
+connected_to = "U16.23, R117.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 177
+pin = "PE2"
+signal = "RMII0_TXEN"
+port = "E"
+bit = 2
+mfp = 0x9
+group = "rmii"
+net = "RMII0_TXEN"
+direction = "out"
+connected_to = "U16.20"
+confidence = "high"
+
+[[pins]]
+physical_pin = 178
+pin = "PE3"
+signal = "RMII0_TXD0"
+port = "E"
+bit = 3
+mfp = 0x9
+group = "rmii"
+net = "RMII0_TXD0"
+direction = "bidir"
+connected_to = "U16.16"
+confidence = "high"
+
+[[pins]]
+physical_pin = 179
+pin = "VDDIO8"
+signal = "VDDIO8"
+group = "power"
+net = "VDDIO8_3V3"
+direction = "power"
+connected_to = "R111.2, L29.2, C113.1, R110.2, C148.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 180
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 181
+pin = "PE4"
+signal = "RMII0_TXD1"
+port = "E"
+bit = 4
+mfp = 0x9
+group = "rmii"
+net = "RMII0_TXD1"
+direction = "bidir"
+connected_to = "U16.17"
+confidence = "high"
+
+[[pins]]
+physical_pin = 182
+pin = "PE5"
+signal = "RMII0_REFCLK"
+port = "E"
+bit = 5
+mfp = 0x9
+group = "rmii"
+net = "RMII0_REFCLK"
+direction = "in"
+connected_to = "R129.1, C164.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 183
+pin = "PE6"
+signal = "RMII0_CRSDV"
+port = "E"
+bit = 6
+mfp = 0x9
+group = "rmii"
+net = "RMII0_CRSDV"
+direction = "in"
+connected_to = "U16.26"
+confidence = "high"
+
+[[pins]]
+physical_pin = 184
+pin = "PE7"
+signal = "RMII0_RXD0"
+port = "E"
+bit = 7
+mfp = 0x9
+group = "rmii"
+net = "RMII0_RXD0"
+direction = "bidir"
+connected_to = "U16.9"
+confidence = "high"
+
+[[pins]]
+physical_pin = 185
+pin = "PE8"
+signal = "RMII0_RXD1"
+port = "E"
+bit = 8
+mfp = 0x9
+group = "rmii"
+net = "RMII0_RXD1"
+direction = "bidir"
+connected_to = "U16.10, R128.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 186
+pin = "PE9"
+signal = "RMII0_RXERR"
+port = "E"
+bit = 9
+mfp = 0x9
+group = "rmii"
+net = "RMII0_RXERR"
+direction = "in"
+connected_to = "U16.28, R112.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 187
+pin = "PE10"
+signal = "UART15_nCTS"
+port = "E"
+bit = 10
+mfp = 0x2
+group = "uart"
+net = "UART15_NCTS"
+direction = "in"
+connected_to = "J35.23"
+confidence = "high"
+
+[[pins]]
+physical_pin = 188
+pin = "PE11"
+signal = "UART15_nRTS"
+port = "E"
+bit = 11
+mfp = 0x2
+group = "uart"
+net = "UART15_NRTS"
+direction = "out"
+connected_to = "J35.24"
+confidence = "high"
+
+[[pins]]
+physical_pin = 189
+pin = "PE12"
+signal = "UART15_RXD"
+port = "E"
+bit = 12
+mfp = 0x2
+group = "uart"
+net = "UART15_RXD"
+direction = "in"
+connected_to = "J35.25"
+confidence = "high"
+
+[[pins]]
+physical_pin = 190
+pin = "PE13"
+signal = "UART15_TXD"
+port = "E"
+bit = 13
+mfp = 0x2
+group = "uart"
+net = "UART15_TXD"
+direction = "out"
+connected_to = "J35.26"
+confidence = "high"
+
+[[pins]]
+physical_pin = 191
+pin = "VDDIO9"
+signal = "VDDIO9"
+group = "power"
+net = "VDDIO9_3V3"
+direction = "power"
+connected_to = "C306.1, C282.1, C147.1, L57.2, R547.2, R558.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 192
+pin = "PF0"
+signal = "RMII1_MDC"
+port = "F"
+bit = 0
+mfp = 0x9
+group = "rmii"
+net = "RMII1_MDC"
+direction = "out"
+connected_to = "U50.22"
+confidence = "high"
+
+[[pins]]
+physical_pin = 193
+pin = "PF1"
+signal = "RMII1_MDIO"
+port = "F"
+bit = 1
+mfp = 0x9
+group = "rmii"
+net = "RMII1_MDIO"
+direction = "bidir"
+connected_to = "R567.1, U50.23"
+confidence = "high"
+
+[[pins]]
+physical_pin = 194
+pin = "PF2"
+signal = "RMII1_TXEN"
+port = "F"
+bit = 2
+mfp = 0x9
+group = "rmii"
+net = "RMII1_TXEN"
+direction = "out"
+connected_to = "U50.20"
+confidence = "high"
+
+[[pins]]
+physical_pin = 195
+pin = "PF3"
+signal = "RMII1_TXD0"
+port = "F"
+bit = 3
+mfp = 0x9
+group = "rmii"
+net = "RMII1_TXD0"
+direction = "bidir"
+connected_to = "U50.16"
+confidence = "high"
+
+[[pins]]
+physical_pin = 196
+pin = "PF4"
+signal = "RMII1_TXD1"
+port = "F"
+bit = 4
+mfp = 0x9
+group = "rmii"
+net = "RMII1_TXD1"
+direction = "bidir"
+connected_to = "U50.17"
+confidence = "high"
+
+[[pins]]
+physical_pin = 197
+pin = "PF5"
+signal = "RMII1_REFCLK"
+port = "F"
+bit = 5
+mfp = 0x9
+group = "rmii"
+net = "RMII1_REFCLK"
+direction = "in"
+connected_to = "C313.1, R566.1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 198
+pin = "PF6"
+signal = "RMII1_CRSDV"
+port = "F"
+bit = 6
+mfp = 0x9
+group = "rmii"
+net = "RMII1_CRSDV"
+direction = "in"
+connected_to = "U50.26"
+confidence = "high"
+
+[[pins]]
+physical_pin = 199
+pin = "PF7"
+signal = "RMII1_RXD0"
+port = "F"
+bit = 7
+mfp = 0x9
+group = "rmii"
+net = "RMII1_RXD0"
+direction = "bidir"
+connected_to = "U50.9"
+confidence = "high"
+
+[[pins]]
+physical_pin = 200
+pin = "PF8"
+signal = "RMII1_RXD1"
+port = "F"
+bit = 8
+mfp = 0x9
+group = "rmii"
+net = "RMII1_RXD1"
+direction = "bidir"
+connected_to = "R563.1, U50.10"
+confidence = "high"
+
+[[pins]]
+physical_pin = 201
+pin = "PF9"
+signal = "RMII1_RXERR"
+port = "F"
+bit = 9
+mfp = 0x9
+group = "rmii"
+net = "RMII1_RXERR"
+direction = "in"
+connected_to = "R590.1, U50.28"
+confidence = "high"
+
+[[pins]]
+physical_pin = 202
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 203
+pin = "AVDD_ADC0"
+signal = "AVDD_ADC0"
+group = "power"
+net = "AVDD_3V3"
+direction = "power"
+connected_to = "L16.1, C82.1, C81.2, C80.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 204
+pin = "PB8"
+signal = "PB8"
+port = "B"
+bit = 8
+mfp = 0x0
+group = "gpio"
+net = "PB8"
+direction = "bidir"
+connected_to = "J37.3"
+notes = "GPIO net to J37.3"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 205
+pin = "PB9"
+signal = "PB9"
+port = "B"
+bit = 9
+mfp = 0x0
+group = "gpio"
+net = "PB9"
+direction = "bidir"
+connected_to = "J37.5"
+notes = "GPIO net to J37.5"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 206
+pin = "PB10"
+signal = "PB10"
+port = "B"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "PB10"
+direction = "bidir"
+connected_to = "J37.7"
+notes = "GPIO net to J37.7"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 207
+pin = "PB11"
+signal = "PB11"
+port = "B"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "PB11"
+direction = "bidir"
+connected_to = "J37.9"
+notes = "GPIO net to J37.9"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 208
+pin = "INT2 AVDD_ADC0"
+signal = "INT2 AVDD_ADC0"
+group = "power"
+net = "AVDD_3V3"
+direction = "power"
+connected_to = "L16.1, C82.1, C81.2, C80.2"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 209
+pin = "AVSS"
+signal = "AVSS"
+group = "power"
+net = "AVSS"
+direction = "power"
+connected_to = "R35.1, C82.2, C81.1, C80.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 210
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 211
+pin = "PB12"
+signal = "PB12"
+port = "B"
+bit = 12
+mfp = 0x0
+group = "gpio"
+net = "PB12"
+direction = "bidir"
+connected_to = "J37.11"
+notes = "GPIO net to J37.11"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 212
+pin = "PB13"
+signal = "PB13"
+port = "B"
+bit = 13
+mfp = 0x0
+group = "gpio"
+net = "PB13"
+direction = "bidir"
+connected_to = "J37.13"
+notes = "GPIO net to J37.13"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 213
+pin = "PB14"
+signal = "PB14"
+port = "B"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "PB14"
+direction = "bidir"
+connected_to = "J37.15"
+notes = "GPIO net to J37.15"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 214
+pin = "PB15"
+signal = "PB15"
+port = "B"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PB15"
+direction = "bidir"
+connected_to = "J37.17"
+notes = "GPIO net to J37.17"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 215
+pin = "VDDIO0"
+signal = "VDDIO0"
+group = "power"
+net = "VDDIO0_3V3"
+direction = "power"
+connected_to = "L13.1, C72.2, C73.1"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 216
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+connected_to = "C9.1, C13.1, C7.1, L1.2, C12.1, C10.1, C16.1, C21.1 (+12 more)"
+notes = "Power pin, no MFP"
+confidence = "high"
+
+[[pins]]
+physical_pin = "EPAD"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+connected_to = "PCB ground plane (exposed pad)"
+notes = "EPAD, solder to ground"
+confidence = "high"

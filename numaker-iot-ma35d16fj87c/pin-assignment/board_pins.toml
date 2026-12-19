@@ -1,0 +1,2645 @@
+# NuMaker-IoT-MA35D16FJ87C pin assignment: single source of truth.
+# Physical pin/chip pin: MA35D1 datasheet Rev1.13 sec.4.2.1 (MA35D16F9(J)87C, LQFP-EP216) pp.50-58,
+# cross-checked pad-by-pad against ibom U1 pads (pin1 marker + geometry, 216 pins + EPAD).
+# Board function: UM Rev1.12 connector tables + ibom net tracing + BSP DTS ma35d1-iot-ma35d16fj0-v1-512m.
+# MFP nibble: OpenNuvoton MA35D1_linux-5.10.y drivers/pinctrl/nuvoton/pinctrl-ma35d1.c (per pin, never by group).
+
+[board]
+name = "NuMaker-IoT-MA35D16FJ87C"
+mcu = "MA35D16FJ87C"
+mcu_bom = "MA35D16FJ(I)87C"
+package = "LQFP-EP216"
+schematic = "en-us--UM_NuMaker_IoT_MA35D1_A1_EN_Rev1.12.pdf (schematic figures ch.6; no MCU sheet)"
+revision = "1.1"
+
+[[pins]]
+physical_pin = 1
+pin = "nRESET"
+signal = "nRESET"
+group = "reset"
+net = "NRESET"
+direction = "in"
+connected_to = "SW2 reset key, NU1.3, CON12 SWJ via R219 0 ohm, RTL8211F/RTL8201FI PHY resets"
+notes = "WDT_nRST alt name in datasheet"
+confidence = "high"
+
+[[pins]]
+physical_pin = 2
+pin = "HSUSB0_ID"
+signal = "HSUSB0_ID"
+group = "usb"
+net = "HSUSB0_ID"
+direction = "in"
+connected_to = "CON10 USB-C ID logic Q13-Q16, J10 host-force jumper"
+confidence = "high"
+
+[[pins]]
+physical_pin = 3
+pin = "PF15"
+signal = "HSUSB0_VBUSVLD"
+port = "F"
+bit = 15
+mfp = 0x1
+group = "usb"
+net = "PF15"
+direction = "in"
+connected_to = "R168 20K/R171 39K divider from USBD_USB5V"
+confidence = "high"
+
+[[pins]]
+physical_pin = 4
+pin = "PL12"
+signal = "HSUSBH_PWREN"
+port = "L"
+bit = 12
+mfp = 0x9
+group = "usb"
+net = "PL12"
+direction = "out"
+connected_to = "via R172 1K/Q8 to U21 AP2511 USB power switch enable (HSUSB0 VBUS)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 5
+pin = "PL13"
+signal = "HSUSBH_OVC"
+port = "L"
+bit = 13
+mfp = 0x9
+group = "usb"
+net = "PL13"
+direction = "in"
+connected_to = "U21 AP2511 fault output, R173 4.7K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 6
+pin = "PL14"
+signal = "SPI0_MOSI"
+port = "L"
+bit = 14
+mfp = 0x5
+group = "spi"
+net = "PL14"
+direction = "out"
+connected_to = "CON4.19 Raspberry Pi header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 7
+pin = "PL15"
+signal = "SPI0_MISO"
+port = "L"
+bit = 15
+mfp = 0x5
+group = "spi"
+net = "PL15"
+direction = "in"
+connected_to = "CON4.21 Raspberry Pi header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 8
+pin = "VDD_OTP"
+signal = "VDD_OTP"
+group = "power"
+net = "VDD_OTP"
+connected_to = "board power net VDD_OTP"
+confidence = "high"
+
+[[pins]]
+physical_pin = 9
+pin = "RTC_RPWR"
+signal = "RTC_RPWR"
+group = "rtc"
+net = "RTC_RPWR"
+direction = "out"
+connected_to = "via R250 0 ohm to SYSPWR_EN power-enable logic"
+confidence = "high"
+
+[[pins]]
+physical_pin = 10
+pin = "VBAT"
+signal = "VBAT"
+group = "power"
+net = "N30"
+connected_to = "board power net N30"
+notes = "net N30 via R251 0 ohm from diode-OR RTC supply (D3/D4)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 11
+pin = "RTC_nRWAKE"
+signal = "RTC_nRWAKE"
+group = "rtc"
+net = "RTC_NRWAKE"
+direction = "in"
+connected_to = "SW1 RTC wakeup key"
+confidence = "high"
+
+[[pins]]
+physical_pin = 12
+pin = "X32_IN"
+signal = "X32_IN"
+group = "rtc"
+net = "X32_IN"
+direction = "in"
+connected_to = "X1 32.768kHz crystal"
+confidence = "high"
+
+[[pins]]
+physical_pin = 13
+pin = "X32_OUT"
+signal = "X32_OUT"
+group = "rtc"
+net = "X32_OUT"
+direction = "out"
+connected_to = "X1 32.768kHz crystal"
+confidence = "high"
+
+[[pins]]
+physical_pin = 14
+pin = "VDD_HSUSB1"
+signal = "VDD_HSUSB1"
+group = "power"
+net = "VDD_HSUSB1"
+connected_to = "board power net VDD_HSUSB1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 15
+pin = "HSUSB1_D-"
+signal = "HSUSB1_D-"
+group = "usb"
+net = "HSUSB1_D-"
+direction = "bidir"
+connected_to = "CON11 USB Type-A host via R174 0 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 16
+pin = "HSUSB1_D+"
+signal = "HSUSB1_D+"
+group = "usb"
+net = "HSUSB1_D+"
+direction = "bidir"
+connected_to = "CON11 USB Type-A host via R176 0 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 17
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 18
+pin = "VDD_HSUSB1"
+signal = "VDD_HSUSB1"
+group = "power"
+net = "VDD_HSUSB1"
+connected_to = "board power net VDD_HSUSB1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 19
+pin = "HSUSB0_D-"
+signal = "HSUSB0_D-"
+group = "usb"
+net = "HSUSB0_D-"
+direction = "bidir"
+connected_to = "CON10 USB-C host/device via R164 0 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 20
+pin = "HSUSB0_D+"
+signal = "HSUSB0_D+"
+group = "usb"
+net = "HSUSB0_D+"
+direction = "bidir"
+connected_to = "CON10 USB-C host/device via R165 0 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 21
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 22
+pin = "VDD_HSUSB0"
+signal = "VDD_HSUSB0"
+group = "power"
+net = "VDD_HSUSB0"
+connected_to = "board power net VDD_HSUSB0"
+confidence = "high"
+
+[[pins]]
+physical_pin = 23
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 24
+pin = "PA0"
+signal = "NAND_DATA0"
+port = "A"
+bit = 0
+mfp = 0x6
+group = "nand"
+net = "PA0"
+direction = "bidir"
+connected_to = "U12 W29N08GVSIAA raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 25
+pin = "PA1"
+signal = "NAND_DATA1"
+port = "A"
+bit = 1
+mfp = 0x6
+group = "nand"
+net = "PA1"
+direction = "bidir"
+connected_to = "U12 W29N08GVSIAA raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 26
+pin = "PA2"
+signal = "NAND_DATA2"
+port = "A"
+bit = 2
+mfp = 0x6
+group = "nand"
+net = "PA2"
+direction = "bidir"
+connected_to = "U12 W29N08GVSIAA raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 27
+pin = "PA3"
+signal = "NAND_DATA3"
+port = "A"
+bit = 3
+mfp = 0x6
+group = "nand"
+net = "PA3"
+direction = "bidir"
+connected_to = "U12 W29N08GVSIAA raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 28
+pin = "PA4"
+signal = "NAND_DATA4"
+port = "A"
+bit = 4
+mfp = 0x6
+group = "nand"
+net = "PA4"
+direction = "bidir"
+connected_to = "U12 W29N08GVSIAA raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 29
+pin = "PA5"
+signal = "NAND_DATA5"
+port = "A"
+bit = 5
+mfp = 0x6
+group = "nand"
+net = "PA5"
+direction = "bidir"
+connected_to = "U12 W29N08GVSIAA raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 30
+pin = "PA6"
+signal = "NAND_DATA6"
+port = "A"
+bit = 6
+mfp = 0x6
+group = "nand"
+net = "PA6"
+direction = "bidir"
+connected_to = "U12 W29N08GVSIAA raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 31
+pin = "PA7"
+signal = "NAND_DATA7"
+port = "A"
+bit = 7
+mfp = 0x6
+group = "nand"
+net = "PA7"
+direction = "bidir"
+connected_to = "U12 W29N08GVSIAA raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 32
+pin = "PA8"
+signal = "NAND_RDY0"
+port = "A"
+bit = 8
+mfp = 0x6
+group = "nand"
+net = "PA8"
+direction = "in"
+connected_to = "U12 raw NAND ready/busy, R67 10K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 33
+pin = "PA9"
+signal = "NAND_nRE"
+port = "A"
+bit = 9
+mfp = 0x6
+group = "nand"
+net = "PA9"
+direction = "out"
+connected_to = "U12 raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 34
+pin = "PA10"
+signal = "NAND_nWE"
+port = "A"
+bit = 10
+mfp = 0x6
+group = "nand"
+net = "PA10"
+direction = "out"
+connected_to = "U12 raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 35
+pin = "PA11"
+signal = "NAND_CLE"
+port = "A"
+bit = 11
+mfp = 0x6
+group = "nand"
+net = "PA11"
+direction = "out"
+connected_to = "U12 raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 36
+pin = "PA12"
+signal = "NAND_ALE"
+port = "A"
+bit = 12
+mfp = 0x6
+group = "nand"
+net = "PA12"
+direction = "out"
+connected_to = "U12 raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 37
+pin = "PA13"
+signal = "NAND_nCS0"
+port = "A"
+bit = 13
+mfp = 0x6
+group = "nand"
+net = "PA13"
+direction = "out"
+connected_to = "U12 raw NAND"
+confidence = "high"
+
+[[pins]]
+physical_pin = 38
+pin = "VDDIO1"
+signal = "VDDIO1"
+group = "power"
+net = "VDDIO1_VDD3V3"
+connected_to = "board power net VDDIO1_VDD3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 39
+pin = "PA14"
+signal = "NAND_nWP"
+port = "A"
+bit = 14
+mfp = 0x6
+group = "nand"
+net = "PA14"
+direction = "out"
+connected_to = "U12 raw NAND, R66 10K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 40
+pin = "PG0"
+signal = "SPI0_SS0"
+port = "G"
+bit = 0
+mfp = 0x5
+group = "spi"
+net = "PG0"
+direction = "out"
+connected_to = "CON4.24 Raspberry Pi header; also SW7.1 power-on strap (sampled at reset)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 41
+pin = "PA15"
+signal = "NC"
+port = "A"
+bit = 15
+mfp = 0x0
+group = "nc"
+connected_to = "not connected in ibom (no net)"
+notes = "Datasheet: dedicated PMIC_nIRQ input by default; pad NC on this board"
+confidence = "high"
+
+[[pins]]
+physical_pin = 42
+pin = "PG1"
+signal = "PG1"
+port = "G"
+bit = 1
+mfp = 0x0
+group = "gpio"
+net = "PG1"
+direction = "in"
+connected_to = "SW7.2 power-on strap only"
+notes = "internal weak pull-down; no other board net"
+confidence = "high"
+
+[[pins]]
+physical_pin = 43
+pin = "PG2"
+signal = "PG2"
+port = "G"
+bit = 2
+mfp = 0x0
+group = "gpio"
+net = "PG2"
+direction = "bidir"
+connected_to = "NU3.3 Arduino D2; SW7.3 power-on strap"
+notes = "EPWM0_CH4 alt in UM Fig.3-4, not selected in DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 44
+pin = "PG3"
+signal = "PG3"
+port = "G"
+bit = 3
+mfp = 0x0
+group = "gpio"
+net = "PG3"
+direction = "bidir"
+connected_to = "NU3.4 Arduino D3; SW7.4 power-on strap"
+notes = "EPWM0_CH5 alt in UM Fig.3-4, not selected in DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 45
+pin = "PG4"
+signal = "PG4"
+port = "G"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = "PG4"
+direction = "bidir"
+connected_to = "CON4.40 Raspberry Pi header; SW7.5 power-on strap"
+notes = "strap sampled at reset"
+confidence = "high"
+
+[[pins]]
+physical_pin = 46
+pin = "PG5"
+signal = "PG5"
+port = "G"
+bit = 5
+mfp = 0x0
+group = "gpio"
+net = "PG5"
+direction = "bidir"
+connected_to = "CON4.38 Raspberry Pi header; SW7.6 power-on strap"
+notes = "strap sampled at reset"
+confidence = "high"
+
+[[pins]]
+physical_pin = 47
+pin = "PG6"
+signal = "PG6"
+port = "G"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "PG6"
+direction = "bidir"
+connected_to = "CON4.12 Raspberry Pi header; SW7.7 power-on strap"
+notes = "strap sampled at reset"
+confidence = "high"
+
+[[pins]]
+physical_pin = 48
+pin = "PG7"
+signal = "PG7"
+port = "G"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "PG7"
+direction = "bidir"
+connected_to = "CON4.35 Raspberry Pi header; SW7.8 power-on strap"
+notes = "strap sampled at reset"
+confidence = "high"
+
+[[pins]]
+physical_pin = 49
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 50
+pin = "PG11"
+signal = "I2S0_MCLK"
+port = "G"
+bit = 11
+mfp = 0x5
+group = "i2s"
+net = "PG11"
+direction = "out"
+connected_to = "U18 NAU88C22 codec via R145 0 ohm fitted"
+notes = "SWJ JTAG_TDO/R41 NC to CON12; debug mode forces JTAG/SWD in hardware"
+confidence = "high"
+
+[[pins]]
+physical_pin = 51
+pin = "PG12"
+signal = "I2S0_LRCK"
+port = "G"
+bit = 12
+mfp = 0x5
+group = "i2s"
+net = "PG12"
+direction = "out"
+connected_to = "U18 NAU88C22 codec via R146 0 ohm fitted"
+notes = "SWJ JTAG_TCK/SW_CLK/R42 NC to CON12; debug mode forces JTAG/SWD in hardware"
+confidence = "high"
+
+[[pins]]
+physical_pin = 52
+pin = "PG13"
+signal = "I2S0_BCLK"
+port = "G"
+bit = 13
+mfp = 0x5
+group = "i2s"
+net = "PG13"
+direction = "out"
+connected_to = "U18 NAU88C22 codec via R147 0 ohm fitted"
+notes = "SWJ JTAG_TMS/SW_DIO/R43 NC to CON12; debug mode forces JTAG/SWD in hardware"
+confidence = "high"
+
+[[pins]]
+physical_pin = 53
+pin = "PG14"
+signal = "I2S0_DI"
+port = "G"
+bit = 14
+mfp = 0x5
+group = "i2s"
+net = "PG14"
+direction = "in"
+connected_to = "U18 NAU88C22 codec via R149 0 ohm fitted"
+notes = "SWJ JTAG_TDI/R44 NC to CON12; debug mode forces JTAG/SWD in hardware"
+confidence = "high"
+
+[[pins]]
+physical_pin = 54
+pin = "PG15"
+signal = "I2S0_DO"
+port = "G"
+bit = 15
+mfp = 0x5
+group = "i2s"
+net = "PG15"
+direction = "out"
+connected_to = "U18 NAU88C22 codec via R151 0 ohm fitted"
+notes = "SWJ JTAG_nTRST/R45 NC to CON12; debug mode forces JTAG/SWD in hardware"
+confidence = "high"
+
+[[pins]]
+physical_pin = 55
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 56
+pin = "PE14"
+signal = "UART0_TXD"
+port = "E"
+bit = 14
+mfp = 0x1
+group = "uart"
+net = "PE14"
+direction = "out"
+connected_to = "U19 NUC123 VCOM via R158 0 ohm; CON17.11"
+confidence = "high"
+
+[[pins]]
+physical_pin = 57
+pin = "PE15"
+signal = "UART0_RXD"
+port = "E"
+bit = 15
+mfp = 0x1
+group = "uart"
+net = "PE15"
+direction = "in"
+connected_to = "U19 NUC123 VCOM via R159 0 ohm; CON17.9; R282 10K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 58
+pin = "PD6"
+signal = "PD6"
+port = "D"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "PD6"
+direction = "bidir"
+connected_to = "NU3.5 Arduino D4"
+notes = "Datasheet/UM: dedicated I2C0_SDA for external PMIC by default; no PMIC traced on V1.1, header only"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 59
+pin = "PD7"
+signal = "PD7"
+port = "D"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "PD7"
+direction = "bidir"
+connected_to = "NU3.6 Arduino D5"
+notes = "Datasheet/UM: dedicated I2C0_SCL for external PMIC by default; BSP DTS instead muxes EPWM0_CH1 - conflict, header only on board"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 60
+pin = "PD8"
+signal = "PD8"
+port = "D"
+bit = 8
+mfp = 0x0
+group = "gpio"
+net = "PD8"
+direction = "bidir"
+connected_to = "NU3.7 Arduino D6"
+confidence = "high"
+
+[[pins]]
+physical_pin = 61
+pin = "PD9"
+signal = "PD9"
+port = "D"
+bit = 9
+mfp = 0x0
+group = "gpio"
+net = "PD9"
+direction = "bidir"
+connected_to = "NU3.8 Arduino D7"
+confidence = "high"
+
+[[pins]]
+physical_pin = 62
+pin = "PD10"
+signal = "PD10"
+port = "D"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "PD10"
+direction = "bidir"
+connected_to = "NU4.1 Arduino D8"
+confidence = "high"
+
+[[pins]]
+physical_pin = 63
+pin = "PD11"
+signal = "PD11"
+port = "D"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "PD11"
+direction = "bidir"
+connected_to = "NU4.2 Arduino D9"
+confidence = "high"
+
+[[pins]]
+physical_pin = 64
+pin = "VDDIO1"
+signal = "VDDIO1"
+group = "power"
+net = "VDDIO1_VDD3V3"
+connected_to = "board power net VDDIO1_VDD3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 65
+pin = "PK9"
+signal = "CCAP0_SCLK"
+port = "K"
+bit = 9
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_SCLK"
+direction = "out"
+connected_to = "CON3.4 CMOS sensor connector via R46 33 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 66
+pin = "PK10"
+signal = "CCAP0_PIXCLK"
+port = "K"
+bit = 10
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_PIXCLK"
+direction = "in"
+connected_to = "CON3.3 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 67
+pin = "PK11"
+signal = "CCAP0_HSYNC"
+port = "K"
+bit = 11
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_HSYNC"
+direction = "in"
+connected_to = "CON3.16 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 68
+pin = "PM0"
+signal = "CCAP0_VSYNC"
+port = "M"
+bit = 0
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_VSYNC"
+direction = "in"
+connected_to = "CON3.15 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 69
+pin = "PM1"
+signal = "CCAP0_nRST"
+port = "M"
+bit = 1
+mfp = 0x0
+group = "ccap"
+net = "CCAP0_NRST"
+direction = "out"
+connected_to = "CON3.18 CMOS sensor connector"
+notes = "GPIO reset (BSP DTS reset-gpios PM1); chip alt at this pin is CCAP0_SFIELD, not nRST"
+confidence = "high"
+
+[[pins]]
+physical_pin = 70
+pin = "PM2"
+signal = "CCAP0_DATA0"
+port = "M"
+bit = 2
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA0"
+direction = "in"
+connected_to = "CON3.5 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 71
+pin = "PM3"
+signal = "CCAP0_DATA1"
+port = "M"
+bit = 3
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA1"
+direction = "in"
+connected_to = "CON3.6 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 72
+pin = "PM4"
+signal = "CCAP0_DATA2"
+port = "M"
+bit = 4
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA2"
+direction = "in"
+connected_to = "CON3.7 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 73
+pin = "PM5"
+signal = "CCAP0_DATA3"
+port = "M"
+bit = 5
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA3"
+direction = "in"
+connected_to = "CON3.8 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 74
+pin = "PM6"
+signal = "CCAP0_DATA4"
+port = "M"
+bit = 6
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA4"
+direction = "in"
+connected_to = "CON3.9 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 75
+pin = "PM7"
+signal = "CCAP0_DATA5"
+port = "M"
+bit = 7
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA5"
+direction = "in"
+connected_to = "CON3.10 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 76
+pin = "VDDIO2"
+signal = "VDDIO2"
+group = "power"
+net = "CCAP0_VDD3V3"
+connected_to = "board power net CCAP0_VDD3V3"
+notes = "net CCAP0_VDD3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 77
+pin = "PM8"
+signal = "CCAP0_DATA6"
+port = "M"
+bit = 8
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA6"
+direction = "in"
+connected_to = "CON3.11 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 78
+pin = "PM9"
+signal = "CCAP0_DATA7"
+port = "M"
+bit = 9
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA7"
+direction = "in"
+connected_to = "CON3.12 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 79
+pin = "PM10"
+signal = "CCAP0_DATA8"
+port = "M"
+bit = 10
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA8"
+direction = "in"
+connected_to = "CON3.13 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 80
+pin = "PM11"
+signal = "CCAP0_DATA9"
+port = "M"
+bit = 11
+mfp = 0x6
+group = "ccap"
+net = "CCAP0_DATA9"
+direction = "in"
+connected_to = "CON3.14 CMOS sensor connector"
+confidence = "high"
+
+[[pins]]
+physical_pin = 81
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 82
+pin = "PJ4"
+signal = "NC"
+port = "J"
+bit = 4
+mfp = 0x0
+group = "nc"
+connected_to = "not connected in ibom (no net)"
+notes = "PJ4; SD1_WP alt not used"
+confidence = "high"
+
+[[pins]]
+physical_pin = 83
+pin = "PJ5"
+signal = "SD1_nCD"
+port = "J"
+bit = 5
+mfp = 0x6
+group = "sdhci"
+net = "PJ5"
+direction = "in"
+connected_to = "CON5.9 microSD card-detect, R221 47K pull-up to VDD_SDIO"
+confidence = "high"
+
+[[pins]]
+physical_pin = 84
+pin = "VDDIO3"
+signal = "VDDIO3"
+group = "power"
+net = "SD1_VDD"
+connected_to = "board power net SD1_VDD"
+notes = "net SD1_VDD (VDD_SDIO, 3.3V/1.8V switched)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 85
+pin = "PJ6"
+signal = "SD1_CMD"
+port = "J"
+bit = 6
+mfp = 0x6
+group = "sdhci"
+net = "PJ6"
+direction = "bidir"
+connected_to = "CON5.3 microSD via R229 33 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 86
+pin = "PJ7"
+signal = "SD1_CLK"
+port = "J"
+bit = 7
+mfp = 0x6
+group = "sdhci"
+net = "PJ7"
+direction = "out"
+connected_to = "CON5.5 microSD via R68 0 ohm + R230 33 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 87
+pin = "PJ8"
+signal = "SD1_DAT0"
+port = "J"
+bit = 8
+mfp = 0x6
+group = "sdhci"
+net = "PJ8"
+direction = "bidir"
+connected_to = "CON5 microSD via 33 ohm series"
+confidence = "high"
+
+[[pins]]
+physical_pin = 88
+pin = "PJ9"
+signal = "SD1_DAT1"
+port = "J"
+bit = 9
+mfp = 0x6
+group = "sdhci"
+net = "PJ9"
+direction = "bidir"
+connected_to = "CON5 microSD via 33 ohm series"
+confidence = "high"
+
+[[pins]]
+physical_pin = 89
+pin = "PJ10"
+signal = "SD1_DAT2"
+port = "J"
+bit = 10
+mfp = 0x6
+group = "sdhci"
+net = "PJ10"
+direction = "bidir"
+connected_to = "CON5 microSD via 33 ohm series"
+confidence = "high"
+
+[[pins]]
+physical_pin = 90
+pin = "PJ11"
+signal = "SD1_DAT3"
+port = "J"
+bit = 11
+mfp = 0x6
+group = "sdhci"
+net = "PJ11"
+direction = "bidir"
+connected_to = "CON5 microSD via 33 ohm series"
+confidence = "high"
+
+[[pins]]
+physical_pin = 91
+pin = "PG8"
+signal = "CAN3_RXD"
+port = "G"
+bit = 8
+mfp = 0x3
+group = "can"
+net = "PG8"
+direction = "in"
+connected_to = "JP2.5 jumper header; JP1.5=U28 TLE9351 CAN3 transceiver RXD, JP3.5=AR_D10 Arduino D10"
+notes = "jumper-select CAN3 vs Arduino D10; BSP DTS selects CAN3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 92
+pin = "PG9"
+signal = "CAN3_TXD"
+port = "G"
+bit = 9
+mfp = 0x3
+group = "can"
+net = "PG9"
+direction = "out"
+connected_to = "JP2.6 jumper header; JP1.6=U28 TLE9351 CAN3 transceiver TXD, JP3.6=AR_D13 Arduino D13"
+notes = "jumper-select CAN3 vs Arduino D13; BSP DTS selects CAN3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 93
+pin = "PG10"
+signal = "PG10"
+port = "G"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "AR_D11"
+direction = "bidir"
+connected_to = "NU4.4 Arduino D11"
+notes = "SPI2_MOSI alt in UM Fig.3-4, not selected in DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 94
+pin = "PK4"
+signal = "PK4"
+port = "K"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = "AR_D12"
+direction = "bidir"
+connected_to = "NU4.5 Arduino D12"
+notes = "SPI2_MISO alt in UM Fig.3-4, not selected in DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 95
+pin = "PI8"
+signal = "PI8"
+port = "I"
+bit = 8
+mfp = 0x0
+group = "gpio"
+net = "GPIO5"
+direction = "bidir"
+connected_to = "CON4.29 Raspberry Pi header (GPIO5)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 96
+pin = "PI9"
+signal = "PI9"
+port = "I"
+bit = 9
+mfp = 0x0
+group = "gpio"
+net = "GPIO6"
+direction = "bidir"
+connected_to = "CON4.31 Raspberry Pi header (GPIO6)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 97
+pin = "PI10"
+signal = "PI10"
+port = "I"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "GPIO12"
+direction = "bidir"
+connected_to = "CON4.32 Raspberry Pi header (GPIO12)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 98
+pin = "PI11"
+signal = "PI11"
+port = "I"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "GPIO13"
+direction = "bidir"
+connected_to = "CON4.33 Raspberry Pi header (GPIO13)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 99
+pin = "PI12"
+signal = "PI12"
+port = "I"
+bit = 12
+mfp = 0x0
+group = "gpio"
+net = "GPIO16"
+direction = "bidir"
+connected_to = "CON4.36 Raspberry Pi header (GPIO16)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 100
+pin = "PI13"
+signal = "PI13"
+port = "I"
+bit = 13
+mfp = 0x0
+group = "gpio"
+net = "GPIO17"
+direction = "bidir"
+connected_to = "CON4.11 Raspberry Pi header (GPIO17)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 101
+pin = "PI14"
+signal = "PI14"
+port = "I"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "GPIO22"
+direction = "bidir"
+connected_to = "CON4.15 Raspberry Pi header (GPIO22)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 102
+pin = "PI15"
+signal = "PI15"
+port = "I"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "GPIO23"
+direction = "bidir"
+connected_to = "CON4.16 Raspberry Pi header (GPIO23)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 103
+pin = "PH0"
+signal = "PH0"
+port = "H"
+bit = 0
+mfp = 0x0
+group = "gpio"
+net = "GPIO24"
+direction = "bidir"
+connected_to = "CON4.18 Raspberry Pi header (GPIO24)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 104
+pin = "PH1"
+signal = "PH1"
+port = "H"
+bit = 1
+mfp = 0x0
+group = "gpio"
+net = "GPIO25"
+direction = "bidir"
+connected_to = "CON4.22 Raspberry Pi header (GPIO25)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 105
+pin = "PH2"
+signal = "PH2"
+port = "H"
+bit = 2
+mfp = 0x0
+group = "gpio"
+net = "GPIO26"
+direction = "bidir"
+connected_to = "CON4.37 Raspberry Pi header (GPIO26)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 106
+pin = "VDDIO4"
+signal = "VDDIO4"
+group = "power"
+net = "VDDIO4_VDD3V3"
+connected_to = "board power net VDDIO4_VDD3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 107
+pin = "PH3"
+signal = "PH3"
+port = "H"
+bit = 3
+mfp = 0x0
+group = "gpio"
+net = "GPIO27"
+direction = "bidir"
+connected_to = "CON4.13 Raspberry Pi header (GPIO27)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 108
+pin = "PH4"
+signal = "UART10_nCTS"
+port = "H"
+bit = 4
+mfp = 0x2
+group = "uart"
+net = "PH4"
+direction = "in"
+connected_to = "J5.3 UART10 header (TTL, direct to MCU in ibom; no RS232 transceiver fitted)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 109
+pin = "PH5"
+signal = "UART10_nRTS"
+port = "H"
+bit = 5
+mfp = 0x2
+group = "uart"
+net = "PH5"
+direction = "out"
+connected_to = "J5.4 UART10 header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 110
+pin = "PH6"
+signal = "UART10_RXD"
+port = "H"
+bit = 6
+mfp = 0x2
+group = "uart"
+net = "PH6"
+direction = "in"
+connected_to = "J5.2 UART10 header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 111
+pin = "PH7"
+signal = "UART10_TXD"
+port = "H"
+bit = 7
+mfp = 0x2
+group = "uart"
+net = "PH7"
+direction = "out"
+connected_to = "J5.1 UART10 header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 112
+pin = "PC12"
+signal = "CCAP0_PWDN"
+port = "C"
+bit = 12
+mfp = 0x0
+group = "ccap"
+net = "PC12"
+direction = "out"
+connected_to = "CON3.17 CMOS sensor connector"
+notes = "GPIO power-down; UM Table 3-25 PC12 (BSP DTS powerdown-gpios PK8 does not match this board)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 113
+pin = "PC13"
+signal = "UART12_nRTS"
+port = "C"
+bit = 13
+mfp = 0x2
+group = "uart"
+net = "PC13"
+direction = "out"
+connected_to = "U9 SN65HVD11 RS485 transceiver RE/DE (pins 2/3 tied)"
+notes = "BSP DTS muxes UART12_nRTS here; also usable as GPIO RS485 direction"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 114
+pin = "PC14"
+signal = "UART12_RXD"
+port = "C"
+bit = 14
+mfp = 0x2
+group = "uart"
+net = "PC14"
+direction = "in"
+connected_to = "U9 SN65HVD11 RS485 receiver output"
+confidence = "high"
+
+[[pins]]
+physical_pin = 115
+pin = "PC15"
+signal = "UART12_TXD"
+port = "C"
+bit = 15
+mfp = 0x2
+group = "uart"
+net = "PC15"
+direction = "out"
+connected_to = "U9 SN65HVD11 RS485 driver input"
+confidence = "high"
+
+[[pins]]
+physical_pin = 116
+pin = "PH12"
+signal = "UART13_RXD"
+port = "H"
+bit = 12
+mfp = 0x3
+group = "uart"
+net = "AR_D0"
+direction = "in"
+connected_to = "NU3.1 Arduino D0"
+confidence = "high"
+
+[[pins]]
+physical_pin = 117
+pin = "PH13"
+signal = "UART13_TXD"
+port = "H"
+bit = 13
+mfp = 0x3
+group = "uart"
+net = "AR_D1"
+direction = "out"
+connected_to = "NU3.2 Arduino D1"
+confidence = "high"
+
+[[pins]]
+physical_pin = 118
+pin = "PH14"
+signal = "UART14_RXD"
+port = "H"
+bit = 14
+mfp = 0x2
+group = "uart"
+net = "GPIO15"
+direction = "in"
+connected_to = "CON4.10 Raspberry Pi header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 119
+pin = "PH15"
+signal = "UART14_TXD"
+port = "H"
+bit = 15
+mfp = 0x2
+group = "uart"
+net = "GPIO14"
+direction = "out"
+connected_to = "CON4.8 Raspberry Pi header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 120
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 121
+pin = "VDDIO5"
+signal = "VDDIO5"
+group = "power"
+net = "VDD_QSPI0"
+connected_to = "board power net VDD_QSPI0"
+notes = "net VDD_QSPI0; VDDIO5 domain, 1.8V default per UM (SPI NAND supply)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 122
+pin = "PD0"
+signal = "QSPI0_SS0"
+port = "D"
+bit = 0
+mfp = 0x5
+group = "qspi"
+net = "PD0"
+direction = "out"
+connected_to = "U11 W25N04KW SPI NAND via R255 33 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 123
+pin = "PD1"
+signal = "QSPI0_CLK"
+port = "D"
+bit = 1
+mfp = 0x5
+group = "qspi"
+net = "PD1"
+direction = "out"
+connected_to = "U11 SPI NAND via R64 0 ohm + R256 33 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 124
+pin = "PD2"
+signal = "QSPI0_MOSI0"
+port = "D"
+bit = 2
+mfp = 0x5
+group = "qspi"
+net = "PD2"
+direction = "out"
+connected_to = "U11 SPI NAND via R257 33 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 125
+pin = "PD3"
+signal = "QSPI0_MISO0"
+port = "D"
+bit = 3
+mfp = 0x5
+group = "qspi"
+net = "PD3"
+direction = "in"
+connected_to = "U11 SPI NAND via R258 33 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 126
+pin = "PD4"
+signal = "QSPI0_MOSI1"
+port = "D"
+bit = 4
+mfp = 0x5
+group = "qspi"
+net = "PD4"
+direction = "bidir"
+connected_to = "U11 SPI NAND via R259 33 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 127
+pin = "PD5"
+signal = "QSPI0_MISO1"
+port = "D"
+bit = 5
+mfp = 0x5
+group = "qspi"
+net = "PD5"
+direction = "bidir"
+connected_to = "U11 SPI NAND via R260 33 ohm"
+confidence = "high"
+
+[[pins]]
+physical_pin = 128
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+connected_to = "board power net VSS"
+confidence = "high"
+
+[[pins]]
+physical_pin = 129
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+connected_to = "board power net MVDD"
+confidence = "high"
+
+[[pins]]
+physical_pin = 130
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+connected_to = "board power net MVDD"
+confidence = "high"
+
+[[pins]]
+physical_pin = 131
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 132
+pin = "MVDD_DPHYPLL"
+signal = "MVDD_DPHYPLL"
+group = "power"
+net = "MVPLL"
+connected_to = "board power net MVPLL"
+notes = "net MVPLL (DDR PHY PLL supply)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 133
+pin = "MZQ_SDRAM"
+signal = "MZQ_SDRAM"
+group = "analog"
+net = "MZQ_SDRAM"
+direction = "analog"
+connected_to = "240 ohm 1% resistor to VSS (DDR PHY ZQ calibration)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 134
+pin = "MZQ_DDRPHY"
+signal = "MZQ_DDRPHY"
+group = "analog"
+net = "MZQ_PHY"
+direction = "analog"
+connected_to = "240 ohm 1% resistor to VSS (DDR PHY ZQ calibration)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 135
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+connected_to = "board power net MVDD"
+confidence = "high"
+
+[[pins]]
+physical_pin = 136
+pin = "MVREF"
+signal = "MVREF"
+group = "power"
+net = "MVREF"
+connected_to = "board power net MVREF"
+notes = "DDR reference, R9/R14 1K divider from MVDD"
+confidence = "high"
+
+[[pins]]
+physical_pin = 137
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 138
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+connected_to = "board power net MVDD"
+confidence = "high"
+
+[[pins]]
+physical_pin = 139
+pin = "MVDD_DPHYPLL"
+signal = "MVDD_DPHYPLL"
+group = "power"
+net = "MVPLL"
+connected_to = "board power net MVPLL"
+notes = "net MVPLL (DDR PHY PLL supply)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 140
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 141
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+connected_to = "board power net MVDD"
+confidence = "high"
+
+[[pins]]
+physical_pin = 142
+pin = "PC0"
+signal = "I2C4_SDA"
+port = "C"
+bit = 0
+mfp = 0x4
+group = "i2c"
+net = "PC0"
+direction = "bidir"
+connected_to = "CON4.27 Raspberry Pi header, R58 4.7K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 143
+pin = "PC1"
+signal = "I2C4_SCL"
+port = "C"
+bit = 1
+mfp = 0x4
+group = "i2c"
+net = "PC1"
+direction = "bidir"
+connected_to = "CON4.28 Raspberry Pi header, R59 4.7K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 144
+pin = "PC2"
+signal = "AUDIO_JKEN#"
+port = "C"
+bit = 2
+mfp = 0x0
+group = "audio"
+net = "PC2"
+direction = "out"
+connected_to = "Q4/Q5 headphone shunt FET gates (UM schematic label AUDIO_JKEN#)"
+notes = "GPIO; BSP DTS i2s0 powerdown-gpios PC2"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 145
+pin = "PC3"
+signal = "AUDIO_JKDET"
+port = "C"
+bit = 3
+mfp = 0x0
+group = "audio"
+net = "PC3"
+direction = "in"
+connected_to = "U18 NAU88C22 pin3 / CON8 headset jack detect (UM schematic label AUDIO_JKDET)"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 146
+pin = "PC4"
+signal = "I2C5_SDA"
+port = "C"
+bit = 4
+mfp = 0x4
+group = "i2c"
+net = "PC4"
+direction = "bidir"
+connected_to = "CON4.3 Raspberry Pi header + NU4.9 Arduino SDA, R53 4.7K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 147
+pin = "PC5"
+signal = "I2C5_SCL"
+port = "C"
+bit = 5
+mfp = 0x4
+group = "i2c"
+net = "PC5"
+direction = "bidir"
+connected_to = "CON4.5 Raspberry Pi header + NU4.10 Arduino SCL, R52 4.7K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 148
+pin = "VDDIO6"
+signal = "VDDIO6"
+group = "power"
+net = "VDDIO6_VDD3V3"
+connected_to = "board power net VDDIO6_VDD3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 149
+pin = "PC6"
+signal = "CAN1_RXD"
+port = "C"
+bit = 6
+mfp = 0x3
+group = "can"
+net = "PC6"
+direction = "in"
+connected_to = "U7 TLE9351 CAN1 transceiver"
+confidence = "high"
+
+[[pins]]
+physical_pin = 150
+pin = "PC7"
+signal = "CAN1_TXD"
+port = "C"
+bit = 7
+mfp = 0x3
+group = "can"
+net = "PC7"
+direction = "out"
+connected_to = "U7 TLE9351 CAN1 transceiver"
+confidence = "high"
+
+[[pins]]
+physical_pin = 151
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 152
+pin = "PN0"
+signal = "I2C2_SDA"
+port = "N"
+bit = 0
+mfp = 0x4
+group = "i2c"
+net = "PN0"
+direction = "bidir"
+connected_to = "CON3.20 CMOS sensor I2C, R48 4.7K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 153
+pin = "PN1"
+signal = "I2C2_SCL"
+port = "N"
+bit = 1
+mfp = 0x4
+group = "i2c"
+net = "PN1"
+direction = "bidir"
+connected_to = "CON3.19 CMOS sensor I2C, R47 4.7K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 154
+pin = "PN2"
+signal = "KEY0"
+port = "N"
+bit = 2
+mfp = 0x0
+group = "gpio"
+net = "KEY0"
+direction = "in"
+connected_to = "SW3 key, R30 10K pull-up"
+notes = "PN2"
+confidence = "high"
+
+[[pins]]
+physical_pin = 155
+pin = "PN3"
+signal = "KEY1"
+port = "N"
+bit = 3
+mfp = 0x0
+group = "gpio"
+net = "KEY1"
+direction = "in"
+connected_to = "SW4 key, R31 10K pull-up"
+notes = "PN3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 156
+pin = "PN4"
+signal = "I2C1_SDA"
+port = "N"
+bit = 4
+mfp = 0x4
+group = "i2c"
+net = "PN4"
+direction = "bidir"
+connected_to = "U18 NAU88C22 codec via R143 33 ohm, R140 4.7K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 157
+pin = "PN5"
+signal = "I2C1_SCL"
+port = "N"
+bit = 5
+mfp = 0x4
+group = "i2c"
+net = "PN5"
+direction = "bidir"
+connected_to = "U18 NAU88C22 codec via R144 33 ohm, R141 4.7K pull-up"
+confidence = "high"
+
+[[pins]]
+physical_pin = 158
+pin = "VDDIO7"
+signal = "VDDIO7"
+group = "power"
+net = "VDDIO7_VDD3V3"
+connected_to = "board power net VDDIO7_VDD3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 159
+pin = "PN6"
+signal = "LED0"
+port = "N"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "LED0"
+direction = "out"
+connected_to = "LEDR1 red LED"
+notes = "PN6, active-low per BSP DTS"
+confidence = "high"
+
+[[pins]]
+physical_pin = 160
+pin = "PN7"
+signal = "LED1"
+port = "N"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "LED1"
+direction = "out"
+connected_to = "LEDG1 green LED"
+notes = "PN7, active-low per BSP DTS"
+confidence = "high"
+
+[[pins]]
+physical_pin = 161
+pin = "PN10"
+signal = "LED2"
+port = "N"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "LED2"
+direction = "out"
+connected_to = "LEDY1 yellow LED"
+notes = "PN10, active-low per BSP DTS"
+confidence = "high"
+
+[[pins]]
+physical_pin = 162
+pin = "PN11"
+signal = "SD_VDDIO_SEL"
+port = "N"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "PN11"
+direction = "out"
+connected_to = "Q9 FET controlling VDD_SDIO 3.3V/1.8V (UM Table 3-27)"
+notes = "PN11; low=3.3V high=1.8V"
+confidence = "high"
+
+[[pins]]
+physical_pin = 163
+pin = "PN12"
+signal = "KEY2"
+port = "N"
+bit = 12
+mfp = 0x0
+group = "gpio"
+net = "KEY2"
+direction = "in"
+connected_to = "SW5 key, R32 10K pull-up"
+notes = "PN12"
+confidence = "high"
+
+[[pins]]
+physical_pin = 164
+pin = "PN13"
+signal = "KEY3"
+port = "N"
+bit = 13
+mfp = 0x0
+group = "gpio"
+net = "KEY3"
+direction = "in"
+connected_to = "SW6 key, R33 10K pull-up"
+notes = "PN13"
+confidence = "high"
+
+[[pins]]
+physical_pin = 165
+pin = "PN14"
+signal = "SD_PWR_EN"
+port = "N"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "PN14"
+direction = "out"
+connected_to = "Q12 controlling microSD VDD_SD on/off (UM Table 3-28)"
+notes = "PN14; high=on"
+confidence = "high"
+
+[[pins]]
+physical_pin = 166
+pin = "PN15"
+signal = "PN15"
+port = "N"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PN15"
+direction = "bidir"
+connected_to = "CON4.7 Raspberry Pi header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 167
+pin = "PK12"
+signal = "NC"
+port = "K"
+bit = 12
+mfp = 0x0
+group = "nc"
+connected_to = "not connected in ibom (no net)"
+notes = "PK12"
+confidence = "high"
+
+[[pins]]
+physical_pin = 168
+pin = "AVDDL_PLL0"
+signal = "AVDDL_PLL0"
+group = "power"
+net = "AVDD12_PLL"
+connected_to = "board power net AVDD12_PLL"
+notes = "net AVDD12_PLL"
+confidence = "high"
+
+[[pins]]
+physical_pin = 169
+pin = "XT1_IN"
+signal = "XT1_IN"
+group = "clock"
+net = "XT1_IN"
+direction = "in"
+connected_to = "X2 24MHz crystal"
+confidence = "high"
+
+[[pins]]
+physical_pin = 170
+pin = "XT1_OUT"
+signal = "XT1_OUT"
+group = "clock"
+net = "XT1_OUT"
+direction = "out"
+connected_to = "X2 24MHz crystal"
+confidence = "high"
+
+[[pins]]
+physical_pin = 171
+pin = "VDDIO10"
+signal = "VDDIO10"
+group = "power"
+net = "VDDIO10_VDD3V3"
+connected_to = "board power net VDDIO10_VDD3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 172
+pin = "AVDDL_PLL1"
+signal = "AVDDL_PLL1"
+group = "power"
+net = "AVDD12_PLL"
+connected_to = "board power net AVDD12_PLL"
+notes = "net AVDD12_PLL (shared with AVDDL_PLL0/VDD_PLL1 in ibom)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 173
+pin = "VDD_PLL1"
+signal = "VDD_PLL1"
+group = "power"
+net = "AVDD12_PLL"
+connected_to = "board power net AVDD12_PLL"
+notes = "net AVDD12_PLL (shared in ibom)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 174
+pin = "AVDDH_PLL2"
+signal = "AVDDH_PLL2"
+group = "power"
+net = "AVDD33_PLL"
+connected_to = "board power net AVDD33_PLL"
+notes = "net AVDD33_PLL"
+confidence = "high"
+
+[[pins]]
+physical_pin = 175
+pin = "PE0"
+signal = "RGMII0_MDC"
+port = "E"
+bit = 0
+mfp = 0x8
+group = "rgmii"
+net = "PE0"
+direction = "out"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 176
+pin = "PE1"
+signal = "RGMII0_MDIO"
+port = "E"
+bit = 1
+mfp = 0x8
+group = "rgmii"
+net = "PE1"
+direction = "bidir"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 177
+pin = "PE2"
+signal = "RGMII0_TXCTL"
+port = "E"
+bit = 2
+mfp = 0x8
+group = "rgmii"
+net = "PE2"
+direction = "out"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 178
+pin = "PE3"
+signal = "RGMII0_TXD0"
+port = "E"
+bit = 3
+mfp = 0x8
+group = "rgmii"
+net = "PE3"
+direction = "out"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 179
+pin = "VDDIO8"
+signal = "VDDIO8"
+group = "power"
+net = "E_VDDIO"
+connected_to = "board power net E_VDDIO"
+notes = "net E_VDDIO (RGMII IO supply, 1.8V per BSP DTS pcfg_emac_1_8V)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 180
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 181
+pin = "PE4"
+signal = "RGMII0_TXD1"
+port = "E"
+bit = 4
+mfp = 0x8
+group = "rgmii"
+net = "PE4"
+direction = "out"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 182
+pin = "PE5"
+signal = "RGMII0_RXCLK"
+port = "E"
+bit = 5
+mfp = 0x8
+group = "rgmii"
+net = "PE5"
+direction = "in"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 183
+pin = "PE6"
+signal = "RGMII0_RXCTL"
+port = "E"
+bit = 6
+mfp = 0x8
+group = "rgmii"
+net = "PE6"
+direction = "in"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 184
+pin = "PE7"
+signal = "RGMII0_RXD0"
+port = "E"
+bit = 7
+mfp = 0x8
+group = "rgmii"
+net = "PE7"
+direction = "in"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 185
+pin = "PE8"
+signal = "RGMII0_RXD1"
+port = "E"
+bit = 8
+mfp = 0x8
+group = "rgmii"
+net = "PE8"
+direction = "in"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 186
+pin = "PE9"
+signal = "RGMII0_RXD2"
+port = "E"
+bit = 9
+mfp = 0x8
+group = "rgmii"
+net = "PE9"
+direction = "in"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 187
+pin = "PE10"
+signal = "RGMII0_RXD3"
+port = "E"
+bit = 10
+mfp = 0x8
+group = "rgmii"
+net = "PE10"
+direction = "in"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 188
+pin = "PE11"
+signal = "RGMII0_TXCLK"
+port = "E"
+bit = 11
+mfp = 0x8
+group = "rgmii"
+net = "PE11"
+direction = "out"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 189
+pin = "PE12"
+signal = "RGMII0_TXD2"
+port = "E"
+bit = 12
+mfp = 0x8
+group = "rgmii"
+net = "PE12"
+direction = "out"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 190
+pin = "PE13"
+signal = "RGMII0_TXD3"
+port = "E"
+bit = 13
+mfp = 0x8
+group = "rgmii"
+net = "PE13"
+direction = "out"
+connected_to = "U14 RTL8211F(D)I-CG Gigabit PHY (CON6 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 191
+pin = "VDDIO9"
+signal = "VDDIO9"
+group = "power"
+net = "F_VDD3V3"
+connected_to = "board power net F_VDD3V3"
+notes = "net F_VDD3V3 (RMII IO supply 3.3V)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 192
+pin = "PF0"
+signal = "RMII1_MDC"
+port = "F"
+bit = 0
+mfp = 0x9
+group = "rmii"
+net = "PF0"
+direction = "out"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 193
+pin = "PF1"
+signal = "RMII1_MDIO"
+port = "F"
+bit = 1
+mfp = 0x9
+group = "rmii"
+net = "PF1"
+direction = "bidir"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 194
+pin = "PF2"
+signal = "RMII1_TXEN"
+port = "F"
+bit = 2
+mfp = 0x9
+group = "rmii"
+net = "PF2"
+direction = "out"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 195
+pin = "PF3"
+signal = "RMII1_TXD0"
+port = "F"
+bit = 3
+mfp = 0x9
+group = "rmii"
+net = "PF3"
+direction = "out"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 196
+pin = "PF4"
+signal = "RMII1_TXD1"
+port = "F"
+bit = 4
+mfp = 0x9
+group = "rmii"
+net = "PF4"
+direction = "out"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 197
+pin = "PF5"
+signal = "RMII1_REFCLK"
+port = "F"
+bit = 5
+mfp = 0x9
+group = "rmii"
+net = "PF5"
+direction = "in"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 198
+pin = "PF6"
+signal = "RMII1_CRSDV"
+port = "F"
+bit = 6
+mfp = 0x9
+group = "rmii"
+net = "PF6"
+direction = "in"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 199
+pin = "PF7"
+signal = "RMII1_RXD0"
+port = "F"
+bit = 7
+mfp = 0x9
+group = "rmii"
+net = "PF7"
+direction = "in"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 200
+pin = "PF8"
+signal = "RMII1_RXD1"
+port = "F"
+bit = 8
+mfp = 0x9
+group = "rmii"
+net = "PF8"
+direction = "in"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 201
+pin = "PF9"
+signal = "RMII1_RXERR"
+port = "F"
+bit = 9
+mfp = 0x9
+group = "rmii"
+net = "PF9"
+direction = "in"
+connected_to = "U16 RTL8201FI-VC Megabit PHY (CON7 RJ45)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 202
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 203
+pin = "AVDD_EADC0"
+signal = "AVDD_EADC0"
+group = "power"
+net = "AVDD_3V3"
+connected_to = "board power net AVDD_3V3"
+notes = "net AVDD_3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 204
+pin = "PB8"
+signal = "SPI0_SS1"
+port = "B"
+bit = 8
+mfp = 0x5
+group = "spi"
+net = "PB8"
+direction = "out"
+connected_to = "CON4.26 Raspberry Pi header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 205
+pin = "PB9"
+signal = "SPI0_CLK"
+port = "B"
+bit = 9
+mfp = 0x5
+group = "spi"
+net = "PB9"
+direction = "out"
+connected_to = "CON4.23 Raspberry Pi header"
+confidence = "high"
+
+[[pins]]
+physical_pin = 206
+pin = "PB10"
+signal = "CAN0_RXD"
+port = "B"
+bit = 10
+mfp = 0x3
+group = "can"
+net = "PB10"
+direction = "in"
+connected_to = "JP2.1 jumper header; JP1.1=U26 TLE9351 CAN0 transceiver RXD, JP3.1=ADC0_CH2/Arduino A0"
+notes = "jumper-select CAN0 vs ADC0_CH2; BSP DTS selects CAN0"
+confidence = "high"
+
+[[pins]]
+physical_pin = 207
+pin = "PB11"
+signal = "CAN0_TXD"
+port = "B"
+bit = 11
+mfp = 0x3
+group = "can"
+net = "PB11"
+direction = "out"
+connected_to = "JP2.2 jumper header; JP1.2=U26 TLE9351 CAN0 transceiver TXD, JP3.2=ADC0_CH3/Arduino A1"
+notes = "jumper-select CAN0 vs ADC0_CH3; BSP DTS selects CAN0"
+confidence = "high"
+
+[[pins]]
+physical_pin = 208
+pin = "AVDD_ADC0"
+signal = "AVDD_ADC0"
+group = "power"
+net = "AVDD_3V3"
+connected_to = "board power net AVDD_3V3"
+notes = "net AVDD_3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 209
+pin = "AVSS"
+signal = "AVSS"
+group = "power"
+net = "AVSS"
+connected_to = "board power net AVSS"
+confidence = "high"
+
+[[pins]]
+physical_pin = 210
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = 211
+pin = "PB12"
+signal = "CAN2_RXD"
+port = "B"
+bit = 12
+mfp = 0x5
+group = "can"
+net = "PB12"
+direction = "in"
+connected_to = "JP2.3 jumper header; JP1.3=U27 TLE9351 CAN2 transceiver RXD, JP3.3=ADC0_CH4/Arduino A4"
+notes = "jumper-select CAN2 vs ADC0_CH4; BSP DTS selects CAN2"
+confidence = "high"
+
+[[pins]]
+physical_pin = 212
+pin = "PB13"
+signal = "CAN2_TXD"
+port = "B"
+bit = 13
+mfp = 0x5
+group = "can"
+net = "PB13"
+direction = "out"
+connected_to = "JP2.4 jumper header; JP1.4=U27 TLE9351 CAN2 transceiver TXD, JP3.4=ADC0_CH5/Arduino A5"
+notes = "jumper-select CAN2 vs ADC0_CH5; BSP DTS selects CAN2"
+confidence = "high"
+
+[[pins]]
+physical_pin = 213
+pin = "PB14"
+signal = "ADC0_CH6"
+port = "B"
+bit = 14
+mfp = 0x8
+group = "adc"
+net = "PB14"
+direction = "analog"
+connected_to = "NU2.3 Arduino A2, C302 0.1u to VSS"
+confidence = "high"
+
+[[pins]]
+physical_pin = 214
+pin = "PB15"
+signal = "ADC0_CH7"
+port = "B"
+bit = 15
+mfp = 0x8
+group = "adc"
+net = "PB15"
+direction = "analog"
+connected_to = "NU2.4 Arduino A3, C303 0.1u to VSS"
+confidence = "high"
+
+[[pins]]
+physical_pin = 215
+pin = "VDDIO0"
+signal = "VDDIO0"
+group = "power"
+net = "VDDIO0_VDD3V3"
+connected_to = "board power net VDDIO0_VDD3V3"
+confidence = "high"
+
+[[pins]]
+physical_pin = 216
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+connected_to = "board power net VDD_CORE"
+confidence = "high"
+
+[[pins]]
+physical_pin = "EPAD"
+pin = "EPAD"
+signal = "VSS"
+group = "power"
+net = "VSS"
+connected_to = "PCB ground (exposed die pad, ibom pad 217)"
+notes = "Must be soldered to ground (datasheet/AN0083); almost all die grounds bond to EPAD"
+confidence = "high"

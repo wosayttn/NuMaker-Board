@@ -1,0 +1,2752 @@
+# NuMaker-HMI-MA35H04F70 V1.0 pin assignment: MA35H04F764C (LQFP-EP 216-Pin + EPAD).
+# Pin map: MA35H0 Datasheet Rev1.06 section 4.2.1 (LQFP-EP 216-Pin Pinout Function Table),
+# cross-checked against ibom U1 pad order (117 nets = pin name, 43 = alt-function name,
+# remainder power/board net names). Pad 217 in ibom is the EPAD.
+# MFP nibble values: OpenNuvoton MA35D1_linux-5.10.y drivers/pinctrl/nuvoton/pinctrl-ma35h0.c
+# (SYS_GPx_MFPL/MFPH). NOTE: that table lists more alt functions than the H0 datasheet pin
+# table for some pins (e.g. CAN2/3, RGMII, CCAP on PL12-15); see README.
+# Board function: ibom net tracing + UM Rev1.06 + vendor DTS ma35h0-hmi-128m.dts.
+# confidence: high = net name / UM / datasheet; medium = vendor DTS or tracing inference.
+# Not verified on hardware.
+
+[board]
+name = "NuMaker-HMI-MA35H04F70 V1.0"
+mcu = "MA35H04F764C"
+package = "LQFP-EP216"
+
+[[pins]]
+physical_pin = 1
+pin = "nRESET"
+signal = "nRESET"
+group = "dedicated"
+net = "NRESET"
+direction = "i"
+connected_to = "D12(RB521S-30), U16(RTL8201FI-VC), R118, R234, R24, C75, J17(HEADER 2x1 (2.54mm, male)), Q1(2N3904 (NPN)), +1 more"
+confidence = "high"
+
+[[pins]]
+physical_pin = 2
+pin = "HSUSB0_ID"
+signal = "HSUSB0_ID"
+group = "dedicated"
+net = "HSUSB0_ID"
+direction = "i"
+connected_to = "J72(HEADER 2x1 (2.54mm, male)), R219, R167, R169"
+confidence = "high"
+
+[[pins]]
+physical_pin = 3
+pin = "PF15"
+signal = "HSUSB0_VBUSVLD"
+port = "F"
+bit = 15
+mfp = 0x1
+group = "usb"
+net = "HSUSB0_VBUSVLD"
+direction = "bidir"
+connected_to = "R168, R171"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 4
+pin = "PL12"
+signal = "HSUSBH_PWREN"
+port = "L"
+bit = 12
+mfp = 0x9
+group = "usb"
+net = "HSUSBH_PWREN"
+direction = "bidir"
+connected_to = "R172"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 5
+pin = "PL13"
+signal = "HSUSBH_OVC"
+port = "L"
+bit = 13
+mfp = 0x9
+group = "usb"
+net = "HSUSBH_OVC"
+direction = "bidir"
+connected_to = "U22(AP2511M8-13), R173"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 6
+pin = "PL14"
+signal = "PL14"
+port = "L"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "PL14"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 7
+pin = "PL15"
+signal = "PL15"
+port = "L"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PL15"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 8
+pin = "VDD_OTP"
+signal = "VDD_OTP"
+group = "power"
+net = "VDD_OTP"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 9
+pin = "RTC_RPWR"
+signal = "RTC_RPWR"
+group = "dedicated"
+net = "RTC_RPWR"
+direction = "o"
+connected_to = "R250"
+confidence = "high"
+
+[[pins]]
+physical_pin = 10
+pin = "VBAT"
+signal = "VBAT"
+group = "power"
+net = "N30"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 11
+pin = "RTC_nRWAKE"
+signal = "RTC_nRWAKE"
+group = "dedicated"
+net = "RTC_NRWAKE"
+direction = "i"
+connected_to = "R189, SW1(SMD 6X6X6H 綠)"
+confidence = "high"
+
+[[pins]]
+physical_pin = 12
+pin = "X32_IN"
+signal = "X32_IN"
+group = "dedicated"
+net = "X32_IN"
+direction = "i"
+connected_to = "X1(TXC-9H T9 SMD 32.768KHz 30ppm), C68"
+confidence = "high"
+
+[[pins]]
+physical_pin = 13
+pin = "X32_OUT"
+signal = "X32_OUT"
+group = "dedicated"
+net = "X32_OUT"
+direction = "o"
+connected_to = "X1(TXC-9H T9 SMD 32.768KHz 30ppm), C69"
+confidence = "high"
+
+[[pins]]
+physical_pin = 14
+pin = "VDD_HSUSB1"
+signal = "VDD_HSUSB1"
+group = "power"
+net = "VDD_HSUSB1"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 15
+pin = "HSUSB1_D-"
+signal = "HSUSB1_D-"
+group = "analog"
+net = "HSUSB1_D-"
+direction = "analog"
+connected_to = "C233, R174"
+confidence = "high"
+
+[[pins]]
+physical_pin = 16
+pin = "HSUSB1_D+"
+signal = "HSUSB1_D+"
+group = "analog"
+net = "HSUSB1_D+"
+direction = "analog"
+connected_to = "C234, R176"
+confidence = "high"
+
+[[pins]]
+physical_pin = 17
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 18
+pin = "VDD_HSUSB1"
+signal = "VDD_HSUSB1"
+group = "power"
+net = "VDD_HSUSB1"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 19
+pin = "HSUSB0_D-"
+signal = "HSUSB0_D-"
+group = "analog"
+net = "HSUSB0_D-"
+direction = "analog"
+connected_to = "R164, C276"
+confidence = "high"
+
+[[pins]]
+physical_pin = 20
+pin = "HSUSB0_D+"
+signal = "HSUSB0_D+"
+group = "analog"
+net = "HSUSB0_D+"
+direction = "analog"
+connected_to = "C268, R165"
+confidence = "high"
+
+[[pins]]
+physical_pin = 21
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 22
+pin = "VDD_HSUSB0"
+signal = "VDD_HSUSB0"
+group = "power"
+net = "VDD_HSUSB0"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 23
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 24
+pin = "PA0"
+signal = "NAND_DATA0"
+port = "A"
+bit = 0
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA0"
+direction = "bidir"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 25
+pin = "PA1"
+signal = "NAND_DATA1"
+port = "A"
+bit = 1
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA1"
+direction = "bidir"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 26
+pin = "PA2"
+signal = "NAND_DATA2"
+port = "A"
+bit = 2
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA2"
+direction = "bidir"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 27
+pin = "PA3"
+signal = "NAND_DATA3"
+port = "A"
+bit = 3
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA3"
+direction = "bidir"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 28
+pin = "PA4"
+signal = "NAND_DATA4"
+port = "A"
+bit = 4
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA4"
+direction = "bidir"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 29
+pin = "PA5"
+signal = "NAND_DATA5"
+port = "A"
+bit = 5
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA5"
+direction = "bidir"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 30
+pin = "PA6"
+signal = "NAND_DATA6"
+port = "A"
+bit = 6
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA6"
+direction = "bidir"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 31
+pin = "PA7"
+signal = "NAND_DATA7"
+port = "A"
+bit = 7
+mfp = 0x6
+group = "nand"
+net = "NAND_DATA7"
+direction = "bidir"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 32
+pin = "PA8"
+signal = "NAND_RDY"
+port = "A"
+bit = 8
+mfp = 0x6
+group = "nand"
+net = "NAND_RDY"
+direction = "bidir"
+connected_to = "U12(W29N08GVSIAA(NAND Flash)), R67"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 33
+pin = "PA9"
+signal = "NAND_nRE"
+port = "A"
+bit = 9
+mfp = 0x6
+group = "nand"
+net = "NAND_NRE"
+direction = "out"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 34
+pin = "PA10"
+signal = "NAND_nWE"
+port = "A"
+bit = 10
+mfp = 0x6
+group = "nand"
+net = "NAND_NWE"
+direction = "out"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 35
+pin = "PA11"
+signal = "NAND_CLE"
+port = "A"
+bit = 11
+mfp = 0x6
+group = "nand"
+net = "NAND_CLE"
+direction = "out"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 36
+pin = "PA12"
+signal = "NAND_ALE"
+port = "A"
+bit = 12
+mfp = 0x6
+group = "nand"
+net = "NAND_ALE"
+direction = "out"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 37
+pin = "PA13"
+signal = "NAND_nCS"
+port = "A"
+bit = 13
+mfp = 0x6
+group = "nand"
+net = "NAND_NCS"
+direction = "out"
+connected_to = "U12(W29N08GVSIAA(NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 38
+pin = "VDDIO1"
+signal = "VDDIO1"
+group = "power"
+net = "VDDIO1_VDD3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 39
+pin = "PA14"
+signal = "NAND_nWP"
+port = "A"
+bit = 14
+mfp = 0x6
+group = "nand"
+net = "NAND_NWP"
+direction = "out"
+connected_to = "U12(W29N08GVSIAA(NAND Flash)), R66"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 40
+pin = "PG0"
+signal = "PG0"
+port = "G"
+bit = 0
+mfp = 0x0
+group = "boot-strap"
+net = "PG0"
+direction = "in"
+connected_to = "SW7(SW DIP 8 (SMD)), CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Power-on setting strap PG0 (SW7.1, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 41
+pin = "PA15"
+signal = "LCM_BLEN"
+port = "A"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "LCM_BLEN_R"
+direction = "out"
+connected_to = "R241"
+notes = "LCD backlight enable via R241 (net LCM_BLEN_R); GPIO output. DS note: pin is PMIC_nIRQ input by default - verify firmware does not use that function; source: manual/UM; Note: This pin is dedicated as PMIC_nIRQ input function from external PMIC by default."
+confidence = "medium"
+
+[[pins]]
+physical_pin = 42
+pin = "PG1"
+signal = "PG1"
+port = "G"
+bit = 1
+mfp = 0x0
+group = "boot-strap"
+net = "PG1"
+direction = "in"
+connected_to = "SW7(SW DIP 8 (SMD)), CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Power-on setting strap PG1 (SW7.2, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 43
+pin = "PG2"
+signal = "PG2"
+port = "G"
+bit = 2
+mfp = 0x0
+group = "boot-strap"
+net = "PG2"
+direction = "in"
+connected_to = "SW7(SW DIP 8 (SMD)), CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Power-on setting strap PG2 (SW7.3, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 44
+pin = "PG3"
+signal = "PG3"
+port = "G"
+bit = 3
+mfp = 0x0
+group = "boot-strap"
+net = "PG3"
+direction = "in"
+connected_to = "SW7(SW DIP 8 (SMD)), CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Power-on setting strap PG3 (SW7.4, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 45
+pin = "PG4"
+signal = "PG4"
+port = "G"
+bit = 4
+mfp = 0x0
+group = "boot-strap"
+net = "PG4"
+direction = "in"
+connected_to = "SW7(SW DIP 8 (SMD)), CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Power-on setting strap PG4 (SW7.5, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 46
+pin = "PG5"
+signal = "PG5"
+port = "G"
+bit = 5
+mfp = 0x0
+group = "boot-strap"
+net = "PG5"
+direction = "in"
+connected_to = "SW7(SW DIP 8 (SMD)), CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Power-on setting strap PG5 (SW7.6, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 47
+pin = "PG6"
+signal = "PG6"
+port = "G"
+bit = 6
+mfp = 0x0
+group = "boot-strap"
+net = "PG6"
+direction = "in"
+connected_to = "SW7(SW DIP 8 (SMD)), CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Power-on setting strap PG6 (SW7.7, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 48
+pin = "PG7"
+signal = "PG7"
+port = "G"
+bit = 7
+mfp = 0x0
+group = "boot-strap"
+net = "PG7"
+direction = "in"
+connected_to = "SW7(SW DIP 8 (SMD)), CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Power-on setting strap PG7 (SW7.8, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 49
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 50
+pin = "PG11"
+signal = "I2S0_MCLK"
+port = "G"
+bit = 11
+mfp = 0x5
+group = "i2s"
+net = "PG11"
+direction = "bidir"
+connected_to = "R44, R372"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 51
+pin = "PG12"
+signal = "I2S0_LRCK"
+port = "G"
+bit = 12
+mfp = 0x5
+group = "i2s"
+net = "PG12"
+direction = "bidir"
+connected_to = "R45, R370"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 52
+pin = "PG13"
+signal = "I2S0_BCLK"
+port = "G"
+bit = 13
+mfp = 0x5
+group = "i2s"
+net = "PG13"
+direction = "bidir"
+connected_to = "R46, R369"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 53
+pin = "PG14"
+signal = "I2S0_DI"
+port = "G"
+bit = 14
+mfp = 0x5
+group = "i2s"
+net = "PG14"
+direction = "in"
+connected_to = "R368, R47"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 54
+pin = "PG15"
+signal = "I2S0_DO"
+port = "G"
+bit = 15
+mfp = 0x5
+group = "i2s"
+net = "PG15"
+direction = "out"
+connected_to = "R48, R371"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 55
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 56
+pin = "PE14"
+signal = "UART0_TXD"
+port = "E"
+bit = 14
+mfp = 0x1
+group = "uart"
+net = "UART0_TXD"
+direction = "out"
+connected_to = "J15(HEADER 2x1 (2.54mm, male)), R373"
+notes = "UART0 console TXD (CON9 NUC123 VCOM); source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 57
+pin = "PE15"
+signal = "UART0_RXD"
+port = "E"
+bit = 15
+mfp = 0x1
+group = "uart"
+net = "UART0_RXD"
+direction = "in"
+connected_to = "J15(HEADER 2x1 (2.54mm, male)), R374"
+notes = "UART0 console RXD (CON9 NUC123 VCOM); needs documented pull-up; source: manual/UM; Note: This GPIO PE.15 (UART0_RXD) pin must be pulled to high level through an external 10kΩ resistor or an internal pull-up resistor in the external device (such as a transceiver or MCU)."
+confidence = "high"
+
+[[pins]]
+physical_pin = 58
+pin = "PD6"
+signal = "PD6"
+port = "D"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "PD6"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned; Note: This pin is dedicated as I2C0_SDA function for controlling external PMIC by default."
+confidence = "medium"
+
+[[pins]]
+physical_pin = 59
+pin = "PD7"
+signal = "EPWM0_CH1"
+port = "D"
+bit = 7
+mfp = 0x8
+group = "pwm"
+net = "PD7"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS; Note: This pin is dedicated as I2C0_SCL function for controlling external PMIC by default."
+confidence = "medium"
+
+[[pins]]
+physical_pin = 60
+pin = "PD8"
+signal = "UART16_nCTS"
+port = "D"
+bit = 8
+mfp = 0x2
+group = "uart"
+net = "UART16_NCTS"
+direction = "in"
+connected_to = "U25(SN75C3232EDR=AZRS1296P)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 61
+pin = "PD9"
+signal = "UART16_nRTS"
+port = "D"
+bit = 9
+mfp = 0x2
+group = "uart"
+net = "UART16_NRTS"
+direction = "out"
+connected_to = "R403, U44(SN65HVD11DR), U25(SN75C3232EDR=AZRS1296P)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 62
+pin = "PD10"
+signal = "UART16_RXD"
+port = "D"
+bit = 10
+mfp = 0x2
+group = "uart"
+net = "UART16_RXD"
+direction = "in"
+connected_to = "J68(HEADER3x1_2.54mm)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 63
+pin = "PD11"
+signal = "UART16_TXD"
+port = "D"
+bit = 11
+mfp = 0x2
+group = "uart"
+net = "UART16_TXD"
+direction = "out"
+connected_to = "U44(SN65HVD11DR), U25(SN75C3232EDR=AZRS1296P)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 64
+pin = "VDDIO1"
+signal = "VDDIO1"
+group = "power"
+net = "VDDIO1_VDD3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 65
+pin = "PK9"
+signal = "SD_NRST"
+port = "K"
+bit = 9
+mfp = 0x0
+group = "gpio"
+net = "SD_NRST"
+direction = "out"
+connected_to = "R74, Q12(2N3904 (NPN))"
+notes = "SD reset control via R74/Q12 (net SD_NRST); GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 66
+pin = "PK10"
+signal = "KEY0"
+port = "K"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "KEY0"
+direction = "in"
+connected_to = "SW3(SMD 6X6X5H 黑), R351"
+notes = "Key switch SW3 (net KEY0); GPIO input; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 67
+pin = "PK11"
+signal = "KEY1"
+port = "K"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "KEY1"
+direction = "in"
+connected_to = "R352, SW4(SMD 6X6X5H 黑)"
+notes = "Key switch SW4 (net KEY1); GPIO input; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 68
+pin = "PM0"
+signal = "I2C4_SDA"
+port = "M"
+bit = 0
+mfp = 0x4
+group = "i2c"
+net = "I2C4_SDA"
+direction = "bidir"
+connected_to = "R230, R481"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 69
+pin = "PM1"
+signal = "I2C4_SCL"
+port = "M"
+bit = 1
+mfp = 0x4
+group = "i2c"
+net = "I2C4_SCL"
+direction = "bidir"
+connected_to = "R482, R229"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 70
+pin = "PM2"
+signal = "KEY2"
+port = "M"
+bit = 2
+mfp = 0x0
+group = "gpio"
+net = "KEY2"
+direction = "in"
+connected_to = "SW5(SMD 6X6X5H 黑), R353"
+notes = "Key switch SW5 (net KEY2); GPIO input; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 71
+pin = "PM3"
+signal = "PM3"
+port = "M"
+bit = 3
+mfp = 0x0
+group = "gpio"
+net = "PM3"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 72
+pin = "PM4"
+signal = "I2C5_SDA"
+port = "M"
+bit = 4
+mfp = 0x4
+group = "i2c"
+net = "I2C5_SDA"
+direction = "bidir"
+connected_to = "R484, R275"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 73
+pin = "PM5"
+signal = "I2C5_SCL"
+port = "M"
+bit = 5
+mfp = 0x4
+group = "i2c"
+net = "I2C5_SCL"
+direction = "bidir"
+connected_to = "R274, R483"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 74
+pin = "PM6"
+signal = "AUDIO_JKEN"
+port = "M"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "AUDIO_JKEN#"
+direction = "bidir"
+connected_to = "Q3(SI2302 (NMOS)), R154, R152, Q4(SI2302 (NMOS))"
+notes = "Audio jack enable (net AUDIO_JKEN#); GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 75
+pin = "PM7"
+signal = "AUDIO_JKDET"
+port = "M"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "AUDIO_JKDET"
+direction = "in"
+connected_to = "U21(NAU88C22YG), R148, CON8(2SJ3080-000111F SMD)"
+notes = "Audio jack detect to NAU88C22/CON8 (net AUDIO_JKDET); GPIO input; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 76
+pin = "VDDIO2"
+signal = "VDDIO2"
+group = "power"
+net = "VDDIO2_3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 77
+pin = "PM8"
+signal = "I2C0_SDA"
+port = "M"
+bit = 8
+mfp = 0x4
+group = "i2c"
+net = "I2C0_SDA"
+direction = "bidir"
+connected_to = "R140, R143"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 78
+pin = "PM9"
+signal = "I2C0_SCL"
+port = "M"
+bit = 9
+mfp = 0x4
+group = "i2c"
+net = "I2C0_SCL"
+direction = "bidir"
+connected_to = "R144, R141"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 79
+pin = "PM10"
+signal = "SD0_PWR_CTRL"
+port = "M"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "SD0_PWR_CTRL#_R"
+direction = "bidir"
+connected_to = "R402"
+notes = "SD0 power control via R402 (net SD0_PWR_CTRL#_R); GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 80
+pin = "PM11"
+signal = "EPWM1_CH3"
+port = "M"
+bit = 11
+mfp = 0x1
+group = "pwm"
+net = "LCM_PWM_R"
+direction = "bidir"
+connected_to = "R239"
+notes = "LCM_PWM via R239 to LCD connector (UM LCM table: LCM_PWM=PM11); EPWM1_CH3 is the PWM alt function; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 81
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 82
+pin = "PJ4"
+signal = "SD1_WP"
+port = "J"
+bit = 4
+mfp = 0x6
+group = "sd"
+net = "SD1_WP_R"
+direction = "in"
+connected_to = "R473"
+notes = "SD1 write-protect via R473 (net SD1_WP_R); source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 83
+pin = "PJ5"
+signal = "SD1_nCD"
+port = "J"
+bit = 5
+mfp = 0x6
+group = "sd"
+net = "SD1_NCD_R"
+direction = "in"
+connected_to = "R466"
+notes = "SD1 card-detect via R466 (net SD1_NCD_R); source: manual/UM; Note: An external 10kΩ pull-down resistor is necessary on this pin when these PJ.6~PJ.11 pins (eMMC1_xxx) are used to connect with eMMC device and act as the booting source."
+confidence = "medium"
+
+[[pins]]
+physical_pin = 84
+pin = "VDDIO3"
+signal = "VDDIO3"
+group = "power"
+net = "SD1_VDD"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 85
+pin = "PJ6"
+signal = "SD1_CMD"
+port = "J"
+bit = 6
+mfp = 0x6
+group = "sd"
+net = "SD1_CMD_R"
+direction = "bidir"
+connected_to = "R467"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 86
+pin = "PJ7"
+signal = "SD1_CLK"
+port = "J"
+bit = 7
+mfp = 0x6
+group = "sd"
+net = "SD1_CLK_R"
+direction = "out"
+connected_to = "R468"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 87
+pin = "PJ8"
+signal = "SD1_DAT0"
+port = "J"
+bit = 8
+mfp = 0x6
+group = "sd"
+net = "SD1_DAT0_R"
+direction = "bidir"
+connected_to = "R469"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 88
+pin = "PJ9"
+signal = "SD1_DAT1"
+port = "J"
+bit = 9
+mfp = 0x6
+group = "sd"
+net = "SD1_DAT1_R"
+direction = "bidir"
+connected_to = "R470"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 89
+pin = "PJ10"
+signal = "SD1_DAT2"
+port = "J"
+bit = 10
+mfp = 0x6
+group = "sd"
+net = "SD1_DAT2_R"
+direction = "bidir"
+connected_to = "R471"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 90
+pin = "PJ11"
+signal = "SD1_DAT3"
+port = "J"
+bit = 11
+mfp = 0x6
+group = "sd"
+net = "SD1_DAT3_R"
+direction = "bidir"
+connected_to = "R472"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 91
+pin = "PG8"
+signal = "LCM_VSYNC"
+port = "G"
+bit = 8
+mfp = 0x6
+group = "lcd"
+net = "PG8"
+direction = "bidir"
+connected_to = "R494"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 92
+pin = "PG9"
+signal = "LCM_HSYNC"
+port = "G"
+bit = 9
+mfp = 0x6
+group = "lcd"
+net = "PG9"
+direction = "bidir"
+connected_to = "R495"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 93
+pin = "PG10"
+signal = "LCM_CLK"
+port = "G"
+bit = 10
+mfp = 0x6
+group = "lcd"
+net = "PG10"
+direction = "out"
+connected_to = "R496"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 94
+pin = "PK4"
+signal = "LCM_DEN"
+port = "K"
+bit = 4
+mfp = 0x6
+group = "lcd"
+net = "PK4"
+direction = "bidir"
+connected_to = "R497"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 95
+pin = "PI8"
+signal = "LCM_DATA0"
+port = "I"
+bit = 8
+mfp = 0x6
+group = "lcd"
+net = "PI8"
+direction = "bidir"
+connected_to = "R498"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 96
+pin = "PI9"
+signal = "LCM_DATA1"
+port = "I"
+bit = 9
+mfp = 0x6
+group = "lcd"
+net = "PI9"
+direction = "bidir"
+connected_to = "R499"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 97
+pin = "PI10"
+signal = "LCM_DATA2"
+port = "I"
+bit = 10
+mfp = 0x6
+group = "lcd"
+net = "PI10"
+direction = "bidir"
+connected_to = "R500"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 98
+pin = "PI11"
+signal = "LCM_DATA3"
+port = "I"
+bit = 11
+mfp = 0x6
+group = "lcd"
+net = "PI11"
+direction = "bidir"
+connected_to = "R501"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 99
+pin = "PI12"
+signal = "LCM_DATA4"
+port = "I"
+bit = 12
+mfp = 0x6
+group = "lcd"
+net = "PI12"
+direction = "bidir"
+connected_to = "R502"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 100
+pin = "PI13"
+signal = "LCM_DATA5"
+port = "I"
+bit = 13
+mfp = 0x6
+group = "lcd"
+net = "PI13"
+direction = "bidir"
+connected_to = "R503"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 101
+pin = "PI14"
+signal = "LCM_DATA6"
+port = "I"
+bit = 14
+mfp = 0x6
+group = "lcd"
+net = "PI14"
+direction = "bidir"
+connected_to = "R504"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 102
+pin = "PI15"
+signal = "LCM_DATA7"
+port = "I"
+bit = 15
+mfp = 0x6
+group = "lcd"
+net = "PI15"
+direction = "bidir"
+connected_to = "R505"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 103
+pin = "PH0"
+signal = "LCM_DATA8"
+port = "H"
+bit = 0
+mfp = 0x6
+group = "lcd"
+net = "PH0"
+direction = "bidir"
+connected_to = "R506"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 104
+pin = "PH1"
+signal = "LCM_DATA9"
+port = "H"
+bit = 1
+mfp = 0x6
+group = "lcd"
+net = "PH1"
+direction = "bidir"
+connected_to = "R507"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 105
+pin = "PH2"
+signal = "LCM_DATA10"
+port = "H"
+bit = 2
+mfp = 0x6
+group = "lcd"
+net = "PH2"
+direction = "bidir"
+connected_to = "R508"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 106
+pin = "VDDIO4"
+signal = "VDDIO4"
+group = "power"
+net = "VDDIO4_VDD3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 107
+pin = "PH3"
+signal = "LCM_DATA11"
+port = "H"
+bit = 3
+mfp = 0x6
+group = "lcd"
+net = "PH3"
+direction = "bidir"
+connected_to = "R509"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 108
+pin = "PH4"
+signal = "LCM_DATA12"
+port = "H"
+bit = 4
+mfp = 0x6
+group = "lcd"
+net = "PH4"
+direction = "bidir"
+connected_to = "R510"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 109
+pin = "PH5"
+signal = "LCM_DATA13"
+port = "H"
+bit = 5
+mfp = 0x6
+group = "lcd"
+net = "PH5"
+direction = "bidir"
+connected_to = "R511"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 110
+pin = "PH6"
+signal = "LCM_DATA14"
+port = "H"
+bit = 6
+mfp = 0x6
+group = "lcd"
+net = "PH6"
+direction = "bidir"
+connected_to = "R512"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 111
+pin = "PH7"
+signal = "LCM_DATA15"
+port = "H"
+bit = 7
+mfp = 0x6
+group = "lcd"
+net = "PH7"
+direction = "bidir"
+connected_to = "R513"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 112
+pin = "PC12"
+signal = "LCM_DATA16"
+port = "C"
+bit = 12
+mfp = 0x6
+group = "lcd"
+net = "PC12"
+direction = "bidir"
+connected_to = "R514"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 113
+pin = "PC13"
+signal = "LCM_DATA17"
+port = "C"
+bit = 13
+mfp = 0x6
+group = "lcd"
+net = "PC13"
+direction = "bidir"
+connected_to = "R515"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 114
+pin = "PC14"
+signal = "LCM_DATA18"
+port = "C"
+bit = 14
+mfp = 0x6
+group = "lcd"
+net = "PC14"
+direction = "bidir"
+connected_to = "R516"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 115
+pin = "PC15"
+signal = "LCM_DATA19"
+port = "C"
+bit = 15
+mfp = 0x6
+group = "lcd"
+net = "PC15"
+direction = "bidir"
+connected_to = "R517"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 116
+pin = "PH12"
+signal = "LCM_DATA20"
+port = "H"
+bit = 12
+mfp = 0x6
+group = "lcd"
+net = "PH12"
+direction = "bidir"
+connected_to = "R518"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 117
+pin = "PH13"
+signal = "LCM_DATA21"
+port = "H"
+bit = 13
+mfp = 0x6
+group = "lcd"
+net = "PH13"
+direction = "bidir"
+connected_to = "R519"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 118
+pin = "PH14"
+signal = "LCM_DATA22"
+port = "H"
+bit = 14
+mfp = 0x6
+group = "lcd"
+net = "PH14"
+direction = "bidir"
+connected_to = "R520"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 119
+pin = "PH15"
+signal = "LCM_DATA23"
+port = "H"
+bit = 15
+mfp = 0x6
+group = "lcd"
+net = "PH15"
+direction = "bidir"
+connected_to = "R521"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 120
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 121
+pin = "VDDIO5"
+signal = "VDDIO5"
+group = "power"
+net = "VDD_QSPI0"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 122
+pin = "PD0"
+signal = "QSPI0_SS0"
+port = "D"
+bit = 0
+mfp = 0x5
+group = "qspi"
+net = "PD0"
+direction = "out"
+connected_to = "R255"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 123
+pin = "PD1"
+signal = "QSPI0_CLK"
+port = "D"
+bit = 1
+mfp = 0x5
+group = "qspi"
+net = "PD1"
+direction = "out"
+connected_to = "R64"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 124
+pin = "PD2"
+signal = "QSPI0_MOSI0"
+port = "D"
+bit = 2
+mfp = 0x5
+group = "qspi"
+net = "PD2"
+direction = "bidir"
+connected_to = "R257"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 125
+pin = "PD3"
+signal = "QSPI0_MISO0"
+port = "D"
+bit = 3
+mfp = 0x5
+group = "qspi"
+net = "PD3"
+direction = "bidir"
+connected_to = "R258"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 126
+pin = "PD4"
+signal = "QSPI0_MOSI1"
+port = "D"
+bit = 4
+mfp = 0x5
+group = "qspi"
+net = "PD4"
+direction = "bidir"
+connected_to = "R259"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 127
+pin = "PD5"
+signal = "QSPI0_MISO1"
+port = "D"
+bit = 5
+mfp = 0x5
+group = "qspi"
+net = "PD5"
+direction = "bidir"
+connected_to = "R260"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 128
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 129
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 130
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 131
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 132
+pin = "MVDD_DPHYPLL"
+signal = "MVDD_DPHYPLL"
+group = "power"
+net = "MVPLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 133
+pin = "MZQ_SDRAM"
+signal = "MZQ_SDRAM"
+group = "power"
+net = "MZQ_SDRAM"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 134
+pin = "MZQ_DDRPHY"
+signal = "MZQ_DDRPHY"
+group = "power"
+net = "MZQ_PHY"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 135
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 136
+pin = "MVREF"
+signal = "MVREF"
+group = "power"
+net = "MVREF"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 137
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 138
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 139
+pin = "MVDD_DPHYPLL"
+signal = "MVDD_DPHYPLL"
+group = "power"
+net = "MVPLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 140
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 141
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "MVDD"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 142
+pin = "PC0"
+signal = "SD0_CMD"
+port = "C"
+bit = 0
+mfp = 0x6
+group = "sd"
+net = "PC0"
+direction = "bidir"
+connected_to = "R433"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 143
+pin = "PC1"
+signal = "SD0_CLK"
+port = "C"
+bit = 1
+mfp = 0x6
+group = "sd"
+net = "PC1"
+direction = "out"
+connected_to = "R434"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 144
+pin = "PC2"
+signal = "SD0_DAT0"
+port = "C"
+bit = 2
+mfp = 0x6
+group = "sd"
+net = "PC2"
+direction = "bidir"
+connected_to = "R435"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 145
+pin = "PC3"
+signal = "SD0_DAT1"
+port = "C"
+bit = 3
+mfp = 0x6
+group = "sd"
+net = "PC3"
+direction = "bidir"
+connected_to = "R436"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 146
+pin = "PC4"
+signal = "SD0_DAT2"
+port = "C"
+bit = 4
+mfp = 0x6
+group = "sd"
+net = "PC4"
+direction = "bidir"
+connected_to = "R437"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 147
+pin = "PC5"
+signal = "SD0_DAT3"
+port = "C"
+bit = 5
+mfp = 0x6
+group = "sd"
+net = "PC5"
+direction = "bidir"
+connected_to = "R438"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 148
+pin = "VDDIO6"
+signal = "VDDIO6"
+group = "power"
+net = "VDDIO6_3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 149
+pin = "PC6"
+signal = "SD0_nCD"
+port = "C"
+bit = 6
+mfp = 0x6
+group = "sd"
+net = "PC6"
+direction = "in"
+connected_to = "R439"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS; Note: An external 10kΩ pull-down resistor is necessary on this pin when these PC.0~PC.5 pins (eMMC0_xxx) are used to connect with eMMC device and act as the booting source."
+confidence = "medium"
+
+[[pins]]
+physical_pin = 150
+pin = "PC7"
+signal = "SD0_WP"
+port = "C"
+bit = 7
+mfp = 0x6
+group = "sd"
+net = "PC7"
+direction = "in"
+connected_to = "R440"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 151
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 152
+pin = "PN0"
+signal = "PN0"
+port = "N"
+bit = 0
+mfp = 0x0
+group = "gpio"
+net = "PN0"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 153
+pin = "PN1"
+signal = "PN1"
+port = "N"
+bit = 1
+mfp = 0x0
+group = "gpio"
+net = "PN1"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 154
+pin = "PN2"
+signal = "CAN0_RXD"
+port = "N"
+bit = 2
+mfp = 0x3
+group = "can"
+net = "CAN0_RXD"
+direction = "in"
+connected_to = "U7(TLE9351VSJ)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 155
+pin = "PN3"
+signal = "CAN0_TXD"
+port = "N"
+bit = 3
+mfp = 0x3
+group = "can"
+net = "CAN0_TXD"
+direction = "out"
+connected_to = "U7(TLE9351VSJ)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 156
+pin = "PN4"
+signal = "PN4"
+port = "N"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = "PN4"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 157
+pin = "PN5"
+signal = "PN5"
+port = "N"
+bit = 5
+mfp = 0x0
+group = "gpio"
+net = "PN5"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 158
+pin = "VDDIO7"
+signal = "VDDIO7"
+group = "power"
+net = "VDDIO7_3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 159
+pin = "PN6"
+signal = "LED0"
+port = "N"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "LED0"
+direction = "out"
+connected_to = "LEDR1(0805 LED R (紅光) 高亮)"
+notes = "Red LED LEDR1 (net LED0); GPIO output; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 160
+pin = "PN7"
+signal = "LED1"
+port = "N"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "LED1"
+direction = "out"
+connected_to = "LEDG1(0805 LED G (綠光) 普)"
+notes = "Green LED LEDG1 (net LED1); GPIO output; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 161
+pin = "PN10"
+signal = "LED2"
+port = "N"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "LED2"
+direction = "out"
+connected_to = "LEDY1(0805 LED Y (黃光) 高亮)"
+notes = "Yellow LED LEDY1 (net LED2); GPIO output; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = 162
+pin = "PN11"
+signal = "SD_LP"
+port = "N"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "SD_LP"
+direction = "bidir"
+connected_to = "Q9(SI2302 (NMOS)), R73"
+notes = "SD load-switch control via Q9 (net SD_LP); GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 163
+pin = "PN12"
+signal = "UART6_nCTS"
+port = "N"
+bit = 12
+mfp = 0x2
+group = "uart"
+net = "UART6_NCTS"
+direction = "in"
+connected_to = "U20(SN75C3232EDR=AZRS1296P)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 164
+pin = "PN13"
+signal = "UART6_nRTS"
+port = "N"
+bit = 13
+mfp = 0x2
+group = "uart"
+net = "UART6_NRTS"
+direction = "out"
+connected_to = "R525, U20(SN75C3232EDR=AZRS1296P), U43(SN65HVD11DR)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 165
+pin = "PN14"
+signal = "UART6_RXD"
+port = "N"
+bit = 14
+mfp = 0x2
+group = "uart"
+net = "UART6_RXD"
+direction = "in"
+connected_to = "J63(HEADER3x1_2.54mm)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 166
+pin = "PN15"
+signal = "UART6_TXD"
+port = "N"
+bit = 15
+mfp = 0x2
+group = "uart"
+net = "UART6_TXD"
+direction = "out"
+connected_to = "U20(SN75C3232EDR=AZRS1296P), U43(SN65HVD11DR)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 167
+pin = "PK12"
+signal = "INT2"
+port = "K"
+bit = 12
+mfp = 0xD
+group = "eint"
+net = "INT2"
+direction = "bidir"
+connected_to = "R232"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 168
+pin = "AVDDL_PLL0"
+signal = "AVDDL_PLL0"
+group = "power"
+net = "AVDD12_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 169
+pin = "XT1_IN"
+signal = "XT1_IN"
+group = "dedicated"
+net = "XT1_IN"
+direction = "i"
+connected_to = "X2(X3225B 24MHz SMD), C70, R23"
+confidence = "high"
+
+[[pins]]
+physical_pin = 170
+pin = "XT1_OUT"
+signal = "XT1_OUT"
+group = "dedicated"
+net = "XT1_OUT"
+direction = "o"
+connected_to = "C71, X2(X3225B 24MHz SMD), R23"
+confidence = "high"
+
+[[pins]]
+physical_pin = 171
+pin = "VDDIO10"
+signal = "VDDIO10"
+group = "power"
+net = "VDDIO10_VDD3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 172
+pin = "AVDDL_PLL1"
+signal = "AVDDL_PLL1"
+group = "power"
+net = "AVDD12_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 173
+pin = "VDD_PLL1"
+signal = "VDD_PLL1"
+group = "power"
+net = "AVDD12_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 174
+pin = "AVDDH_PLL2"
+signal = "AVDDH_PLL2"
+group = "power"
+net = "AVDD33_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 175
+pin = "PE0"
+signal = "RMII0_MDC"
+port = "E"
+bit = 0
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_MDC"
+direction = "out"
+connected_to = "U16(RTL8201FI-VC)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 176
+pin = "PE1"
+signal = "RMII0_MDIO"
+port = "E"
+bit = 1
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_MDIO"
+direction = "bidir"
+connected_to = "U16(RTL8201FI-VC), R117"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 177
+pin = "PE2"
+signal = "RMII0_TXEN"
+port = "E"
+bit = 2
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_TXEN"
+direction = "out"
+connected_to = "U16(RTL8201FI-VC)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 178
+pin = "PE3"
+signal = "RMII0_TXD0"
+port = "E"
+bit = 3
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_TXD0"
+direction = "out"
+connected_to = "U16(RTL8201FI-VC)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 179
+pin = "VDDIO8"
+signal = "VDDIO8"
+group = "power"
+net = "VDDIO8_3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 180
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 181
+pin = "PE4"
+signal = "RMII0_TXD1"
+port = "E"
+bit = 4
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_TXD1"
+direction = "out"
+connected_to = "U16(RTL8201FI-VC)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 182
+pin = "PE5"
+signal = "RMII0_REFCLK"
+port = "E"
+bit = 5
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_REFCLK"
+direction = "bidir"
+connected_to = "C164, R129"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 183
+pin = "PE6"
+signal = "RMII0_CRSDV"
+port = "E"
+bit = 6
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_CRSDV"
+direction = "in"
+connected_to = "U16(RTL8201FI-VC)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 184
+pin = "PE7"
+signal = "RMII0_RXD0"
+port = "E"
+bit = 7
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_RXD0"
+direction = "in"
+connected_to = "U16(RTL8201FI-VC)"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 185
+pin = "PE8"
+signal = "RMII0_RXD1"
+port = "E"
+bit = 8
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_RXD1"
+direction = "in"
+connected_to = "U16(RTL8201FI-VC), R128"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 186
+pin = "PE9"
+signal = "RMII0_RXERR"
+port = "E"
+bit = 9
+mfp = 0x9
+group = "ethernet"
+net = "RMII0_RXERR"
+direction = "in"
+connected_to = "U16(RTL8201FI-VC), R112"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 187
+pin = "PE10"
+signal = "PE10"
+port = "E"
+bit = 10
+mfp = 0x0
+group = "gpio"
+net = "PE10"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 188
+pin = "PE11"
+signal = "PE11"
+port = "E"
+bit = 11
+mfp = 0x0
+group = "gpio"
+net = "PE11"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 189
+pin = "PE12"
+signal = "PE12"
+port = "E"
+bit = 12
+mfp = 0x0
+group = "gpio"
+net = "PE12"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 190
+pin = "PE13"
+signal = "PE13"
+port = "E"
+bit = 13
+mfp = 0x0
+group = "gpio"
+net = "PE13"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 191
+pin = "VDDIO9"
+signal = "VDDIO9"
+group = "power"
+net = "VDDIO9_3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 192
+pin = "PF0"
+signal = "LCM_CS"
+port = "F"
+bit = 0
+mfp = 0x0
+group = "gpio"
+net = "LCM_CS_R"
+direction = "out"
+connected_to = "R240"
+notes = "LCD chip-select via R240 (net LCM_CS_R); GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 193
+pin = "PF1"
+signal = "LCM_RST"
+port = "F"
+bit = 1
+mfp = 0x0
+group = "gpio"
+net = "LCM_RST_R"
+direction = "out"
+connected_to = "R534"
+notes = "LCD reset via R534 (net LCM_RST_R); GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 194
+pin = "PF2"
+signal = "PF2"
+port = "F"
+bit = 2
+mfp = 0x0
+group = "gpio"
+net = "PF2"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 195
+pin = "PF3"
+signal = "PF3"
+port = "F"
+bit = 3
+mfp = 0x0
+group = "gpio"
+net = "PF3"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 196
+pin = "PF4"
+signal = "PF4"
+port = "F"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = "PF4"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 197
+pin = "PF5"
+signal = "PF5"
+port = "F"
+bit = 5
+mfp = 0x0
+group = "gpio"
+net = "PF5"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 198
+pin = "PF6"
+signal = "PF6"
+port = "F"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "PF6"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 199
+pin = "PF7"
+signal = "PF7"
+port = "F"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "PF7"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 200
+pin = "PF8"
+signal = "PF8"
+port = "F"
+bit = 8
+mfp = 0x0
+group = "gpio"
+net = "PF8"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 201
+pin = "PF9"
+signal = "PF9"
+port = "F"
+bit = 9
+mfp = 0x0
+group = "gpio"
+net = "PF9"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 202
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 203
+pin = "AVDD_ADC0"
+signal = "AVDD_ADC0"
+group = "power"
+net = "AVDD_3V3"
+direction = "power"
+notes = "Note: When this pin be chosen as ADC0_CH0 pinout function, it has another function which is the"
+confidence = "high"
+
+[[pins]]
+physical_pin = 204
+pin = "PB8"
+signal = "PB8"
+port = "B"
+bit = 8
+mfp = 0x0
+group = "gpio"
+net = "PB8"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned; reference voltage (VREF) input of ADC0 by setting the control register REFSEL (ADC_CONF[7:6]) to 2’b00. In this case, it needs to provide a reference voltage for ADC0 on this pin and the ADC0 channel 0 analog input function will be disabled."
+confidence = "medium"
+
+[[pins]]
+physical_pin = 205
+pin = "PB9"
+signal = "PB9"
+port = "B"
+bit = 9
+mfp = 0x0
+group = "gpio"
+net = "PB9"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Routed only to header CON35(HEADER 20x2 (2.54mm, male)); no fixed board function, GPIO; source: unassigned"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 206
+pin = "PB10"
+signal = "ADC0_CH2"
+port = "B"
+bit = 10
+mfp = 0x8
+group = "adc"
+net = "PB10"
+direction = "bidir"
+connected_to = "CON35(HEADER 20x2 (2.54mm, male))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = 207
+pin = "PB11"
+signal = "ADC0_CH3"
+port = "B"
+bit = 11
+mfp = 0x8
+group = "adc"
+net = "ADC0_CH3"
+direction = "bidir"
+connected_to = "R231"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 208
+pin = "AVDD_ADC0"
+signal = "AVDD_ADC0"
+group = "power"
+net = "AVDD_3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 209
+pin = "AVSS"
+signal = "AVSS"
+group = "power"
+net = "AVSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 210
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 211
+pin = "PB12"
+signal = "ADC0_CH4"
+port = "B"
+bit = 12
+mfp = 0x8
+group = "adc"
+net = "ADC0_CH4"
+direction = "bidir"
+connected_to = "R535"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 212
+pin = "PB13"
+signal = "ADC0_CH5"
+port = "B"
+bit = 13
+mfp = 0x8
+group = "adc"
+net = "ADC0_CH5"
+direction = "bidir"
+connected_to = "R537"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 213
+pin = "PB14"
+signal = "ADC0_CH6"
+port = "B"
+bit = 14
+mfp = 0x8
+group = "adc"
+net = "ADC0_CH6"
+direction = "bidir"
+connected_to = "R536"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 214
+pin = "PB15"
+signal = "ADC0_CH7"
+port = "B"
+bit = 15
+mfp = 0x8
+group = "adc"
+net = "ADC0_CH7"
+direction = "bidir"
+connected_to = "R526"
+notes = "source: net name"
+confidence = "high"
+
+[[pins]]
+physical_pin = 215
+pin = "VDDIO0"
+signal = "VDDIO0"
+group = "power"
+net = "VDDIO0_3V3"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = 216
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD_CORE"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "EPAD"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+notes = "Note: When soldering SMD, please make sure the EPAD on the bottom of LQFP-EP 216-Pin package is tightly soldered to the ground of the PCB."
+confidence = "high"

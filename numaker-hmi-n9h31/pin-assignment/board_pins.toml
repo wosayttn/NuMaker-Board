@@ -1,0 +1,1548 @@
+# NuMaker-HMI-N9H31 pin assignment: single source of truth.
+# Physical pin/net: schematic sheet 4 (N9H31K51IFC, LQFP128).
+# Board function: schematic sheet 2 (GPIO List).
+# MFP nibble values cross-checked with OpenNuvoton/N9H31_NonOS BSP samples
+# and RT-Thread nk-n9h30 nu_pin_init.c:
+#   0x0=GPIO 0x1=RMII 0x2=LCD 0x6=SD0 0x7=USB 0x8=I2C/I2S 0x9=UART
+#   0xB=SPI 0xC=CAN 0xD=PWM
+# Regenerate code/tables with: python3 gen_pins.py board_pins.toml --format all
+
+[board]
+name = "NuMaker-HMI-N9H31"
+mcu = "N9H31K51IFC"
+package = "LQFP128"
+schematic = "NUMAKER-HMI-N9H31_V11.pdf"
+revision = "1.1"
+
+[[pins]]
+physical_pin = 1
+pin = "USB0_ID"
+signal = "USB0_ID"
+direction = "in"
+connected_to = "USB0 Type-C CC/ID (sheet 10)"
+notes = "Dedicated USB pin, no MFP"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 2
+pin = "PG1"
+signal = "I2C0_SDA"
+port = "G"
+bit = 1
+mfp = 0x8
+group = "i2c"
+direction = "bidir"
+connected_to = "NAU88C22 codec / LCD touch (sheets 7, 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 3
+pin = "PG0"
+signal = "I2C0_SCL"
+port = "G"
+bit = 0
+mfp = 0x8
+group = "i2c"
+direction = "out"
+connected_to = "NAU88C22 codec / LCD touch (sheets 7, 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 4
+pin = "PG14"
+signal = "I2S_LRCK"
+port = "G"
+bit = 14
+mfp = 0x8
+group = "i2s"
+direction = "out"
+connected_to = "NAU88C22 (sheet 7)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 5
+pin = "PG13"
+signal = "I2S_BCLK"
+port = "G"
+bit = 13
+mfp = 0x8
+group = "i2s"
+direction = "out"
+connected_to = "NAU88C22 (sheet 7)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 6
+pin = "PG12"
+signal = "I2S_DI"
+port = "G"
+bit = 12
+mfp = 0x8
+group = "i2s"
+direction = "in"
+connected_to = "NAU88C22 (sheet 7)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 7
+pin = "PG11"
+signal = "I2S_DO"
+port = "G"
+bit = 11
+mfp = 0x8
+group = "i2s"
+direction = "out"
+connected_to = "NAU88C22 (sheet 7)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 8
+pin = "PG10"
+signal = "I2S_MCLK"
+port = "G"
+bit = 10
+mfp = 0x8
+group = "i2s"
+direction = "out"
+connected_to = "NAU88C22 (sheet 7)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 9
+pin = "VDD33"
+signal = "VDD33"
+notes = "3.3V IO supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 10
+pin = "VDD12"
+signal = "VDD12"
+notes = "1.2V core supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 11
+pin = "MVDD"
+signal = "VDD18"
+net = "VDD18"
+notes = "DDR IO supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 12
+pin = "MVDD"
+signal = "VDD18"
+net = "VDD18"
+notes = "DDR IO supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 13
+pin = "VDD12"
+signal = "VDD12"
+notes = "1.2V core supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 14
+pin = "PG9"
+signal = "LCD_DEN"
+port = "G"
+bit = 9
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 15
+pin = "PG8"
+signal = "LCD_VSYNC"
+port = "G"
+bit = 8
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 16
+pin = "PG7"
+signal = "LCD_HSYNC"
+port = "G"
+bit = 7
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 17
+pin = "PG6"
+signal = "LCD_CLK"
+port = "G"
+bit = 6
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 18
+pin = "PD15"
+signal = "LCD_DATA23"
+port = "D"
+bit = 15
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 19
+pin = "PD14"
+signal = "LCD_DATA22"
+port = "D"
+bit = 14
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 20
+pin = "PD13"
+signal = "LCD_DATA21"
+port = "D"
+bit = 13
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 21
+pin = "PD12"
+signal = "LCD_DATA20"
+port = "D"
+bit = 12
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 22
+pin = "PD11"
+signal = "LCD_DATA19"
+port = "D"
+bit = 11
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 23
+pin = "PD10"
+signal = "LCD_DATA18"
+port = "D"
+bit = 10
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 24
+pin = "PD9"
+signal = "LCD_DATA17"
+port = "D"
+bit = 9
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 25
+pin = "PD8"
+signal = "LCD_DATA16"
+port = "D"
+bit = 8
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 26
+pin = "PA15"
+signal = "LCD_DATA15"
+port = "A"
+bit = 15
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 27
+pin = "PA14"
+signal = "LCD_DATA14"
+port = "A"
+bit = 14
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 28
+pin = "PA13"
+signal = "LCD_DATA13"
+port = "A"
+bit = 13
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 29
+pin = "PA12"
+signal = "LCD_DATA12"
+port = "A"
+bit = 12
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 30
+pin = "PA11"
+signal = "LCD_DATA11"
+port = "A"
+bit = 11
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 31
+pin = "PA10"
+signal = "LCD_DATA10"
+port = "A"
+bit = 10
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 32
+pin = "VDD33"
+signal = "VDD33"
+notes = "3.3V IO supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 33
+pin = "PA9"
+signal = "LCD_DATA9"
+port = "A"
+bit = 9
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet9 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 34
+pin = "PA8"
+signal = "LCD_DATA8"
+port = "A"
+bit = 8
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet8 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 35
+pin = "PA7"
+signal = "LCD_DATA7"
+port = "A"
+bit = 7
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet7 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 36
+pin = "PA6"
+signal = "LCD_DATA6"
+port = "A"
+bit = 6
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet6 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 37
+pin = "PA5"
+signal = "LCD_DATA5"
+port = "A"
+bit = 5
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet5 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 38
+pin = "PA4"
+signal = "LCD_DATA4"
+port = "A"
+bit = 4
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet4 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 39
+pin = "PA3"
+signal = "LCD_DATA3"
+port = "A"
+bit = 3
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet3 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 40
+pin = "PA2"
+signal = "LCD_DATA2"
+port = "A"
+bit = 2
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet2 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 41
+pin = "PA1"
+signal = "LCD_DATA1"
+port = "A"
+bit = 1
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet1 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 42
+pin = "PA0"
+signal = "LCD_DATA0"
+port = "A"
+bit = 0
+mfp = 0x2
+group = "vpost"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Power-on strap PwrOnSet0 sampled at reset (sheet 5); LCD function after boot"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 43
+pin = "ADC6"
+signal = "TP_XM"
+direction = "analog"
+connected_to = "Resistive touch panel (sheet 11)"
+notes = "Analog ADC input, no MFP"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 44
+pin = "ADC4"
+signal = "TP_YM"
+direction = "analog"
+connected_to = "Resistive touch panel (sheet 11)"
+notes = "Analog ADC input, no MFP"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 45
+pin = "AVDD"
+signal = "ADC_VDD33"
+net = "ADC_VDD33"
+notes = "ADC analog supply via R16 0 ohm from VDD33"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 46
+pin = "ADC7"
+signal = "TP_XP"
+direction = "analog"
+connected_to = "Resistive touch panel (sheet 11)"
+notes = "Analog ADC input, no MFP"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 47
+pin = "ADC5"
+signal = "TP_YP"
+direction = "analog"
+connected_to = "Resistive touch panel (sheet 11)"
+notes = "Analog ADC input, no MFP"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 48
+pin = "RTC_VDD"
+signal = "RTC_VDD33"
+net = "RTC_VDD33"
+notes = "RTC supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 49
+pin = "RTCXi"
+signal = "RTC_XI"
+net = "RTC_XI"
+direction = "in"
+connected_to = "32.768kHz crystal (sheet 5)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 50
+pin = "RTCXo"
+signal = "RTC_XO"
+net = "RTC_XO"
+direction = "out"
+connected_to = "32.768kHz crystal (sheet 5)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 51
+pin = "VDD12"
+signal = "VDD12"
+notes = "1.2V core supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 52
+pin = "PI1"
+signal = "LCD_INT"
+port = "I"
+bit = 1
+mfp = 0x0
+group = "gpio"
+direction = "in"
+connected_to = "LCD touch interrupt TOUCH_INT (sheet 11)"
+notes = "GPIO input; alt function Int6 (MFP 0xF) if EINT is wanted"
+source_page = 4
+confidence = "medium"
+
+[[pins]]
+physical_pin = 53
+pin = "PI3"
+signal = "CAN0_RXD"
+port = "I"
+bit = 3
+mfp = 0xC
+group = "can"
+direction = "in"
+connected_to = "SN65HVD230 CAN transceiver (sheet 8)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 54
+pin = "PI4"
+signal = "CAN0_TXD"
+port = "I"
+bit = 4
+mfp = 0xC
+group = "can"
+direction = "out"
+connected_to = "SN65HVD230 CAN transceiver (sheet 8)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 55
+pin = "PI5"
+signal = "UART1_TXD"
+port = "I"
+bit = 5
+mfp = 0x9
+group = "uart"
+direction = "out"
+connected_to = "RS232/RS485 port 1 (sheet 9)"
+notes = "GPIO List: RS232_1_TXD / RS485_1_TXD; symbol name lists SD1CMD, MFP 0x9 selects UART1 (BSP UART sample)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 56
+pin = "PI6"
+signal = "UART1_RXD"
+port = "I"
+bit = 6
+mfp = 0x9
+group = "uart"
+direction = "in"
+connected_to = "RS232/RS485 port 1 (sheet 9)"
+notes = "GPIO List: RS232_1_RXD / RS485_1_RXD"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 57
+pin = "PI7"
+signal = "UART1_RTS"
+port = "I"
+bit = 7
+mfp = 0x9
+group = "uart"
+direction = "out"
+connected_to = "RS232/RS485 port 1 (sheet 9)"
+notes = "GPIO List: RS232_1_RTS / RS485_1_/RE (RS485 direction control)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 58
+pin = "PI8"
+signal = "UART1_CTS"
+port = "I"
+bit = 8
+mfp = 0x9
+group = "uart"
+direction = "in"
+connected_to = "RS232 port 1 (sheet 9)"
+notes = "GPIO List: RS232_1_CTS"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 59
+pin = "PI9"
+signal = "KEY1"
+port = "I"
+bit = 9
+mfp = 0x0
+group = "gpio"
+direction = "in"
+connected_to = "Key switch (sheet 8)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 60
+pin = "PI10"
+signal = "LED1"
+port = "I"
+bit = 10
+mfp = 0x0
+group = "gpio"
+direction = "out"
+connected_to = "LED (sheet 8)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 61
+pin = "PI11"
+signal = "LCD_RST"
+port = "I"
+bit = 11
+mfp = 0x0
+group = "gpio"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 62
+pin = "PI12"
+signal = "UART8_TXD"
+port = "I"
+bit = 12
+mfp = 0x9
+group = "uart"
+direction = "out"
+connected_to = "RS232/RS485 port 8 (sheet 9)"
+notes = "GPIO List: RS232_8_TXD"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 63
+pin = "PI13"
+signal = "UART8_RXD"
+port = "I"
+bit = 13
+mfp = 0x9
+group = "uart"
+direction = "in"
+connected_to = "RS232/RS485 port 8 (sheet 9)"
+notes = "GPIO List: RS232_8_RXD"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 64
+pin = "VSS"
+signal = "VSS"
+notes = "Ground"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 65
+pin = "PI14"
+signal = "UART8_RTS"
+port = "I"
+bit = 14
+mfp = 0x9
+group = "uart"
+direction = "out"
+connected_to = "RS232/RS485 port 8 (sheet 9)"
+notes = "GPIO List: RS232_8_RTS"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 66
+pin = "PI15"
+signal = "UART8_CTS"
+port = "I"
+bit = 15
+mfp = 0x9
+group = "uart"
+direction = "in"
+connected_to = "RS232 port 8 (sheet 9)"
+notes = "GPIO List: RS232_8_CTS"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 67
+pin = "VDD33"
+signal = "VDD33"
+notes = "3.3V IO supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 68
+pin = "PB6"
+signal = "SPI0_SS0"
+port = "B"
+bit = 6
+mfp = 0xB
+group = "spi"
+direction = "out"
+connected_to = "W25Q256 SPI flash CS (sheet 6)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 69
+pin = "PB7"
+signal = "SPI0_CLK"
+port = "B"
+bit = 7
+mfp = 0xB
+group = "spi"
+direction = "out"
+connected_to = "W25Q256 SPI flash CLK (sheet 6)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 70
+pin = "PB8"
+signal = "SPI0_DO"
+port = "B"
+bit = 8
+mfp = 0xB
+group = "spi"
+direction = "out"
+connected_to = "W25Q256 SPI flash DI/DATA0 (sheet 6)"
+notes = "GPIO List: SPI0_DO(DATA0)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 71
+pin = "PB9"
+signal = "SPI0_DI"
+port = "B"
+bit = 9
+mfp = 0xB
+group = "spi"
+direction = "in"
+connected_to = "W25Q256 SPI flash DO/DATA1 (sheet 6)"
+notes = "GPIO List: SPI0_DI(DATA1)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 72
+pin = "PB10"
+signal = "SPI0_DATA2"
+port = "B"
+bit = 10
+mfp = 0xB
+group = "spi"
+direction = "bidir"
+connected_to = "W25Q256 SPI flash WP/DATA2 (sheet 6)"
+notes = "Quad mode DATA2; symbol also lists UR10Tx"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 73
+pin = "PB11"
+signal = "SPI0_DATA3"
+port = "B"
+bit = 11
+mfp = 0xB
+group = "spi"
+direction = "bidir"
+connected_to = "W25Q256 SPI flash HOLD/DATA3 (sheet 6)"
+notes = "Quad mode DATA3; symbol also lists UR10Rx"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 74
+pin = "PB12"
+signal = "UART10_TXD"
+port = "B"
+bit = 12
+mfp = 0x9
+group = "uart"
+direction = "out"
+connected_to = "Extend port (sheet 8)"
+notes = "GPIO List: RS232_10_TXD; symbol also lists SPI1CS0"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 75
+pin = "PB13"
+signal = "UART10_RXD"
+port = "B"
+bit = 13
+mfp = 0x9
+group = "uart"
+direction = "in"
+connected_to = "Extend port (sheet 8)"
+notes = "GPIO List: RS232_10_RXD; symbol also lists SPI1Clk"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 76
+pin = "PJ3"
+signal = "JTAG_TDO"
+direction = "out"
+connected_to = "ICE/JTAG header (sheet 5)"
+notes = "CON2 pin 11; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 77
+pin = "PJ0"
+signal = "JTAG_TCK"
+direction = "in"
+connected_to = "ICE/JTAG header (sheet 5)"
+notes = "CON2 pin 7; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 78
+pin = "PJ1"
+signal = "JTAG_TMS"
+direction = "in"
+connected_to = "ICE/JTAG header (sheet 5)"
+notes = "CON2 pin 5; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 79
+pin = "PJ2"
+signal = "JTAG_TDI"
+direction = "in"
+connected_to = "ICE/JTAG header (sheet 5)"
+notes = "CON2 pin 3; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 80
+pin = "PJ4"
+signal = "JTAG_NTRST"
+direction = "in"
+connected_to = "ICE/JTAG header (sheet 5)"
+notes = "CON2 pin 1; SW1 S4 OFF=JTAG / ON=PJ[4:0] GPIO (PwrOnSet strap); TRM SYS_GPJ_MFPL 0xF=JTAG, reset depends on PwrOnSet, no MFP write generated"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 81
+pin = "nRESET"
+signal = "nRST"
+net = "nRST"
+direction = "in"
+connected_to = "Reset circuit (sheet 5)"
+notes = "Symbol: nRESET/WDT_nRST"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 82
+pin = "VDD12"
+signal = "VDD12"
+notes = "1.2V core supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 83
+pin = "MVDD"
+signal = "VDD18"
+net = "VDD18"
+notes = "DDR IO supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 84
+pin = "MVDD"
+signal = "VDD18"
+net = "VDD18"
+notes = "DDR IO supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 85
+pin = "VDD33"
+signal = "VDD33"
+notes = "3.3V IO supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 86
+pin = "PD0"
+signal = "SD0_CMD"
+port = "D"
+bit = 0
+mfp = 0x6
+group = "sdh"
+direction = "bidir"
+connected_to = "SD card slot (sheet 6)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 87
+pin = "PD1"
+signal = "SD0_CLK"
+port = "D"
+bit = 1
+mfp = 0x6
+group = "sdh"
+direction = "out"
+connected_to = "SD card slot (sheet 6)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 88
+pin = "PD2"
+signal = "SD0_DATA0"
+port = "D"
+bit = 2
+mfp = 0x6
+group = "sdh"
+direction = "bidir"
+connected_to = "SD card slot (sheet 6)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 89
+pin = "PD3"
+signal = "SD0_DATA1"
+port = "D"
+bit = 3
+mfp = 0x6
+group = "sdh"
+direction = "bidir"
+connected_to = "SD card slot (sheet 6)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 90
+pin = "PD4"
+signal = "SD0_DATA2"
+port = "D"
+bit = 4
+mfp = 0x6
+group = "sdh"
+direction = "bidir"
+connected_to = "SD card slot (sheet 6)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 91
+pin = "PD5"
+signal = "SD0_DATA3"
+port = "D"
+bit = 5
+mfp = 0x6
+group = "sdh"
+direction = "bidir"
+connected_to = "SD card slot (sheet 6)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 92
+pin = "PD6"
+signal = "SD0_CD"
+port = "D"
+bit = 6
+mfp = 0x6
+group = "sdh"
+direction = "in"
+connected_to = "SD card slot card-detect (sheet 6)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 93
+pin = "PD7"
+signal = "LCD_CS"
+port = "D"
+bit = 7
+mfp = 0x0
+group = "gpio"
+direction = "out"
+connected_to = "LCD connector (sheet 11)"
+notes = "Symbol alt function is SD0PWR; board uses GPIO LCD_CS, so PD7 must stay MFP 0 (BSP SD sample sets PD0-7=0x6, do not copy blindly)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 94
+pin = "PLL_VDD12"
+signal = "VDD12"
+net = "VDD12"
+notes = "PLL supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 95
+pin = "PLL_VSS"
+signal = "VSS"
+net = "VSS"
+notes = "PLL ground"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 96
+pin = "PH3"
+signal = "BUZZER"
+port = "H"
+bit = 3
+mfp = 0xD
+group = "pwm"
+direction = "out"
+connected_to = "Buzzer BZ1 via Q1 S8550 PNP + R18 10K (sheet 4)"
+notes = "PWM3 output; GPIO toggling (MFP 0) also possible"
+source_page = 4
+confidence = "medium"
+
+[[pins]]
+physical_pin = 97
+pin = "PH2"
+signal = "LCD_PWM"
+port = "H"
+bit = 2
+mfp = 0xD
+group = "pwm"
+direction = "out"
+connected_to = "LCD backlight (sheet 11)"
+notes = "PWM2 output; N9H31 ST70 LCD sample drives PH2 as GPIO instead"
+source_page = 4
+confidence = "medium"
+
+[[pins]]
+physical_pin = 98
+pin = "PE13"
+signal = "UART3_RXD"
+port = "E"
+bit = 13
+mfp = 0xA
+group = "uart"
+direction = "in"
+connected_to = "Extend port (sheet 8)"
+notes = "GPIO List: RS232_3_RXD; TRM: PE13 1001=UR8_CTS, 1010=UR3_RXD (UART3 is 0xA here, not 0x9)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 99
+pin = "PE12"
+signal = "UART3_TXD"
+port = "E"
+bit = 12
+mfp = 0xA
+group = "uart"
+direction = "out"
+connected_to = "Extend port (sheet 8)"
+notes = "GPIO List: RS232_3_TXD; TRM: PE12 1001=UR8_RTS, 1010=UR3_TXD (UART3 is 0xA here, not 0x9)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 100
+pin = "PE1"
+signal = "UART0_RXD"
+port = "E"
+bit = 1
+mfp = 0x9
+group = "uart"
+direction = "in"
+connected_to = "Debug UART / USB VCOM (sheet 5)"
+notes = "GPIO List: RS232_0_RXD"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 101
+pin = "PE0"
+signal = "UART0_TXD"
+port = "E"
+bit = 0
+mfp = 0x9
+group = "uart"
+direction = "out"
+connected_to = "Debug UART / USB VCOM (sheet 5)"
+notes = "GPIO List: RS232_0_TXD"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 102
+pin = "VDD33"
+signal = "VDD33"
+notes = "3.3V IO supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 103
+pin = "MainXi"
+signal = "12M_XI"
+net = "12M_XI"
+direction = "in"
+connected_to = "12MHz crystal (sheet 5)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 104
+pin = "MainXo"
+signal = "12M_XO"
+net = "12M_XO"
+direction = "out"
+connected_to = "12MHz crystal (sheet 5)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 105
+pin = "PF9"
+signal = "RMII0_RXERR"
+port = "F"
+bit = 9
+mfp = 0x1
+group = "emac"
+direction = "in"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 106
+pin = "PF8"
+signal = "RMII0_CRSDV"
+port = "F"
+bit = 8
+mfp = 0x1
+group = "emac"
+direction = "in"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 107
+pin = "PF7"
+signal = "RMII0_RX1"
+port = "F"
+bit = 7
+mfp = 0x1
+group = "emac"
+direction = "in"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 108
+pin = "PF6"
+signal = "RMII0_RX0"
+port = "F"
+bit = 6
+mfp = 0x1
+group = "emac"
+direction = "in"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 109
+pin = "PF5"
+signal = "RMII0_REFCLK"
+port = "F"
+bit = 5
+mfp = 0x1
+group = "emac"
+direction = "in"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 110
+pin = "PF4"
+signal = "RMII0_TXEN"
+port = "F"
+bit = 4
+mfp = 0x1
+group = "emac"
+direction = "out"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 111
+pin = "PF3"
+signal = "RMII0_TX1"
+port = "F"
+bit = 3
+mfp = 0x1
+group = "emac"
+direction = "out"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 112
+pin = "PF2"
+signal = "RMII0_TX0"
+port = "F"
+bit = 2
+mfp = 0x1
+group = "emac"
+direction = "out"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 113
+pin = "PF1"
+signal = "RMII0_MDIO"
+port = "F"
+bit = 1
+mfp = 0x1
+group = "emac"
+direction = "bidir"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 114
+pin = "PF0"
+signal = "RMII0_MDC"
+port = "F"
+bit = 0
+mfp = 0x1
+group = "emac"
+direction = "out"
+connected_to = "IP101GR Ethernet PHY (sheet 12)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 115
+pin = "PH1"
+signal = "KEY2"
+port = "H"
+bit = 1
+mfp = 0x0
+group = "gpio"
+direction = "in"
+connected_to = "Key switch (sheet 8)"
+notes = "GPIO input; alt function USBOC/Int1 (MFP 0xF) if EINT is wanted"
+source_page = 4
+confidence = "medium"
+
+[[pins]]
+physical_pin = 116
+pin = "PH0"
+signal = "USB0_VBUSVLD"
+port = "H"
+bit = 0
+mfp = 0x7
+group = "usbd"
+direction = "in"
+connected_to = "USB0 VBUS detect (sheet 10)"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 117
+pin = "PF10"
+signal = "LED2"
+port = "F"
+bit = 10
+mfp = 0x0
+group = "gpio"
+direction = "out"
+connected_to = "LED (sheet 8)"
+notes = "Symbol alt function is USBPWREn/WDT_nRst; board uses GPIO LED2, keep MFP 0"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 118
+pin = "USBPLL1_VDD"
+signal = "VDD12"
+net = "VDD12"
+notes = "USB1 PLL supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 119
+pin = "USB1_DM"
+signal = "USB1_DM"
+direction = "bidir"
+connected_to = "USB1 host port (sheet 10)"
+notes = "Dedicated USB pin, no MFP"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 120
+pin = "USB1_DP"
+signal = "USB1_DP"
+direction = "bidir"
+connected_to = "USB1 host port (sheet 10)"
+notes = "Dedicated USB pin, no MFP"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 121
+pin = "USB1_VDD"
+signal = "USB_VDD33"
+net = "USB_VDD33"
+notes = "USB1 PHY supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 122
+pin = "USB1_Rext"
+signal = "USB1_REXT"
+direction = "analog"
+connected_to = "12.1K resistor to VSS (sheet 4)"
+notes = "USB PHY reference resistor"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 123
+pin = "USBPLL0_VDD"
+signal = "VDD12"
+net = "VDD12"
+notes = "USB0 PLL supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 124
+pin = "USB0_DM"
+signal = "USB0_DM"
+direction = "bidir"
+connected_to = "USB0 device port (sheet 10)"
+notes = "Dedicated USB pin, no MFP"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 125
+pin = "USB0_DP"
+signal = "USB0_DP"
+direction = "bidir"
+connected_to = "USB0 device port (sheet 10)"
+notes = "Dedicated USB pin, no MFP"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 126
+pin = "USB0_VDD"
+signal = "USB_VDD33"
+net = "USB_VDD33"
+notes = "USB0 PHY supply"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 127
+pin = "USB0_Rext"
+signal = "USB0_REXT"
+direction = "analog"
+connected_to = "12.1K resistor to VSS (sheet 4)"
+notes = "USB PHY reference resistor"
+source_page = 4
+confidence = "high"
+
+[[pins]]
+physical_pin = 128
+pin = "VSS"
+signal = "VSS"
+notes = "Ground"
+source_page = 4
+confidence = "high"

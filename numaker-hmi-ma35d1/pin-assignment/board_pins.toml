@@ -1,0 +1,3883 @@
+# NuMaker-HMI-MA35D1-S1 pin assignment: MA35D16A887C (BGA312) on NuMaker-SOM-MA35D16A81 V2.2,
+# with signals traced through SOM P1/P2 to NuMaker-BASE-MA35D1B1 V2.1 where determinable.
+# Ball map: MA35D1 Datasheet Rev1.07 section 4.2.2 (BGA 312-Ball Pinout Function Table),
+# cross-checked against SOM ibom U1 pad grid (row letter by x, column by y; 256/312 nets
+# exactly equal the datasheet pin name, remainder are power/generic net names).
+# MFP nibble values: Linux mainline drivers/pinctrl/nuvoton/pinctrl-ma35d1.c (SYS_GPx_MFPL/MFPH).
+# Board function: SOM/base ibom net tracing + UM Rev1.09 + vendor DTS ma35d1-som-256m.dts /
+# ma35d1-hmi-512m.dts pinctrl groups (OpenNuvoton MA35D1_linux-5.10.y). DTS EBI groups are
+# alternative groups; fitted-resistor tracing on the base board takes precedence (see notes).
+# confidence: high = net name / UM / datasheet; medium = vendor DTS or tracing inference;
+# low = weak inference. Not verified on hardware.
+
+[board]
+name = "NuMaker-HMI-MA35D1-S1 (SOM-MA35D16A81 V2.2 + BASE-MA35D1B1 V2.1)"
+mcu = "MA35D16A887C"
+package = "BGA312"
+
+[[pins]]
+physical_pin = "A1"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "A2"
+pin = "PB9"
+signal = "I2C2_SCL"
+port = "B"
+bit = 9
+mfp = 0x4
+group = "i2c"
+net = "PB9"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R191(NC), R312"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A3"
+pin = "EADC0_CH6"
+signal = "EADC0_CH6"
+group = "analog"
+net = "EADC0_CH6"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R64"
+confidence = "high"
+
+[[pins]]
+physical_pin = "A4"
+pin = "EADC0_CH2"
+signal = "EADC0_CH2"
+group = "analog"
+net = "EADC0_CH2"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R63"
+confidence = "high"
+
+[[pins]]
+physical_pin = "A5"
+pin = "PF11"
+signal = "RGMII1_TXCLK"
+port = "F"
+bit = 11
+mfp = 0x8
+group = "ethernet"
+net = "PF11"
+direction = "bidir"
+connected_to = "U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A6"
+pin = "PF5"
+signal = "RGMII1_RXCLK"
+port = "F"
+bit = 5
+mfp = 0x8
+group = "ethernet"
+net = "PF5"
+direction = "bidir"
+connected_to = "R44, U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A7"
+pin = "PF6"
+signal = "RGMII1_RXCTL"
+port = "F"
+bit = 6
+mfp = 0x8
+group = "ethernet"
+net = "PF6"
+direction = "bidir"
+connected_to = "R45, U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A8"
+pin = "PF1"
+signal = "RGMII1_MDIO"
+port = "F"
+bit = 1
+mfp = 0x8
+group = "ethernet"
+net = "PF1"
+direction = "bidir"
+connected_to = "R53, U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A9"
+pin = "PE11"
+signal = "RGMII0_TXCLK"
+port = "E"
+bit = 11
+mfp = 0x8
+group = "ethernet"
+net = "PE11"
+direction = "bidir"
+connected_to = "U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A10"
+pin = "PE8"
+signal = "RGMII0_RXD1"
+port = "E"
+bit = 8
+mfp = 0x8
+group = "ethernet"
+net = "PE8"
+direction = "in"
+connected_to = "R28, U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A11"
+pin = "PE5"
+signal = "RGMII0_RXCLK"
+port = "E"
+bit = 5
+mfp = 0x8
+group = "ethernet"
+net = "PE5"
+direction = "bidir"
+connected_to = "R30, U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A12"
+pin = "PE2"
+signal = "RGMII0_TXCTL"
+port = "E"
+bit = 2
+mfp = 0x8
+group = "ethernet"
+net = "PE2"
+direction = "bidir"
+connected_to = "U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A13"
+pin = "XT1_IN"
+signal = "XT1_IN"
+group = "dedicated"
+net = "XT1_IN"
+direction = "i"
+connected_to = "R11, X2(24MHz), C70"
+confidence = "high"
+
+[[pins]]
+physical_pin = "A14"
+pin = "PN14"
+signal = "CCAP1_NRST"
+port = "N"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "PN14"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R133"
+notes = "CCAP1 sensor reset via base R133 to CON8; GPIO output; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A15"
+pin = "PN12"
+signal = "CCAP1_HSYNC"
+port = "N"
+bit = 12
+mfp = 0x6
+group = "ccap"
+net = "PN12"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R131"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A16"
+pin = "PN11"
+signal = "CCAP1_PIXCLK"
+port = "N"
+bit = 11
+mfp = 0x6
+group = "ccap"
+net = "PN11"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R130"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A17"
+pin = "PN5"
+signal = "CCAP1_DATA5"
+port = "N"
+bit = 5
+mfp = 0x6
+group = "ccap"
+net = "PN5"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R124"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "A18"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "B1"
+pin = "PB12"
+signal = "ADC0_CH4"
+port = "B"
+bit = 12
+mfp = 0x8
+group = "adc"
+net = "PB12"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R137"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B2"
+pin = "PB11"
+signal = "I2C1_SCL"
+port = "B"
+bit = 11
+mfp = 0xC
+group = "i2c"
+net = "PB11"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R145, R146(0 (NC))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B3"
+pin = "PB8"
+signal = "I2C2_SDA"
+port = "B"
+bit = 8
+mfp = 0x4
+group = "i2c"
+net = "PB8"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R216, R220"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B4"
+pin = "EADC0_CH5"
+signal = "EADC0_CH5"
+group = "analog"
+net = "EADC0_CH5"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R62"
+confidence = "high"
+
+[[pins]]
+physical_pin = "B5"
+pin = "EADC0_CH1"
+signal = "EADC0_CH1"
+group = "analog"
+net = "EADC0_CH1"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R61"
+confidence = "high"
+
+[[pins]]
+physical_pin = "B6"
+pin = "PF13"
+signal = "RGMII1_TXD3"
+port = "F"
+bit = 13
+mfp = 0x8
+group = "ethernet"
+net = "PF13"
+direction = "out"
+connected_to = "U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B7"
+pin = "PF7"
+signal = "RGMII1_RXD0"
+port = "F"
+bit = 7
+mfp = 0x8
+group = "ethernet"
+net = "PF7"
+direction = "in"
+connected_to = "R41, U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B8"
+pin = "PF2"
+signal = "RGMII1_TXCTL"
+port = "F"
+bit = 2
+mfp = 0x8
+group = "ethernet"
+net = "PF2"
+direction = "bidir"
+connected_to = "U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B9"
+pin = "PE12"
+signal = "RGMII0_TXD2"
+port = "E"
+bit = 12
+mfp = 0x8
+group = "ethernet"
+net = "PE12"
+direction = "out"
+connected_to = "U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B10"
+pin = "PE9"
+signal = "RGMII0_RXD2"
+port = "E"
+bit = 9
+mfp = 0x8
+group = "ethernet"
+net = "PE9"
+direction = "in"
+connected_to = "R26, U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B11"
+pin = "PE6"
+signal = "RGMII0_RXCTL"
+port = "E"
+bit = 6
+mfp = 0x8
+group = "ethernet"
+net = "PE6"
+direction = "bidir"
+connected_to = "R31, U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B12"
+pin = "PE1"
+signal = "RGMII0_MDIO"
+port = "E"
+bit = 1
+mfp = 0x8
+group = "ethernet"
+net = "PE1"
+direction = "bidir"
+connected_to = "R39, U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B13"
+pin = "XT1_OUT"
+signal = "XT1_OUT"
+group = "dedicated"
+net = "XT1_OUT"
+direction = "o"
+connected_to = "R11, X2(24MHz), C71"
+confidence = "high"
+
+[[pins]]
+physical_pin = "B14"
+pin = "PN13"
+signal = "CCAP1_VSYNC"
+port = "N"
+bit = 13
+mfp = 0x6
+group = "ccap"
+net = "PN13"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R132"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B15"
+pin = "PN10"
+signal = "CCAP1_SCLK"
+port = "N"
+bit = 10
+mfp = 0x6
+group = "ccap"
+net = "PN10"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R129"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B16"
+pin = "PN7"
+signal = "CCAP1_DATA7"
+port = "N"
+bit = 7
+mfp = 0x6
+group = "ccap"
+net = "PN7"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R128"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B17"
+pin = "PN0"
+signal = "CCAP1_DATA0"
+port = "N"
+bit = 0
+mfp = 0x6
+group = "ccap"
+net = "PN0"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R119"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "B18"
+pin = "PN2"
+signal = "CCAP1_DATA2"
+port = "N"
+bit = 2
+mfp = 0x6
+group = "ccap"
+net = "PN2"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R121"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C1"
+pin = "PB15"
+signal = "ADC0_CH7"
+port = "B"
+bit = 15
+mfp = 0x8
+group = "adc"
+net = "PB15"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R144"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C2"
+pin = "PB13"
+signal = "ADC0_CH5"
+port = "B"
+bit = 13
+mfp = 0x8
+group = "adc"
+net = "PB13"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R139"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C3"
+pin = "EADC0_CH7"
+signal = "EADC0_CH7"
+group = "analog"
+net = "EADC0_CH7"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R66"
+confidence = "high"
+
+[[pins]]
+physical_pin = "C4"
+pin = "EADC0_CH4"
+signal = "EADC0_CH4"
+group = "analog"
+net = "EADC0_CH4"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R60"
+confidence = "high"
+
+[[pins]]
+physical_pin = "C5"
+pin = "EADC0_CH0"
+signal = "EADC0_CH0"
+group = "analog"
+net = "EADC0_CH0"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R59"
+confidence = "high"
+
+[[pins]]
+physical_pin = "C6"
+pin = "PF12"
+signal = "RGMII1_TXD2"
+port = "F"
+bit = 12
+mfp = 0x8
+group = "ethernet"
+net = "PF12"
+direction = "out"
+connected_to = "U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C7"
+pin = "PF9"
+signal = "RGMII1_RXD2"
+port = "F"
+bit = 9
+mfp = 0x8
+group = "ethernet"
+net = "PF9"
+direction = "in"
+connected_to = "R40, U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C8"
+pin = "PF3"
+signal = "RGMII1_TXD0"
+port = "F"
+bit = 3
+mfp = 0x8
+group = "ethernet"
+net = "PF3"
+direction = "out"
+connected_to = "U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C9"
+pin = "PE13"
+signal = "RGMII0_TXD3"
+port = "E"
+bit = 13
+mfp = 0x8
+group = "ethernet"
+net = "PE13"
+direction = "out"
+connected_to = "U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C10"
+pin = "PE7"
+signal = "RGMII0_RXD0"
+port = "E"
+bit = 7
+mfp = 0x8
+group = "ethernet"
+net = "PE7"
+direction = "in"
+connected_to = "R27, U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C11"
+pin = "PE4"
+signal = "RGMII0_TXD1"
+port = "E"
+bit = 4
+mfp = 0x8
+group = "ethernet"
+net = "PE4"
+direction = "out"
+connected_to = "U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C12"
+pin = "PE0"
+signal = "RGMII0_MDC"
+port = "E"
+bit = 0
+mfp = 0x8
+group = "ethernet"
+net = "PE0"
+direction = "out"
+connected_to = "U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C13"
+pin = "PK12"
+signal = "I2S0_LRCK"
+port = "K"
+bit = 12
+mfp = 0x5
+group = "i2s"
+net = "PK12"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R223, R241(NC)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C14"
+pin = "PK14"
+signal = "I2S0_DI"
+port = "K"
+bit = 14
+mfp = 0x5
+group = "i2s"
+net = "PK14"
+direction = "in"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R229, R243(NC)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C15"
+pin = "PN6"
+signal = "CCAP1_DATA6"
+port = "N"
+bit = 6
+mfp = 0x6
+group = "ccap"
+net = "PN6"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R125"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C16"
+pin = "PN4"
+signal = "CCAP1_DATA4"
+port = "N"
+bit = 4
+mfp = 0x6
+group = "ccap"
+net = "PN4"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R123"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C17"
+pin = "PN1"
+signal = "CCAP1_DATA1"
+port = "N"
+bit = 1
+mfp = 0x6
+group = "ccap"
+net = "PN1"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R120"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "C18"
+pin = "PN3"
+signal = "CCAP1_DATA3"
+port = "N"
+bit = 3
+mfp = 0x6
+group = "ccap"
+net = "PN3"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R122"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D1"
+pin = "PB14"
+signal = "ADC0_CH6"
+port = "B"
+bit = 14
+mfp = 0x8
+group = "adc"
+net = "PB14"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R142"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D2"
+pin = "PB10"
+signal = "I2C1_SDA"
+port = "B"
+bit = 10
+mfp = 0xC
+group = "i2c"
+net = "PB10"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R140, R208(NC)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_MCLK']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D3"
+pin = "EADC0_CH3"
+signal = "EADC0_CH3"
+group = "analog"
+net = "EADC0_CH3"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R65"
+confidence = "high"
+
+[[pins]]
+physical_pin = "D4"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "D5"
+pin = "PF14"
+signal = "PF14"
+port = "F"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "PF14"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R286, SW7(SMD 6X6X5H (Black))"
+notes = "KEY3/SW7 on base, 1.8V domain (UM); GPIO input; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D6"
+pin = "PF10"
+signal = "RGMII1_RXD3"
+port = "F"
+bit = 10
+mfp = 0x8
+group = "ethernet"
+net = "PF10"
+direction = "in"
+connected_to = "R43, U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D7"
+pin = "PF8"
+signal = "RGMII1_RXD1"
+port = "F"
+bit = 8
+mfp = 0x8
+group = "ethernet"
+net = "PF8"
+direction = "in"
+connected_to = "R42, U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D8"
+pin = "PF4"
+signal = "RGMII1_TXD1"
+port = "F"
+bit = 4
+mfp = 0x8
+group = "ethernet"
+net = "PF4"
+direction = "out"
+connected_to = "U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D9"
+pin = "PF0"
+signal = "RGMII1_MDC"
+port = "F"
+bit = 0
+mfp = 0x8
+group = "ethernet"
+net = "PF0"
+direction = "out"
+connected_to = "U5(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D10"
+pin = "PE10"
+signal = "RGMII0_RXD3"
+port = "E"
+bit = 10
+mfp = 0x8
+group = "ethernet"
+net = "PE10"
+direction = "in"
+connected_to = "R29, U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D11"
+pin = "PE3"
+signal = "RGMII0_TXD0"
+port = "E"
+bit = 3
+mfp = 0x8
+group = "ethernet"
+net = "PE3"
+direction = "out"
+connected_to = "U4(RTL8211F(D)I-CG)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D12"
+pin = "PK15"
+signal = "I2S0_DO"
+port = "K"
+bit = 15
+mfp = 0x5
+group = "i2s"
+net = "PK15"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R231, R244(NC)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D13"
+pin = "PN15"
+signal = "I2S0_MCLK"
+port = "N"
+bit = 15
+mfp = 0x5
+group = "i2s"
+net = "PN15"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R222, R239(NC)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D14"
+pin = "PK13"
+signal = "I2S0_BCLK"
+port = "K"
+bit = 13
+mfp = 0x5
+group = "i2s"
+net = "PK13"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R226, R242(NC)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "D15"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "D16"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "D17"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "D18"
+pin = "PC1"
+signal = "SD0_CLK"
+port = "C"
+bit = 1
+mfp = 0x6
+group = "sd"
+net = "PC1"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R35"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "E1"
+pin = "PL12"
+signal = "HSUSBH_PWREN"
+port = "L"
+bit = 12
+mfp = 0x9
+group = "usb"
+net = "PL12"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R96, R92, U16(AP2511M8-13)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "E2"
+pin = "PL14"
+signal = "CAN1_RXD"
+port = "L"
+bit = 14
+mfp = 0x4
+group = "can"
+net = "PL14"
+direction = "in"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: U25(TLE9351VSJ)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "E3"
+pin = "PL13"
+signal = "HSUSBH_OVC"
+port = "L"
+bit = 13
+mfp = 0x9
+group = "usb"
+net = "PL13"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R95, U14(AP2511M8-13), U16(AP2511M8-13)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "E4"
+pin = "PF15"
+signal = "HSUSB0_VBUSVLD"
+port = "F"
+bit = 15
+mfp = 0x1
+group = "usb"
+net = "PF15"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R85, R91"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "E7"
+pin = "RTC_RPWR"
+signal = "RTC_RPWR"
+group = "dedicated"
+net = "RTC_RPWR"
+direction = "o"
+connected_to = "R89(0 (NC))"
+confidence = "high"
+
+[[pins]]
+physical_pin = "E8"
+pin = "PH9"
+signal = "TAMPER1"
+port = "H"
+bit = 9
+mfp = 0x6
+group = "tamper"
+net = "PH9"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: J1(HEADER 4X2 (2.54mm, male))"
+notes = "UM: PH9 tamper, base J1; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "E9"
+pin = "PH8"
+signal = "TAMPER0"
+port = "H"
+bit = 8
+mfp = 0x6
+group = "tamper"
+net = "PH8"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: J1(HEADER 4X2 (2.54mm, male))"
+notes = "UM: PH8 tamper, base J1; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "E10"
+pin = "VDDIO9"
+signal = "VDDIO9"
+group = "power"
+net = "F_VDDIO"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "E11"
+pin = "VDDIO8"
+signal = "VDDIO8"
+group = "power"
+net = "E_VDDIO"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "E12"
+pin = "AVDDL_PLL2"
+signal = "AVDDL_PLL2"
+group = "power"
+net = "AVDDL_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "E15"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "E16"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "E17"
+pin = "PC7"
+signal = "SD0_WP"
+port = "C"
+bit = 7
+mfp = 0x6
+group = "sd"
+net = "PC7"
+direction = "in"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R41"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "E18"
+pin = "PC2"
+signal = "SD0_DAT0"
+port = "C"
+bit = 2
+mfp = 0x6
+group = "sd"
+net = "PC2"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R36"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "F1"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "N16827306"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F2"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F3"
+pin = "PL15"
+signal = "CAN1_TXD"
+port = "L"
+bit = 15
+mfp = 0x4
+group = "can"
+net = "PL15"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: U25(TLE9351VSJ)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "F4"
+pin = "PA3"
+signal = "NAND_DATA3"
+port = "A"
+bit = 3
+mfp = 0x6
+group = "nand"
+net = "PA3"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "F6"
+pin = "VDD_HSUSB1"
+signal = "VDD_HSUSB1"
+group = "power"
+net = "VDD_HSUSB1"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F7"
+pin = "VBAT"
+signal = "VBAT"
+group = "power"
+net = "N16491704"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F8"
+pin = "AVDD"
+signal = "AVDD"
+group = "power"
+net = "AVDD"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F9"
+pin = "VREF_EADC0"
+signal = "VREF_EADC0"
+group = "dedicated"
+net = "VREF_EADC0"
+direction = "i"
+connected_to = "R96, C102(0.1u), C183"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F10"
+pin = "AVDDH_PLL2"
+signal = "AVDDH_PLL2"
+group = "power"
+net = "AVDDH_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F11"
+pin = "AVDDL_PLL1"
+signal = "AVDDL_PLL1"
+group = "power"
+net = "AVDDL_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F12"
+pin = "VDD_PLL1"
+signal = "VDD_PLL1"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F13"
+pin = "VDDIO7"
+signal = "VDDIO7"
+group = "power"
+net = "N03036"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "F15"
+pin = "PD15"
+signal = "CCAP1_PWDN"
+port = "D"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PD15"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R134"
+notes = "CCAP1 sensor power-down via base R134 to CON8; GPIO output; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "F16"
+pin = "PI6"
+signal = "UART14_RXD"
+port = "I"
+bit = 6
+mfp = 0x2
+group = "uart"
+net = "PI6"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R182(NC), R267"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR6']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "F17"
+pin = "PC6"
+signal = "SD0_nCD"
+port = "C"
+bit = 6
+mfp = 0x6
+group = "sd"
+net = "PC6"
+direction = "in"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R40"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS; Note: An external 10kΩ pull-down resistor is necessary on this pin when these PC.0~PC.5 pins (eMMC0_xxx) are used to connect with eMMC device and act as the booting source."
+confidence = "medium"
+
+[[pins]]
+physical_pin = "F18"
+pin = "PC0"
+signal = "SD0_CMD"
+port = "C"
+bit = 0
+mfp = 0x6
+group = "sd"
+net = "PC0"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R34"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "G1"
+pin = "X32_IN"
+signal = "X32_IN"
+group = "dedicated"
+net = "X32_IN"
+direction = "i"
+connected_to = "X1(TXC-9H T9 SMD 32.768KHz 30ppm), C68"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G2"
+pin = "X32_OUT"
+signal = "X32_OUT"
+group = "dedicated"
+net = "X32_OUT"
+direction = "o"
+connected_to = "X1(TXC-9H T9 SMD 32.768KHz 30ppm), C69"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G3"
+pin = "PA0"
+signal = "NAND_DATA0"
+port = "A"
+bit = 0
+mfp = 0x6
+group = "nand"
+net = "PA0"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "G4"
+pin = "PA5"
+signal = "NAND_DATA5"
+port = "A"
+bit = 5
+mfp = 0x6
+group = "nand"
+net = "PA5"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "G5"
+pin = "RTC_nRWAKE"
+signal = "RTC_nRWAKE"
+group = "dedicated"
+net = "RTC_NRWAKE"
+direction = "i"
+connected_to = "P1(DF40C-120DP-0.4V(51)), R90; base: SW3(SMD 6X6X5H (Green, NC))"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G6"
+pin = "VDD_OTP"
+signal = "VDD_OTP"
+group = "power"
+net = "VDD2V5"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G7"
+pin = "VDD_HSUSB0"
+signal = "VDD_HSUSB0"
+group = "power"
+net = "VDD_HSUSB0"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G8"
+pin = "AVDD_ADC0"
+signal = "AVDD_ADC0"
+group = "power"
+net = "N03625"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G9"
+pin = "AVDD_EADC0"
+signal = "AVDD_EADC0"
+group = "power"
+net = "N04195"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G10"
+pin = "AVDDH_PLL1"
+signal = "AVDDH_PLL1"
+group = "power"
+net = "AVDDH_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G11"
+pin = "AVDDL_PLL0"
+signal = "AVDDL_PLL0"
+group = "power"
+net = "AVDDL_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G12"
+pin = "VDDIO10"
+signal = "VDDIO10"
+group = "power"
+net = "N16859736"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G13"
+pin = "VDDIO6"
+signal = "VDDIO6"
+group = "power"
+net = "N16784513"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "G14"
+pin = "PD13"
+signal = "AUDIO_JKEN"
+port = "D"
+bit = 13
+mfp = 0x0
+group = "gpio"
+net = "PD13"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R203(NC), R233"
+notes = "Audio jack enable via base R233 (net AUDIO_JKEN#); DTS EBI_nCS2 alternative not used; GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "G15"
+pin = "PA15"
+signal = "PA15"
+port = "A"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PA15"
+direction = "bidir"
+connected_to = "R3, U2(DA9062-3AAMC)"
+notes = "Dedicated PMIC_nIRQ input by default (DS note); no MFP value in pinctrl table; source: manual/UM; Note: This pin is dedicated as PMIC_nIRQ input function from external PMIC by default."
+confidence = "medium"
+
+[[pins]]
+physical_pin = "G16"
+pin = "PK1"
+signal = "UART16_nRTS"
+port = "K"
+bit = 1
+mfp = 0x2
+group = "uart"
+net = "PK1"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R201(NC), R250"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR9']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "G17"
+pin = "PC5"
+signal = "SD0_DAT3"
+port = "C"
+bit = 5
+mfp = 0x6
+group = "sd"
+net = "PC5"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R39"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "G18"
+pin = "PC3"
+signal = "SD0_DAT1"
+port = "C"
+bit = 3
+mfp = 0x6
+group = "sd"
+net = "PC3"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R37"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "H1"
+pin = "HSUSB1_D+"
+signal = "HSUSB1_D+"
+group = "analog"
+net = "HSUSB1_D+"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R94, C88(10pF (NC))"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H2"
+pin = "HSUSB1_D-"
+signal = "HSUSB1_D-"
+group = "analog"
+net = "HSUSB1_D-"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: C89(10pF (NC)), R93"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H3"
+pin = "PA1"
+signal = "NAND_DATA1"
+port = "A"
+bit = 1
+mfp = 0x6
+group = "nand"
+net = "PA1"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "H4"
+pin = "PA7"
+signal = "NAND_DATA7"
+port = "A"
+bit = 7
+mfp = 0x6
+group = "nand"
+net = "PA7"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "H5"
+pin = "nRESET"
+signal = "nRESET"
+group = "dedicated"
+net = "NRESET"
+direction = "i"
+connected_to = "P1(DF40C-120DP-0.4V(51)), R2, U2(DA9062-3AAMC), R38, R52, U4(RTL8211F(D)I-CG), U5(RTL8211F(D)I-CG); base: C17, J7(HEADER 2x1 (2.54mm, male)), R138(NC), R309, SW2(SMD 6X6X5H (Red))"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H6"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H7"
+pin = "AVDDL_ROSC"
+signal = "AVDDL_ROSC"
+group = "power"
+net = "AVDDL_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H8"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H9"
+pin = "AVSS"
+signal = "AVSS"
+group = "power"
+net = "AVSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H10"
+pin = "AVSS_PLL"
+signal = "AVSS_PLL"
+group = "power"
+net = "AVSS_PLL"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H11"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H12"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H13"
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "VDD1V35"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H14"
+pin = "MVREF"
+signal = "MVREF"
+group = "power"
+net = "MVREF"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "H15"
+pin = "PI1"
+signal = "UART12_nRTS"
+port = "I"
+bit = 1
+mfp = 0x2
+group = "uart"
+net = "PI1"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R178(NC), R256"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR1']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "H16"
+pin = "PK0"
+signal = "UART16_nCTS"
+port = "K"
+bit = 0
+mfp = 0x2
+group = "uart"
+net = "PK0"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R199(NC), R249"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR8']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "H17"
+pin = "PL6"
+signal = "PL6"
+port = "L"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "PL6"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R195(NC), R303(NC)"
+notes = "Base paths R195/R303 are NC (EBI_AD5 option not fitted); no fitted board function, GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "H18"
+pin = "PC4"
+signal = "SD0_DAT2"
+port = "C"
+bit = 4
+mfp = 0x6
+group = "sd"
+net = "PC4"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R38"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "J1"
+pin = "HSUSB0_D+"
+signal = "HSUSB0_D+"
+group = "analog"
+net = "HSUSB0_D+"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R86, C86(10pF (NC))"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J2"
+pin = "HSUSB0_D-"
+signal = "HSUSB0_D-"
+group = "analog"
+net = "HSUSB0_D-"
+direction = "analog"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: C87(10pF (NC)), R87"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J3"
+pin = "PA6"
+signal = "NAND_DATA6"
+port = "A"
+bit = 6
+mfp = 0x6
+group = "nand"
+net = "PA6"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "J4"
+pin = "PA8"
+signal = "NAND_RDY"
+port = "A"
+bit = 8
+mfp = 0x6
+group = "nand"
+net = "PA8"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), R20, U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "J5"
+pin = "HSUSB0_ID"
+signal = "HSUSB0_ID"
+group = "dedicated"
+net = "HSUSB0_ID"
+direction = "i"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R310(0 (NC)), R311"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J6"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J7"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J8"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J9"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J10"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J11"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J12"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J13"
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "VDD1V35"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J14"
+pin = "MZQ_DDRPHY"
+signal = "MZQ_DDRPHY"
+group = "power"
+net = "MZQ_DDRPHY"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "J15"
+pin = "PI2"
+signal = "UART12_RXD"
+port = "I"
+bit = 2
+mfp = 0x2
+group = "uart"
+net = "PI2"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R179(NC), R259"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR2']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "J16"
+pin = "PK3"
+signal = "UART16_TXD"
+port = "K"
+bit = 3
+mfp = 0x2
+group = "uart"
+net = "PK3"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R205(NC), R252"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR11']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "J17"
+pin = "PL7"
+signal = "EPWM0_CH1"
+port = "L"
+bit = 7
+mfp = 0x1
+group = "pwm"
+net = "PL7"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R326(NC), R329"
+notes = "Fan speed (net FAN_SP via base R329); EPWM0_CH1 is the PWM alt function; DTS only lists EBI_AD6 alternative; source: manual/UM"
+confidence = "low"
+
+[[pins]]
+physical_pin = "J18"
+pin = "PL5"
+signal = "I2C4_SCL"
+port = "L"
+bit = 5
+mfp = 0x4
+group = "i2c"
+net = "PL5"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R100"
+notes = "CCAP1 I2C4 SCL via base R100 to CON8 (net CCAP1_I2C4_SCL); som-256m DTS agrees, hmi-512m DTS SPI3_MISO does not match this base; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "K1"
+pin = "PA2"
+signal = "NAND_DATA2"
+port = "A"
+bit = 2
+mfp = 0x6
+group = "nand"
+net = "PA2"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "K2"
+pin = "PA4"
+signal = "NAND_DATA4"
+port = "A"
+bit = 4
+mfp = 0x6
+group = "nand"
+net = "PA4"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "K3"
+pin = "PA9"
+signal = "NAND_nRE"
+port = "A"
+bit = 9
+mfp = 0x6
+group = "nand"
+net = "PA9"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "K4"
+pin = "PA12"
+signal = "NAND_ALE"
+port = "A"
+bit = 12
+mfp = 0x6
+group = "nand"
+net = "PA12"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "K5"
+pin = "PA10"
+signal = "NAND_nWE"
+port = "A"
+bit = 10
+mfp = 0x6
+group = "nand"
+net = "PA10"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "K6"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "K7"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "K8"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "K9"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "K10"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "K11"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "K12"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "K13"
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "VDD1V35"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "K14"
+pin = "MZQ_SDRAM"
+signal = "MZQ_SDRAM"
+group = "power"
+net = "MZQ_SDRAM"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "K15"
+pin = "PI0"
+signal = "AUDIO_JKDET"
+port = "I"
+bit = 0
+mfp = 0x0
+group = "gpio"
+net = "PI0"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R183(NC), R234"
+notes = "Audio jack detect via base R234; DTS EBI_ADR0 alternative not used; GPIO input; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "K16"
+pin = "PK2"
+signal = "UART16_RXD"
+port = "K"
+bit = 2
+mfp = 0x2
+group = "uart"
+net = "PK2"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R204(NC), R251"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR10']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "K17"
+pin = "PL8"
+signal = "MPU6500_INT"
+port = "L"
+bit = 8
+mfp = 0x0
+group = "gpio"
+net = "PL8"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R313(NC), R320"
+notes = "MPU6500 interrupt input via base R320 (0 ohm); EBI_AD7 path R313 is NC; DTS SPI3_SS0/EBI not used on this base; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "K18"
+pin = "PL4"
+signal = "I2C4_SDA"
+port = "L"
+bit = 4
+mfp = 0x4
+group = "i2c"
+net = "PL4"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R98"
+notes = "CCAP1 I2C4 SDA via base R98 to CON8 (net CCAP1_I2C4_SDA); som-256m DTS agrees, hmi-512m DTS SPI3_MOSI does not match this base; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "L1"
+pin = "PA13"
+signal = "NAND_nCS"
+port = "A"
+bit = 13
+mfp = 0x6
+group = "nand"
+net = "PA13"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J2(HEADER 5X2 (2.54mm, NC)), R22"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "L2"
+pin = "PA11"
+signal = "NAND_CLE"
+port = "A"
+bit = 11
+mfp = 0x6
+group = "nand"
+net = "PA11"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "L3"
+pin = "PG2"
+signal = "PG2"
+port = "G"
+bit = 2
+mfp = 0x0
+group = "boot-strap"
+net = "PG2"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: CON10(HEADER 26x2 (2.0mm, male)), SW4(SW DIP 8 (SMD))"
+notes = "Power-on setting strap PG2 (base SW4.3, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L4"
+pin = "PG4"
+signal = "PG4"
+port = "G"
+bit = 4
+mfp = 0x0
+group = "boot-strap"
+net = "PG4"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: CON10(HEADER 26x2 (2.0mm, male)), SW4(SW DIP 8 (SMD))"
+notes = "Power-on setting strap PG4 (base SW4.5, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L5"
+pin = "PG6"
+signal = "PG6"
+port = "G"
+bit = 6
+mfp = 0x0
+group = "boot-strap"
+net = "PG6"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: CON10(HEADER 26x2 (2.0mm, male)), SW4(SW DIP 8 (SMD))"
+notes = "Power-on setting strap PG6 (base SW4.7, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L6"
+pin = "VDDIO0"
+signal = "VDDIO0"
+group = "power"
+net = "N16796880"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L7"
+pin = "VDD_CPU"
+signal = "VDD_CPU"
+group = "power"
+net = "VDD1V2_1"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L8"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L9"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L10"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L11"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L12"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L13"
+pin = "MVDD"
+signal = "MVDD"
+group = "power"
+net = "VDD1V35"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "L14"
+pin = "PD14"
+signal = "SD0_PWR_CTRL"
+port = "D"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "PD14"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R33"
+notes = "SD0 power control via base R33 (net SD0_PWR_CTRL#); GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "L15"
+pin = "PI3"
+signal = "UART12_TXD"
+port = "I"
+bit = 3
+mfp = 0x2
+group = "uart"
+net = "PI3"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R180(NC), R261"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR3']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "L16"
+pin = "PJ12"
+signal = "I2C5_SDA"
+port = "J"
+bit = 12
+mfp = 0x4
+group = "i2c"
+net = "PJ12"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R141, R186(NC)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR12']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "L17"
+pin = "PL9"
+signal = "I2S1_BCLK"
+port = "L"
+bit = 9
+mfp = 0x7
+group = "i2s"
+net = "PL9"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R314(NC), R316"
+notes = "I2S1 BCLK via base R316 (0 ohm) to MP34DT01 mic U31; EBI_AD8 path R314 is NC; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "L18"
+pin = "PL3"
+signal = "UART11_TXD"
+port = "L"
+bit = 3
+mfp = 0x2
+group = "uart"
+net = "PL3"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R202(NC), R248"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_AD14']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "M1"
+pin = "PG1"
+signal = "PG1"
+port = "G"
+bit = 1
+mfp = 0x0
+group = "boot-strap"
+net = "PG1"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: CON10(HEADER 26x2 (2.0mm, male)), SW4(SW DIP 8 (SMD))"
+notes = "Power-on setting strap PG1 (base SW4.2, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M2"
+pin = "PG0"
+signal = "PG0"
+port = "G"
+bit = 0
+mfp = 0x0
+group = "boot-strap"
+net = "PG0"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: CON10(HEADER 26x2 (2.0mm, male)), SW4(SW DIP 8 (SMD))"
+notes = "Power-on setting strap PG0 (base SW4.1, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M3"
+pin = "PG5"
+signal = "PG5"
+port = "G"
+bit = 5
+mfp = 0x0
+group = "boot-strap"
+net = "PG5"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: CON10(HEADER 26x2 (2.0mm, male)), SW4(SW DIP 8 (SMD))"
+notes = "Power-on setting strap PG5 (base SW4.6, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M4"
+pin = "PG3"
+signal = "PG3"
+port = "G"
+bit = 3
+mfp = 0x0
+group = "boot-strap"
+net = "PG3"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: CON10(HEADER 26x2 (2.0mm, male)), SW4(SW DIP 8 (SMD))"
+notes = "Power-on setting strap PG3 (base SW4.4, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M5"
+pin = "PA14"
+signal = "NAND_nWP"
+port = "A"
+bit = 14
+mfp = 0x6
+group = "nand"
+net = "PA14"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: J3(HEADER 8X2 (2.54mm, NC)), R19, U4(W29N08GVSIAA (NAND Flash))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "M6"
+pin = "VDDIO1"
+signal = "VDDIO1"
+group = "power"
+net = "N16910620"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M7"
+pin = "VDD_CPU"
+signal = "VDD_CPU"
+group = "power"
+net = "VDD1V2_1"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M8"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M9"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M10"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M11"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M12"
+pin = "MVDD_DPHYPLL"
+signal = "MVDD_DPHYPLL"
+group = "power"
+net = "VDD2V5"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M13"
+pin = "VDDIO5"
+signal = "VDDIO5"
+group = "power"
+net = "VDD_QSPI0"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "M14"
+pin = "PD12"
+signal = "TOUCH_INT"
+port = "D"
+bit = 12
+mfp = 0x0
+group = "gpio"
+net = "PD12"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R136, R197(NC)"
+notes = "Touch interrupt via base R136; DTS EBI_nCS1 alternative not used; GPIO input; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "M15"
+pin = "PI5"
+signal = "UART14_nRTS"
+port = "I"
+bit = 5
+mfp = 0x2
+group = "uart"
+net = "PI5"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R181(NC), R266"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR5']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "M16"
+pin = "PJ13"
+signal = "I2C5_SCL"
+port = "J"
+bit = 13
+mfp = 0x4
+group = "i2c"
+net = "PJ13"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R143, R188(NC)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR13']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "M17"
+pin = "PL10"
+signal = "CAN3_RXD"
+port = "L"
+bit = 10
+mfp = 0x3
+group = "can"
+net = "PL10"
+direction = "in"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R206(NC), R276"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_nWRH']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "M18"
+pin = "PL0"
+signal = "UART11_nCTS"
+port = "L"
+bit = 0
+mfp = 0x2
+group = "uart"
+net = "PL0"
+direction = "in"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R196(NC), R245"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_AD11']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "N1"
+pin = "PM13"
+signal = "EPWM1_CH5"
+port = "M"
+bit = 13
+mfp = 0x1
+group = "pwm"
+net = "PM13"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R280, R300(NC)"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "N2"
+pin = "PM14"
+signal = "I2C3_SDA"
+port = "M"
+bit = 14
+mfp = 0x6
+group = "i2c"
+net = "PM14"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R301(NC), R97"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "N3"
+pin = "PM12"
+signal = "LCM_RST"
+port = "M"
+bit = 12
+mfp = 0x0
+group = "gpio"
+net = "PM12"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R135, R298(NC)"
+notes = "LCD reset via base R135 to CON9; TRACE_DATA0 path R298 is NC; GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "N4"
+pin = "PG7"
+signal = "PG7"
+port = "G"
+bit = 7
+mfp = 0x0
+group = "boot-strap"
+net = "PG7"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: CON10(HEADER 26x2 (2.0mm, male)), SW4(SW DIP 8 (SMD))"
+notes = "Power-on setting strap PG7 (base SW4.8, ON=High); sampled at reset; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "N6"
+pin = "VDDIO2"
+signal = "VDDIO2"
+group = "power"
+net = "N16797822"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "N7"
+pin = "VDD_CPU"
+signal = "VDD_CPU"
+group = "power"
+net = "VDD1V2_1"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "N8"
+pin = "VDD_CPU"
+signal = "VDD_CPU"
+group = "power"
+net = "VDD1V2_1"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "N9"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "N10"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "N11"
+pin = "VDD_CORE"
+signal = "VDD_CORE"
+group = "power"
+net = "VDD1V2_2"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "N12"
+pin = "VDDIO3"
+signal = "VDDIO3"
+group = "power"
+net = "VCCQ"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "N13"
+pin = "VDDIO4"
+signal = "VDDIO4"
+group = "power"
+net = "N16798318"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "N15"
+pin = "PI4"
+signal = "FAN_EN"
+port = "I"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = "PI4"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R325(NC), R327, R328(NC)"
+notes = "Fan enable via base R327; DTS EBI_ADR4 alternative not used; GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "N16"
+pin = "PJ15"
+signal = "LED1"
+port = "J"
+bit = 15
+mfp = 0x0
+group = "gpio"
+net = "PJ15"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R194(NC), R281"
+notes = "LED1 via base R281; DTS EBI_ADR15 alternative not used; GPIO output; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "N17"
+pin = "PL11"
+signal = "CAN3_TXD"
+port = "L"
+bit = 11
+mfp = 0x3
+group = "can"
+net = "PL11"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R207(NC), R278"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_nWRL']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "N18"
+pin = "PL1"
+signal = "UART11_nRTS"
+port = "L"
+bit = 1
+mfp = 0x2
+group = "uart"
+net = "PL1"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R198(NC), R246"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_AD12']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P1"
+pin = "PM15"
+signal = "I2C3_SCL"
+port = "M"
+bit = 15
+mfp = 0x6
+group = "i2c"
+net = "PM15"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R302(NC), R99"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P2"
+pin = "PG12"
+signal = "JTAG_TCK/SW_CLK"
+port = "G"
+bit = 12
+mfp = 0x3
+group = "jtag"
+net = "PG12"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R187(NC), R290"
+notes = "JTAG TCK/SWCLK via base R290 (0 ohm); DTS EBI_AD1 alternative not used; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P3"
+pin = "PG15"
+signal = "JTAG_nTRST"
+port = "G"
+bit = 15
+mfp = 0x3
+group = "jtag"
+net = "PG15"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R193(NC), R294"
+notes = "JTAG nTRST via base R294 (0 ohm); DTS EBI_AD4 alternative not used; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P4"
+pin = "PG11"
+signal = "JTAG_TDO"
+port = "G"
+bit = 11
+mfp = 0x3
+group = "jtag"
+net = "PG11"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R185(NC), R289"
+notes = "JTAG TDO via base R289 (0 ohm); DTS EBI_AD0 is an alternative group not used on this base; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P7"
+pin = "PM1"
+signal = "CCAP0_NRST"
+port = "M"
+bit = 1
+mfp = 0x0
+group = "gpio"
+net = "PM1"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R117"
+notes = "CCAP0 sensor reset via base R117 to CON7; GPIO output; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P8"
+pin = "PJ5"
+signal = "PJ5"
+port = "J"
+bit = 5
+mfp = 0x0
+group = "gpio"
+net = ""
+direction = "bidir"
+notes = "Ball NC on SOM (no net in ibom); DTS SD1_nCD assignment not connected (eMMC1 has no CD); source: manual/UM; Note: An external 10kΩ pull-down resistor is necessary on this pin when these PJ.0~PJ.3 and PJ.6~PJ.11 pins (eMMC1_xxx) are used to connect with eMMC device and act as the booting source."
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P9"
+pin = "PJ4"
+signal = "PJ4"
+port = "J"
+bit = 4
+mfp = 0x0
+group = "gpio"
+net = ""
+direction = "bidir"
+notes = "Ball NC on SOM (no net in ibom); DTS SD1_WP assignment not connected (eMMC1 has no WP); source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P10"
+pin = "PK5"
+signal = "EPWM1_CH1"
+port = "K"
+bit = 5
+mfp = 0x1
+group = "pwm"
+net = "PK5"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R150"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P11"
+pin = "PK6"
+signal = "LCM_CS"
+port = "K"
+bit = 6
+mfp = 0x0
+group = "gpio"
+net = "PK6"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R151"
+notes = "LCD chip-select via base R151 to CON9; GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P12"
+pin = "PK7"
+signal = "LCM_BLEN"
+port = "K"
+bit = 7
+mfp = 0x0
+group = "gpio"
+net = "PK7"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R152"
+notes = "LCD backlight enable via base R152 to CON9; GPIO; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P15"
+pin = "PI7"
+signal = "UART14_TXD"
+port = "I"
+bit = 7
+mfp = 0x2
+group = "uart"
+net = "PI7"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R184(NC), R271"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_ADR7']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P16"
+pin = "PJ14"
+signal = "LED0"
+port = "J"
+bit = 14
+mfp = 0x0
+group = "gpio"
+net = "PJ14"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R192(NC), R279"
+notes = "LED0 via base R279; DTS EBI_ADR14 alternative not used; GPIO output; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P17"
+pin = "PK8"
+signal = "CCAP0_PWDN"
+port = "K"
+bit = 8
+mfp = 0x0
+group = "gpio"
+net = "PK8"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R118"
+notes = "CCAP0 sensor power-down via base R118 to CON7; GPIO output; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "P18"
+pin = "PL2"
+signal = "UART11_RXD"
+port = "L"
+bit = 2
+mfp = 0x2
+group = "uart"
+net = "PL2"
+direction = "in"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R200(NC), R247"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_AD13']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R1"
+pin = "PG14"
+signal = "JTAG_TDI"
+port = "G"
+bit = 14
+mfp = 0x3
+group = "jtag"
+net = "PG14"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R190(NC), R292"
+notes = "JTAG TDI via base R292 (0 ohm); DTS EBI_AD3 alternative not used; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R2"
+pin = "PG13"
+signal = "JTAG_TMS/SW_DIO"
+port = "G"
+bit = 13
+mfp = 0x3
+group = "jtag"
+net = "PG13"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R189(NC), R291"
+notes = "JTAG TMS/SWDIO via base R291 (0 ohm); DTS EBI_AD2 alternative not used; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R3"
+pin = "PD7"
+signal = "I2C0_SCL"
+port = "D"
+bit = 7
+mfp = 0x6
+group = "i2c"
+net = "PD7"
+direction = "bidir"
+connected_to = "R4, U2(DA9062-3AAMC)"
+notes = "Dedicated I2C0_SCL to PMIC DA9062 by default (DS note); source: manual/UM; Note: This pin is dedicated as I2C0_SCL function for controlling external PMIC by default."
+confidence = "high"
+
+[[pins]]
+physical_pin = "R4"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "R5"
+pin = "PM11"
+signal = "CCAP0_DATA9"
+port = "M"
+bit = 11
+mfp = 0x6
+group = "ccap"
+net = "PM11"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R112"
+notes = "CCAP0 DATA9 via base R112 to CON7; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R6"
+pin = "PM9"
+signal = "CCAP0_DATA7"
+port = "M"
+bit = 9
+mfp = 0x6
+group = "ccap"
+net = "PM9"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R109"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R7"
+pin = "PJ1"
+signal = "eMMC1_DAT5"
+port = "J"
+bit = 1
+mfp = 0x6
+group = "sd"
+net = "PJ1"
+direction = "bidir"
+connected_to = "R16, R78"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R8"
+pin = "PJ3"
+signal = "eMMC1_DAT7"
+port = "J"
+bit = 3
+mfp = 0x6
+group = "sd"
+net = "PJ3"
+direction = "bidir"
+connected_to = "R14, R80, T1(PJ3 (NC))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R9"
+pin = "PJ9"
+signal = "eMMC1_DAT1"
+port = "J"
+bit = 9
+mfp = 0x6
+group = "sd"
+net = "PJ9"
+direction = "bidir"
+connected_to = "R20, R74"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R10"
+pin = "PK4"
+signal = "LCM_DEN"
+port = "K"
+bit = 4
+mfp = 0x6
+group = "lcd"
+net = "PK4"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R149"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R11"
+pin = "PI9"
+signal = "LCM_DATA1"
+port = "I"
+bit = 9
+mfp = 0x6
+group = "lcd"
+net = "PI9"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R155"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R12"
+pin = "PI14"
+signal = "LCM_DATA6"
+port = "I"
+bit = 14
+mfp = 0x6
+group = "lcd"
+net = "PI14"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R160"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R13"
+pin = "PH3"
+signal = "LCM_DATA11"
+port = "H"
+bit = 3
+mfp = 0x6
+group = "lcd"
+net = "PH3"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R165"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R14"
+pin = "PH7"
+signal = "LCM_DATA15"
+port = "H"
+bit = 7
+mfp = 0x6
+group = "lcd"
+net = "PH7"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R169"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R15"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "R16"
+pin = "PC14"
+signal = "LCM_DATA18"
+port = "C"
+bit = 14
+mfp = 0x6
+group = "lcd"
+net = "PC14"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R172"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R17"
+pin = "PH12"
+signal = "LCM_DATA20"
+port = "H"
+bit = 12
+mfp = 0x6
+group = "lcd"
+net = "PH12"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R174"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "R18"
+pin = "PH14"
+signal = "LCM_DATA22"
+port = "H"
+bit = 14
+mfp = 0x6
+group = "lcd"
+net = "PH14"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R176"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T1"
+pin = "PE14"
+signal = "UART0_TXD"
+port = "E"
+bit = 14
+mfp = 0x1
+group = "uart"
+net = "PE14"
+direction = "out"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R305, J1(HEADER 4X2 (2.54mm, male))"
+notes = "UART0 console TXD (base CON21 VCOM / J1); source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "T2"
+pin = "PE15"
+signal = "UART0_RXD"
+port = "E"
+bit = 15
+mfp = 0x1
+group = "uart"
+net = "PE15"
+direction = "in"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R306, J1(HEADER 4X2 (2.54mm, male))"
+notes = "UART0 console RXD (base CON21 VCOM / J1); needs documented pull-up; source: manual/UM"
+confidence = "high"
+
+[[pins]]
+physical_pin = "T3"
+pin = "PD11"
+signal = "EBI_AD10"
+port = "D"
+bit = 11
+mfp = 0x9
+group = "ebi"
+net = "PD11"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: CON10(HEADER 26x2 (2.0mm, male))"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_AD10']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T4"
+pin = "PK11"
+signal = "CCAP0_HSYNC"
+port = "K"
+bit = 11
+mfp = 0x6
+group = "ccap"
+net = "PK11"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R115"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T5"
+pin = "PM3"
+signal = "CCAP0_DATA1"
+port = "M"
+bit = 3
+mfp = 0x6
+group = "ccap"
+net = "PM3"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R102"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T6"
+pin = "PM7"
+signal = "CCAP0_DATA5"
+port = "M"
+bit = 7
+mfp = 0x6
+group = "ccap"
+net = "PM7"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R106"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T7"
+pin = "PM8"
+signal = "CCAP0_DATA6"
+port = "M"
+bit = 8
+mfp = 0x6
+group = "ccap"
+net = "PM8"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R107"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T8"
+pin = "PJ2"
+signal = "eMMC1_DAT6"
+port = "J"
+bit = 2
+mfp = 0x6
+group = "sd"
+net = "PJ2"
+direction = "bidir"
+connected_to = "R15, R79"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T9"
+pin = "PJ6"
+signal = "eMMC1_CMD"
+port = "J"
+bit = 6
+mfp = 0x6
+group = "sd"
+net = "PJ6"
+direction = "bidir"
+connected_to = "R13, R81"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T10"
+pin = "PG8"
+signal = "LCM_VSYNC"
+port = "G"
+bit = 8
+mfp = 0x6
+group = "lcd"
+net = "PG8"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R153"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T11"
+pin = "PI8"
+signal = "LCM_DATA0"
+port = "I"
+bit = 8
+mfp = 0x6
+group = "lcd"
+net = "PI8"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R154"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T12"
+pin = "PI13"
+signal = "LCM_DATA5"
+port = "I"
+bit = 13
+mfp = 0x6
+group = "lcd"
+net = "PI13"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R159"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T13"
+pin = "PH2"
+signal = "LCM_DATA10"
+port = "H"
+bit = 2
+mfp = 0x6
+group = "lcd"
+net = "PH2"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R164"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T14"
+pin = "PH6"
+signal = "LCM_DATA14"
+port = "H"
+bit = 6
+mfp = 0x6
+group = "lcd"
+net = "PH6"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R168"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T15"
+pin = "PD5"
+signal = "QSPI0_MISO1"
+port = "D"
+bit = 5
+mfp = 0x5
+group = "qspi"
+net = "PD5"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R52"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T16"
+pin = "PC12"
+signal = "LCM_DATA16"
+port = "C"
+bit = 12
+mfp = 0x6
+group = "lcd"
+net = "PC12"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R170"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T17"
+pin = "PC13"
+signal = "LCM_DATA17"
+port = "C"
+bit = 13
+mfp = 0x6
+group = "lcd"
+net = "PC13"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R171"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "T18"
+pin = "PH15"
+signal = "LCM_DATA23"
+port = "H"
+bit = 15
+mfp = 0x6
+group = "lcd"
+net = "PH15"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R177"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U1"
+pin = "PD6"
+signal = "I2C0_SDA"
+port = "D"
+bit = 6
+mfp = 0x6
+group = "i2c"
+net = "PD6"
+direction = "bidir"
+connected_to = "R5, U2(DA9062-3AAMC)"
+notes = "Dedicated I2C0_SDA to PMIC DA9062 by default (DS note); source: manual/UM; Note: This pin is dedicated as I2C0_SDA function for controlling external PMIC by default."
+confidence = "high"
+
+[[pins]]
+physical_pin = "U2"
+pin = "PD8"
+signal = "PD8"
+port = "D"
+bit = 8
+mfp = 0x0
+group = "gpio"
+net = "PD8"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R282, SW5(SMD 6X6X5H (Black))"
+notes = "Key input on base (UM); source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U3"
+pin = "PD10"
+signal = "I2S1_DI"
+port = "D"
+bit = 10
+mfp = 0x7
+group = "i2s"
+net = "PD10"
+direction = "in"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R315(NC), R317"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; DTS also has alternative EBI group ['EBI_AD9']; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U4"
+pin = "PM0"
+signal = "CCAP0_VSYNC"
+port = "M"
+bit = 0
+mfp = 0x6
+group = "ccap"
+net = "PM0"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R116"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U5"
+pin = "PM4"
+signal = "CCAP0_DATA2"
+port = "M"
+bit = 4
+mfp = 0x6
+group = "ccap"
+net = "PM4"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R103"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U6"
+pin = "PM5"
+signal = "CCAP0_DATA3"
+port = "M"
+bit = 5
+mfp = 0x6
+group = "ccap"
+net = "PM5"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R105"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U7"
+pin = "PM10"
+signal = "CCAP0_DATA8"
+port = "M"
+bit = 10
+mfp = 0x6
+group = "ccap"
+net = "PM10"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R111"
+notes = "CCAP0 DATA8 via base R111 to CON7; source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U8"
+pin = "PJ11"
+signal = "eMMC1_DAT3"
+port = "J"
+bit = 11
+mfp = 0x6
+group = "sd"
+net = "PJ11"
+direction = "bidir"
+connected_to = "R18, R76"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U9"
+pin = "PJ8"
+signal = "eMMC1_DAT0"
+port = "J"
+bit = 8
+mfp = 0x6
+group = "sd"
+net = "PJ8"
+direction = "bidir"
+connected_to = "R21, R73"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U10"
+pin = "PG9"
+signal = "LCM_HSYNC"
+port = "G"
+bit = 9
+mfp = 0x6
+group = "lcd"
+net = "PG9"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R147"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U11"
+pin = "PI15"
+signal = "LCM_DATA7"
+port = "I"
+bit = 15
+mfp = 0x6
+group = "lcd"
+net = "PI15"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R161"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U12"
+pin = "PI12"
+signal = "LCM_DATA4"
+port = "I"
+bit = 12
+mfp = 0x6
+group = "lcd"
+net = "PI12"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R158"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U13"
+pin = "PH1"
+signal = "LCM_DATA9"
+port = "H"
+bit = 1
+mfp = 0x6
+group = "lcd"
+net = "PH1"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R163"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U14"
+pin = "PH5"
+signal = "LCM_DATA13"
+port = "H"
+bit = 5
+mfp = 0x6
+group = "lcd"
+net = "PH5"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R167"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U15"
+pin = "PD3"
+signal = "QSPI0_MISO0"
+port = "D"
+bit = 3
+mfp = 0x5
+group = "qspi"
+net = "PD3"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R50"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U16"
+pin = "PD0"
+signal = "QSPI0_SS0"
+port = "D"
+bit = 0
+mfp = 0x5
+group = "qspi"
+net = "PD0"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R47"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U17"
+pin = "PC15"
+signal = "LCM_DATA19"
+port = "C"
+bit = 15
+mfp = 0x6
+group = "lcd"
+net = "PC15"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R173"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "U18"
+pin = "PH13"
+signal = "LCM_DATA21"
+port = "H"
+bit = 13
+mfp = 0x6
+group = "lcd"
+net = "PH13"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R175"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V1"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
+
+[[pins]]
+physical_pin = "V2"
+pin = "PD9"
+signal = "PD9"
+port = "D"
+bit = 9
+mfp = 0x0
+group = "gpio"
+net = "PD9"
+direction = "bidir"
+connected_to = "P1(DF40C-120DP-0.4V(51)); base: R285, SW6(SMD 6X6X5H (Black))"
+notes = "Key input on base (UM); source: manual/UM"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V3"
+pin = "PK9"
+signal = "CCAP0_SCLK"
+port = "K"
+bit = 9
+mfp = 0x6
+group = "ccap"
+net = "PK9"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R113"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V4"
+pin = "PK10"
+signal = "CCAP0_PIXCLK"
+port = "K"
+bit = 10
+mfp = 0x6
+group = "ccap"
+net = "PK10"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R114"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V5"
+pin = "PM2"
+signal = "CCAP0_DATA0"
+port = "M"
+bit = 2
+mfp = 0x6
+group = "ccap"
+net = "PM2"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R101"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V6"
+pin = "PM6"
+signal = "CCAP0_DATA4"
+port = "M"
+bit = 6
+mfp = 0x6
+group = "ccap"
+net = "PM6"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R104"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V7"
+pin = "PJ0"
+signal = "eMMC1_DAT4"
+port = "J"
+bit = 0
+mfp = 0x6
+group = "sd"
+net = "PJ0"
+direction = "bidir"
+connected_to = "R17, R77"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V8"
+pin = "PJ7"
+signal = "eMMC1_CLK"
+port = "J"
+bit = 7
+mfp = 0x6
+group = "sd"
+net = "PJ7"
+direction = "out"
+connected_to = "R82"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V9"
+pin = "PJ10"
+signal = "eMMC1_DAT2"
+port = "J"
+bit = 10
+mfp = 0x6
+group = "sd"
+net = "PJ10"
+direction = "bidir"
+connected_to = "R75, R19"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V10"
+pin = "PG10"
+signal = "LCM_CLK"
+port = "G"
+bit = 10
+mfp = 0x6
+group = "lcd"
+net = "PG10"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R148"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V11"
+pin = "PI10"
+signal = "LCM_DATA2"
+port = "I"
+bit = 10
+mfp = 0x6
+group = "lcd"
+net = "PI10"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R156"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V12"
+pin = "PI11"
+signal = "LCM_DATA3"
+port = "I"
+bit = 11
+mfp = 0x6
+group = "lcd"
+net = "PI11"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R157"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V13"
+pin = "PH0"
+signal = "LCM_DATA8"
+port = "H"
+bit = 0
+mfp = 0x6
+group = "lcd"
+net = "PH0"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R162"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V14"
+pin = "PH4"
+signal = "LCM_DATA12"
+port = "H"
+bit = 4
+mfp = 0x6
+group = "lcd"
+net = "PH4"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R166"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V15"
+pin = "PD4"
+signal = "QSPI0_MOSI1"
+port = "D"
+bit = 4
+mfp = 0x5
+group = "qspi"
+net = "PD4"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R51"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V16"
+pin = "PD2"
+signal = "QSPI0_MOSI0"
+port = "D"
+bit = 2
+mfp = 0x5
+group = "qspi"
+net = "PD2"
+direction = "bidir"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R49"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V17"
+pin = "PD1"
+signal = "QSPI0_CLK"
+port = "D"
+bit = 1
+mfp = 0x5
+group = "qspi"
+net = "PD1"
+direction = "out"
+connected_to = "P2(DF40C-120DP-0.4V(51)); base: R56"
+notes = "Function from vendor EVB DTS pinctrl group; not independently confirmed by net name; source: vendor DTS"
+confidence = "medium"
+
+[[pins]]
+physical_pin = "V18"
+pin = "VSS"
+signal = "VSS"
+group = "power"
+net = "VSS"
+direction = "power"
+confidence = "high"
