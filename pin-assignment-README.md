@@ -1,6 +1,6 @@
 # NuMaker-Board 非 Cortex-M 板子腳位表
 
-來源 repo：wosayttn/NuMaker-Board main 61a717d（2026-12-19 本地處理，未執行 repo 腳本、未 commit 回 repo）。
+來源 repo：wosayttn/NuMaker-Board main 61a717d（2026-12-19 本地處理、未執行 repo 腳本；2026-12-20 commit 21f70d1）。
 範圍：非 Cortex-M 11 片（Lin 2026-12-19 定），Cortex-M 10 片未做。每片含 board_pins.toml（板級 assignment）、alt_functions.toml（晶片層級 alt function + 本板選用標記）、README.md（來源/衝突/未驗證範圍）、generated/（md/csv，ARM9 板另含 gen_pins.py + nu_pin_init.c）。
 
 | 板 | 主控 | 封裝 | 總腳 | alt 表腳 |
